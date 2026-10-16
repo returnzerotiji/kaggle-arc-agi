@@ -17,6 +17,27 @@ import sys
 OLD_PATH = "/kaggle/input/arc-prize-2025/"
 NEW_PATH = "/kaggle/input/competitions/arc-prize-2026-arc-agi-2/"
 
+OLD_MODEL_LINE = 'model_name="/kaggle/input/qwen3_4b_grids15_sft139/transformers/bfloat16/1",'
+NEW_MODEL_LINE = "model_name=resolve_nvarc_model_dir(),"
+SOLVER_ANCHOR = "def worker(rank, queue, end_time):"
+MODEL_RESOLVER = '''def resolve_nvarc_model_dir():
+    """Kaggle moved model mounts to /kaggle/input/models/<owner>/...; try new layout, old layout, then search."""
+    import glob
+    candidates = [
+        "/kaggle/input/models/sorokin/qwen3_4b_grids15_sft139/transformers/bfloat16/1",
+        "/kaggle/input/models/sorokin/qwen3_4b_grids15_sft139/Transformers/bfloat16/1",
+        "/kaggle/input/qwen3_4b_grids15_sft139/transformers/bfloat16/1",
+    ]
+    for candidate in candidates:
+        if os.path.isdir(candidate):
+            return candidate
+    for config_path in sorted(glob.glob("/kaggle/input/**/qwen3_4b_grids15_sft139/**/config.json", recursive=True)):
+        return os.path.dirname(config_path)
+    raise FileNotFoundError("NVARC model directory not found under /kaggle/input")
+
+
+'''
+
 
 def normalise(text):
     lines = []
@@ -62,6 +83,22 @@ def main():
     if built != expected:
         raise SystemExit("ERROR: built notebook differs from the Failed-in-AIMO V1 reference")
     print(f"OK: {len(built)} non-empty code cells identical to the 33.89 reference")
+
+    # Step 2 (environment fix, 2026-10-16): Kaggle now mounts models under /kaggle/input/models/<owner>/...
+    # The first unchanged run failed because the hard-coded old path no longer exists.
+    model_line_hits = 0
+    for cell in notebook["cells"]:
+        if cell["cell_type"] != "code":
+            continue
+        source = "".join(cell["source"])
+        if OLD_MODEL_LINE in source:
+            model_line_hits += source.count(OLD_MODEL_LINE)
+            source = source.replace(OLD_MODEL_LINE, NEW_MODEL_LINE)
+            source = source.replace(SOLVER_ANCHOR, MODEL_RESOLVER + SOLVER_ANCHOR, 1)
+            cell["source"] = source.splitlines(keepends=True)
+    if model_line_hits != 1:
+        raise SystemExit(f"ERROR: expected exactly 1 hard-coded model path, found {model_line_hits}")
+    print("model path: replaced the single hard-coded path with resolve_nvarc_model_dir()")
 
     metadata.pop("id_no", None)
     metadata["id"] = f"{username}/{slug}"

@@ -21,6 +21,7 @@ Local validation = 120 public evaluation tasks (172 outputs). Public LB ≈ 50 %
 | Local eval, `score_full_probmul_3` | 47/172 = 27.33 % | same log |
 | Oracle (correct grid generated anywhere) | 55/172 = 31.98 % | same log |
 | Independent run, 40 shared tasks (kgmon) | rokaiya 17 vs dragoctlin 18, 17 in common | `compare_runs.py` |
+| **Independent re-score of the run's actual `submission.json`** (our scorer) | **45/172 = 26.16 %**, 0 format problems, solved set identical to log; **5 outputs solved only by attempt_2** | `kaggle kernels output rokaiyasomapti/reproduce-nvarc-2025-results`, `tools/score_submission.py` |
 | Runtime, 120 eval tasks | 20.7 GPU-h = 5.2 h on L4×4 (mean 620 s/task) | rokaiya log |
 | Simulated 240-task hidden run | all tasks start; ~10.4 h of 11.6 h | `analyze_nvarc_log.py` |
 

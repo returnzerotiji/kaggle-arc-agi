@@ -22,8 +22,9 @@ from concurrent.futures import ThreadPoolExecutor
 from multiprocessing import Pool
 
 START = time.time()
+GLOBAL_DEADLINE = START + 95 * 60     # whole experiment ends by then, whatever happens
 GENERATION_SECONDS = 40 * 60          # hard cap for the measurement phase
-SERVER_START_SECONDS = 25 * 60        # per server option set
+SERVER_START_SECONDS = 20 * 60        # per server option set
 PORT = 8000
 MAX_TOKENS = 49152
 OUT_PATH = "/kaggle/working/e1_results.json"
@@ -178,7 +179,29 @@ def verify_weights(model_dir):
 
 # ---------------- vLLM environment and server ----------------
 
-def install_vllm(wheelhouse_dir):
+# Only these two PyPI wheels are taken from the keithtyser/taaf-duck-qwen38-serving-v1 dataset, and only if their
+# SHA-256 equals PyPI's published digest (checked 2026-10-16). Nothing else in that dataset is read.
+VERIFIED_EXTRA_WHEELS = {
+    "transformers-5.8.0-py3-none-any.whl": "e9d2cae6d195a7e1e05164c5ebf26142a7044e4dc4267274f4809204f92827e4",
+    "huggingface_hub-1.5.0-py3-none-any.whl": "c9c0b3ab95a777fc91666111f3b3ede71c0cdced3614c553a64e98920585c4ee",
+}
+
+
+def verified_extra_wheels():
+    found = []
+    for name, expected in VERIFIED_EXTRA_WHEELS.items():
+        matches = glob.glob(f"/kaggle/input/**/serving_wheels/{name}", recursive=True)
+        if not matches:
+            results["errors"].append(f"extra wheel missing: {name}")
+            continue
+        actual = sha256_of(matches[0])
+        results.setdefault("extra_wheels", {})[name] = "ok" if actual == expected else f"MISMATCH {actual}"
+        if actual == expected:
+            found.append(matches[0])
+    return found
+
+
+def install_vllm(wheelhouse_dir, extra_wheels):
     """Install the pinned wheelhouse into an isolated venv (never touches the notebook's own packages)."""
     env_dir = "/tmp/qwen_env"
     subprocess.run([sys.executable, "-m", "venv", env_dir], check=True)
@@ -186,6 +209,8 @@ def install_vllm(wheelhouse_dir):
     subprocess.run([pip, "install", "-q", "--no-index", "--find-links", wheelhouse_dir,
                     "--requirement", os.path.join(wheelhouse_dir, "requirements.lock"),
                     "--only-binary", ":all:"], check=True)
+    if extra_wheels:
+        subprocess.run([pip, "install", "-q", "--no-index", "--no-deps", *extra_wheels], check=True)
     versions = subprocess.run([os.path.join(env_dir, "bin", "python"), "-c",
                                "import vllm, torch, transformers; "
                                "print(vllm.__version__, torch.__version__, transformers.__version__)"],
@@ -315,7 +340,10 @@ def poll_metrics(stop_event):
                 text = response.read().decode()
             generated = sum(float(value) for value in pattern.findall(text))
             running = sum(float(value) for value in running_pattern.findall(text))
-            results["metrics"].append({"t": time.time() - START, "generated": generated, "running": running})
+            memory = subprocess.run(["nvidia-smi", "--query-gpu=memory.used,memory.total",
+                                     "--format=csv,noheader,nounits"], capture_output=True, text=True).stdout
+            results["metrics"].append({"t": time.time() - START, "generated": generated, "running": running,
+                                       "gpu_memory_mib": memory.strip().replace("\n", " | ")})
         except Exception as error:
             results["metrics"].append({"t": time.time() - START, "error": repr(error)[:120]})
         stop_event.wait(15)
@@ -342,7 +370,7 @@ def main():
     verifier = threading.Thread(target=verify_in_background)
     verifier.start()
     t0 = time.time()
-    env_python = install_vllm(wheelhouse)
+    env_python = install_vllm(wheelhouse, verified_extra_wheels())
     results["install_seconds"] = time.time() - t0
     log(f"vLLM installed in {results['install_seconds']:.0f}s: {results['env_versions']}")
     verifier.join()
@@ -355,6 +383,9 @@ def main():
 
     process = None
     for option_index, extra in enumerate(SERVER_OPTION_LADDER):
+        if time.time() > GLOBAL_DEADLINE - 15 * 60:
+            log("not enough time left to try another server option")
+            break
         t0 = time.time()
         process = start_server(env_python, model_dir, extra)
         if process is not None:
@@ -368,7 +399,7 @@ def main():
         save()
         return
 
-    stop_at = time.time() + GENERATION_SECONDS
+    stop_at = min(time.time() + GENERATION_SECONDS, GLOBAL_DEADLINE)
     jobs = []
     for effort, task_ids in (("low", LOW_TASKS), ("xhigh", XHIGH_TASKS)):
         for task_id in task_ids:
@@ -385,6 +416,13 @@ def main():
     poller.join()
     results["generation_ended"] = time.time() - START
     process.kill()
+
+    capacity_lines = []
+    for server_log in glob.glob("/kaggle/working/vllm_server_*.log"):
+        for line in open(server_log, errors="replace"):
+            if re.search(r"Maximum concurrency|KV cache|GPU blocks|Model loading took|memory", line):
+                capacity_lines.append(line.strip()[-220:])
+    results["server_capacity_log"] = capacity_lines[-25:]
 
     finished = [r for r in results["requests"] if "completion_tokens" in r]
     low_correct_tasks = {r["task"] for r in finished if r["effort"] == "low" and r.get("correct")}
