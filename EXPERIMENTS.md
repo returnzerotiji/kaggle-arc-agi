@@ -50,6 +50,11 @@ the public LB (eval 30 → public 29.72). Use local eval for *relative* comparis
 archive cell no-op in rerun mode; evaluation solutions read only in final cell's non-rerun branch;
 TTT samples (480 checked) contain train pairs only. ALL PASS.
 
+## Submissions log
+| Date (UTC) | Kaggle ref | Notebook | Content | Public | Private |
+|---|---|---|---|---|---|
+| 2026-10-16 12:19 | 57268782 | abijit111/nvarc-baseline-2026 v2 | **Fallback baseline**: sorokin NVARC + 2026 data path + model-path resolver (Kaggle moved model mounts to `/kaggle/input/models/…`; v1 failed on the old path). Smoke run 2.5/4 tasks, submission.json 0 format problems | pending | — |
+
 ## Pre-registered ranking hypotheses (written 2026-10-16, BEFORE any candidate-level data exists)
 
 Upper bounds come from the 10 kgmon misses in the rokaiya run (table in `ranking_failure_analysis.py`).
@@ -116,6 +121,24 @@ Measures: hash check, install/load time, aggregate tok/s (vLLM /metrics), tokens
 expected gain ≈ 0.009·T pts (low) or 0.011·T pts (xhigh) for T tok/s, minus ~3 pts costs.
 GO to build the ensemble only if **T ≥ 500 tok/s** at 16 concurrent requests **and** our setup reproduces
 ARC Prize (≥ 4/8 low-solved tasks and ≥ 2/4 xhigh tasks at pass@1). Otherwise NO-GO.
+
+## E1 results (2026-10-16 12:20–13:11 UTC, abijit111/e1-qwen-throughput v1; `tools/analyze_e1.py`)
+- Setup: weights **81/81 byte-identical** to official (74 s); transformers-5.8.0 + huggingface_hub-1.5.0 PyPI hashes ok;
+  vllm 0.19.0 / torch 2.10.0+cu128 / transformers 5.8.0; install 3.4 min + server start 7.3 min = **10.7 min**;
+  server option set 0 (fp8 KV, language-only, MTP ×2; mean acceptance length ~2.8–3.0).
+- Memory: 21.9 / 23.0 GB per L4 (gpu-memory-utilization 0.90); KV cache 361,600 tokens = 17× 64k-token requests;
+  **peak KV use 42 % at 16 running** → room for ~2× more concurrency (untested).
+- Throughput (vLLM /metrics): **~420–460 tok/s** at 16 running early, ~380–400 later; **362 tok/s** steady (≥ 8 running);
+  301 tok/s overall incl. tail.
+- Low effort, pass@1: **5/20 outputs** correct (1ae2feb7 ×3, 136b0064, 65b59efc_1); reproduced **3/8** ARC-Prize-low tasks
+  (any output), 2/8 fully; 0/4 unsolved-by-all. Tokens/request min 8.3k, median 28.3k, max 46.5k, none truncated.
+- XHigh: 1/5 outputs finished (3dc255db ✓, 35.7k tokens); 4 cut by the 40-min cap — **design flaw**: xhigh requests
+  queued behind 16 low requests (max-num-seqs 16), so xhigh accuracy/tokens are not measured.
+- Quota: ~1.76 GPU-h (≈ 53 min on L4×4).
+- **Pre-registered rule: NO-GO** (T 362–420 < 500; reproduction 3/8 < 4/8; xhigh 1/4 < 2/4 confounded).
+- Projection at measured values: NVARC capped at 700 s → ~8.7 h, Qwen ~2.7 h → low ≈ 130 attempts, gain ≈ +2.0 pts;
+  xhigh ≈ 99 attempts, gain ≈ +2.6 pts; minus NVARC cap ≈ −1.7 and attempt_2 displacement ≈ −1.5 → **net ≈ −1.2 / −0.6 pts**.
+  Optimistic unmeasured case (~600 tok/s at 32 concurrent, reproduction 0.6) → net ≈ +2 pts, within LB noise ±2–4.
 
 ## Rejected hypotheses
 - Hidden-run time starvation — rejected (simulation: all 240 tasks start, ~1.2 h spare).

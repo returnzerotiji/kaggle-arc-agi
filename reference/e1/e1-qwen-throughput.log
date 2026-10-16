@@ -1,0 +1,38 @@
+[{"stream_name":"stdout","time":0.932256277,"data":"[    0.0s] python 3.12.13\n"}
+,{"stream_name":"stdout","time":1.611495475,"data":"[    0.7s] model_dir=/kaggle/input/models/mikedan7/qwen3-8-27b-fp8-official/pytorch/hf-fp8/1 wheelhouse=/kaggle/input/datasets/driessmit1/arc3-vllm-h100-wheelhouse-v3\n"}
+,{"stream_name":"stdout","time":203.382974028,"data":"[  202.5s] vLLM installed in 202s: 0.19.0 2.10.0+cu128 5.8.0\n"}
+,{"stream_name":"stdout","time":203.383012353,"data":"[  202.5s] weights verified: 81 files, problems: []\n"}
+,{"stream_name":"stdout","time":643.423156441,"data":"[  642.5s] server up with option set 0 in 440s: ['--kv-cache-dtype', 'fp8', '--language-model-only', '--speculative-config', '{\"method\": \"qwen3_5_mtp\", \"num_speculative_tokens\": 2}']\n"}
+,{"stream_name":"stdout","time":1048.798671344,"data":"[ 1047.9s] done 13e47133_1 [low] -\u003e 8265 tokens, correct=False \n"}
+,{"stream_name":"stdout","time":1218.525431662,"data":"[ 1217.6s] done 1ae2feb7_0 [low] -\u003e 12856 tokens, correct=True \n"}
+,{"stream_name":"stdout","time":1338.510805374,"data":"[ 1337.6s] done 1ae2feb7_1 [low] -\u003e 15180 tokens, correct=True \n"}
+,{"stream_name":"stdout","time":1436.911426908,"data":"[ 1436.0s] done 1ae2feb7_2 [low] -\u003e 18033 tokens, correct=True \n"}
+,{"stream_name":"stdout","time":1463.865161406,"data":"[ 1462.9s] done 8f215267_0 [low] -\u003e 18960 tokens, correct=False \n"}
+,{"stream_name":"stdout","time":1558.533511684,"data":"[ 1557.6s] done 31f7f899_0 [low] -\u003e 21793 tokens, correct=False \n"}
+,{"stream_name":"stdout","time":1583.696855496,"data":"[ 1582.8s] done 65b59efc_0 [low] -\u003e 21322 tokens, correct=False \n"}
+,{"stream_name":"stdout","time":1721.586008156,"data":"[ 1720.7s] done 136b0064_0 [low] -\u003e 25931 tokens, correct=True \n"}
+,{"stream_name":"stdout","time":1731.819786692,"data":"[ 1730.9s] done 58490d8a_0 [low] -\u003e 25480 tokens, correct=False \n"}
+,{"stream_name":"stdout","time":1822.61804689,"data":"[ 1821.7s] done 291dc1e1_0 [low] -\u003e 28307 tokens, correct=False \n"}
+,{"stream_name":"stdout","time":1830.839373473,"data":"[ 1829.9s] done 65b59efc_1 [low] -\u003e 28531 tokens, correct=True \n"}
+,{"stream_name":"stdout","time":1895.446236129,"data":"[ 1894.5s] done 4a21e3da_1 [low] -\u003e 29243 tokens, correct=False \n"}
+,{"stream_name":"stdout","time":1955.749170806,"data":"[ 1954.8s] done 446ef5d2_1 [low] -\u003e 31023 tokens, correct=False \n"}
+,{"stream_name":"stdout","time":2012.053335431,"data":"[ 2011.1s] done 446ef5d2_0 [low] -\u003e 33394 tokens, correct=False \n"}
+,{"stream_name":"stdout","time":2081.375631162,"data":"[ 2080.4s] done 800d221b_0 [low] -\u003e 26484 tokens, correct=False \n"}
+,{"stream_name":"stdout","time":2151.692266692,"data":"[ 2150.8s] done 4a21e3da_0 [low] -\u003e 37516 tokens, correct=False \n"}
+,{"stream_name":"stdout","time":2464.755731622,"data":"[ 2463.8s] done 13e47133_0 [low] -\u003e 46480 tokens, correct=False \n"}
+,{"stream_name":"stdout","time":2466.897322715,"data":"[ 2466.0s] done b6f77b65_1 [low] -\u003e 28828 tokens, correct=False \n"}
+,{"stream_name":"stdout","time":2504.560685125,"data":"[ 2503.6s] done b6f77b65_0 [low] -\u003e 35299 tokens, correct=False \n"}
+,{"stream_name":"stdout","time":2736.108774227,"data":"[ 2735.2s] done b6f77b65_2 [low] -\u003e 40943 tokens, correct=False \n"}
+,{"stream_name":"stdout","time":2959.100810371,"data":"[ 2958.2s] done 3dc255db_0 [xhigh] -\u003e 35706 tokens, correct=True \n"}
+,{"stream_name":"stdout","time":3043.434082144,"data":"[ 3042.5s] done cb2d8a2c_0 [xhigh] -\u003e None tokens, correct=None TimeoutError('timed out')\n"}
+,{"stream_name":"stdout","time":3043.443383334,"data":"[ 3042.5s] done cb2d8a2c_1 [xhigh] -\u003e None tokens, correct=None TimeoutError('timed out')\n"}
+,{"stream_name":"stdout","time":3043.523994187,"data":"[ 3042.6s] done 0934a4d8_0 [xhigh] -\u003e None tokens, correct=None TimeoutError('timed out')\n"}
+,{"stream_name":"stdout","time":3043.526221902,"data":"[ 3042.6s] done 7b3084d4_0 [xhigh] -\u003e None tokens, correct=None TimeoutError('timed out')\n"}
+,{"stream_name":"stdout","time":3043.536448852,"data":"[ 3042.6s] summary: {'requests': 25, 'finished': 21, 'low_tasks_correct_any_output': ['136b0064', '1ae2feb7', '65b59efc'], 'reproduced_arc_prize_low': 3, 'xhigh_correct': ['3dc255db']}\n"}
+,{"stream_name":"stderr","time":3046.874466618,"data":"/usr/local/lib/python3.12/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":3046.874490729,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":3047.131528261,"data":"/usr/local/lib/python3.12/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":3047.131547132,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":3047.800645163,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":3049.108571794,"data":"[NbConvertApp] Writing 379518 bytes to __results__.html\n"}
+]
