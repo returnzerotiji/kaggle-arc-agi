@@ -1,0 +1,1109 @@
+
+# ------- output after code cell 2 -------
+    
+
+
+
+Found existing installation: tensorflow 2.18.0
+Uninstalling tensorflow-2.18.0:
+  Successfully uninstalled tensorflow-2.18.0
+
+# ------- output after code cell 3 -------
+    
+
+
+
+Writing arc_loader.py
+
+# ------- output after code cell 4 -------
+    
+
+
+
+Writing arc_decoder.py
+
+# ------- output after code cell 5 -------
+    
+
+
+
+Writing arc_solver.py
+
+# ------- output after code cell 6 -------
+    
+
+
+
+Writing starter.py
+
+# ------- output after code cell 7 -------
+    
+
+
+
+🦥 Unsloth: Will patch your computer to enable 2x faster free finetuning.
+🦥 Unsloth Zoo will now patch everything to make training faster!
+[Rank 0] start!
+==((====))==  Unsloth 2025.9.7: Fast Qwen3 patching. Transformers: 4.55.4.
+   \\   /|    NVIDIA L4. Num GPUs = 1. Max memory: 22.034 GB. Platform: Linux.
+O^O/ \_/ \    Torch: 2.8.0+cu128. CUDA: 8.9. CUDA Toolkit: 12.8. Triton: 3.4.0
+\        /    Bfloat16 = TRUE. FA [Xformers = 0.0.32.post2. FA2 = True]
+ "-____-"     Free license: http://github.com/unslothai/unsloth
+Unsloth: Fast downloading is enabled - ignore downloading bars which are red colored!
+Loading checkpoint shards:   0%|                          | 0/2 [00:00<?, ?it/s]🦥 Unsloth: Will patch your computer to enable 2x faster free finetuning.
+🦥 Unsloth Zoo will now patch everything to make training faster!
+Loading checkpoint shards:  50%|█████████         | 1/2 [00:37<00:37, 37.03s/it][Rank 1] start!
+==((====))==  Unsloth 2025.9.7: Fast Qwen3 patching. Transformers: 4.55.4.
+   \\   /|    NVIDIA L4. Num GPUs = 1. Max memory: 22.034 GB. Platform: Linux.
+O^O/ \_/ \    Torch: 2.8.0+cu128. CUDA: 8.9. CUDA Toolkit: 12.8. Triton: 3.4.0
+\        /    Bfloat16 = TRUE. FA [Xformers = 0.0.32.post2. FA2 = True]
+ "-____-"     Free license: http://github.com/unslothai/unsloth
+Unsloth: Fast downloading is enabled - ignore downloading bars which are red colored!
+Loading checkpoint shards: 100%|██████████████████| 2/2 [00:11<00:00,  5.91s/it]
+Loading checkpoint shards: 100%|██████████████████| 2/2 [00:53<00:00, 26.52s/it]
+🦥 Unsloth: Will patch your computer to enable 2x faster free finetuning.
+Unsloth: Training embed_tokens in mixed precision to save VRAM
+Unsloth: Training lm_head in mixed precision to save VRAM
+Unsloth: Training embed_tokens in mixed precision to save VRAM
+Unsloth: Training lm_head in mixed precision to save VRAM
+🦥 Unsloth Zoo will now patch everything to make training faster!
+[Rank 2] start!
+==((====))==  Unsloth 2025.9.7: Fast Qwen3 patching. Transformers: 4.55.4.
+   \\   /|    NVIDIA L4. Num GPUs = 1. Max memory: 22.034 GB. Platform: Linux.
+O^O/ \_/ \    Torch: 2.8.0+cu128. CUDA: 8.9. CUDA Toolkit: 12.8. Triton: 3.4.0
+\        /    Bfloat16 = TRUE. FA [Xformers = 0.0.32.post2. FA2 = True]
+ "-____-"     Free license: http://github.com/unslothai/unsloth
+Unsloth: Fast downloading is enabled - ignore downloading bars which are red colored!
+Loading checkpoint shards: 100%|██████████████████| 2/2 [00:02<00:00,  1.02s/it]
+Unsloth: Training embed_tokens in mixed precision to save VRAM
+Unsloth: Training lm_head in mixed precision to save VRAM
+🦥 Unsloth: Will patch your computer to enable 2x faster free finetuning.
+🦥 Unsloth Zoo will now patch everything to make training faster!
+[Rank 3] start!
+==((====))==  Unsloth 2025.9.7: Fast Qwen3 patching. Transformers: 4.55.4.
+   \\   /|    NVIDIA L4. Num GPUs = 1. Max memory: 22.034 GB. Platform: Linux.
+O^O/ \_/ \    Torch: 2.8.0+cu128. CUDA: 8.9. CUDA Toolkit: 12.8. Triton: 3.4.0
+\        /    Bfloat16 = TRUE. FA [Xformers = 0.0.32.post2. FA2 = True]
+ "-____-"     Free license: http://github.com/unslothai/unsloth
+Unsloth: Fast downloading is enabled - ignore downloading bars which are red colored!
+Loading checkpoint shards: 100%|██████████████████| 2/2 [00:02<00:00,  1.02s/it]
+Unsloth: Training embed_tokens in mixed precision to save VRAM
+Unsloth: Training lm_head in mixed precision to save VRAM
+[Rank 2] allocated 13011MB for training
+[Rank 2] training stats for puzzle 136b0064: TrainOutput(global_step=128, training_loss=0.09193865209817886, metrics={'train_runtime': 89.8937, 'train_samples_per_second': 1.424, 'train_steps_per_second': 1.424, 'total_flos': 2589144337612800.0, 'train_loss': 0.09193865209817886, 'epoch': 1.0})
+[Rank 2] decoding ['136b0064_0.permute4150723698.ex012', '136b0064_0.permute9302675184.ex012', '136b0064_0.rot90.rot90.permute5386701942.ex021', '136b0064_0.rot90.rot90.permute8579032416.ex120']
+[Rank 0] allocated 13011MB for training
+[Rank 0] training stats for puzzle 135a2760: TrainOutput(global_step=128, training_loss=0.0011069192551076412, metrics={'train_runtime': 123.39, 'train_samples_per_second': 1.037, 'train_steps_per_second': 1.037, 'total_flos': 3602426751221760.0, 'train_loss': 0.0011069192551076412, 'epoch': 1.0})
+[Rank 0] decoding ['135a2760_0.permute4150723698.ex10', '135a2760_0.permute9302675184.ex10', '135a2760_0.rot90.rot90.permute5386701942.ex01', '135a2760_0.rot90.rot90.permute8579032416.ex01']
+[Rank 2] scoring 136b0064_0.permute9302675184.ex012 #0
+[Rank 2] scoring 136b0064_0.permute9302675184.ex012 #1
+[Rank 2] decoding ['136b0064_0.rot90.permute4281673590.ex102', '136b0064_0.rot90.permute4950812673.ex201', '136b0064_0.rot90.rot90.rot90.permute1654278039.ex210', '136b0064_0.rot90.rot90.rot90.permute4965803712.ex210']
+[Rank 2] decoding ['136b0064_0.transpose.permute1602397845.ex201', '136b0064_0.transpose.permute9180254367.ex021', '136b0064_0.transpose.rot90.rot90.permute0986123745.ex021', '136b0064_0.transpose.rot90.rot90.permute5436201789.ex021']
+[Rank 2] decoding ['136b0064_0.transpose.rot90.permute4907281356.ex102', '136b0064_0.transpose.rot90.permute5980213764.ex102', '136b0064_0.transpose.rot90.rot90.rot90.permute6142358709.ex021', '136b0064_0.transpose.rot90.rot90.rot90.permute7690351428.ex210']
+[Rank 2] scoring 136b0064_0.transpose.rot90.permute5980213764.ex102 #0
+[Rank 2] allocated 10549MB for inference
+[Rank 2] finished 136b0064 in 180.4s
+[Rank 3] allocated 13011MB for training
+[Rank 3] training stats for puzzle 13e47133: TrainOutput(global_step=128, training_loss=0.004234478808939457, metrics={'train_runtime': 181.3342, 'train_samples_per_second': 0.706, 'train_steps_per_second': 0.706, 'total_flos': 6332215966433280.0, 'train_loss': 0.004234478808939457, 'epoch': 1.0})
+[Rank 3] decoding ['13e47133_0.permute4150723698.ex120', '13e47133_0.permute6720984531.ex021', '13e47133_0.rot90.rot90.permute7931086254.ex012', '13e47133_0.rot90.rot90.permute9302675184.ex120']
+[Rank 0] scoring 135a2760_0.permute4150723698.ex10 #0
+[Rank 0] scoring 135a2760_0.permute4150723698.ex10 #1
+[Rank 0] scoring 135a2760_0.rot90.rot90.permute5386701942.ex01 #0
+[Rank 0] decoding ['135a2760_0.rot90.permute4281673590.ex10', '135a2760_0.rot90.permute4950812673.ex01', '135a2760_0.rot90.rot90.rot90.permute1654278039.ex01', '135a2760_0.rot90.rot90.rot90.permute4965803712.ex01']
+[Rank 3] scoring 13e47133_0.rot90.rot90.permute7931086254.ex012 #0
+[Rank 3] scoring 13e47133_0.rot90.rot90.permute9302675184.ex120 #0
+[Rank 3] decoding ['13e47133_0.rot90.permute1258796043.ex201', '13e47133_0.rot90.permute5386701942.ex021', '13e47133_0.rot90.rot90.rot90.permute2908315674.ex012', '13e47133_0.rot90.rot90.rot90.permute8579032416.ex012']
+[Rank 1] allocated 13011MB for training
+[Rank 1] training stats for puzzle 0934a4d8: TrainOutput(global_step=128, training_loss=0.0037089106626808643, metrics={'train_runtime': 390.9944, 'train_samples_per_second': 0.327, 'train_steps_per_second': 0.327, 'total_flos': 1.232880211132416e+16, 'train_loss': 0.0037089106626808643, 'epoch': 1.0})
+[Rank 1] decoding ['0934a4d8_0.permute4150723698.ex0312', '0934a4d8_0.permute9302675184.ex1302', '0934a4d8_0.rot90.rot90.permute5386701942.ex0213', '0934a4d8_0.rot90.rot90.permute8579032416.ex3201']
+[Rank 1] scoring 0934a4d8_0.permute4150723698.ex0312 #0
+[Rank 1] scoring 0934a4d8_0.permute4150723698.ex0312 #1
+[Rank 1] scoring 0934a4d8_0.rot90.rot90.permute5386701942.ex0213 #0
+[Rank 2] allocated 13012MB for training
+[Rank 2] training stats for puzzle 142ca369: TrainOutput(global_step=128, training_loss=0.006479726638644934, metrics={'train_runtime': 224.4566, 'train_samples_per_second': 0.57, 'train_steps_per_second': 0.57, 'total_flos': 7614002237276160.0, 'train_loss': 0.006479726638644934, 'epoch': 1.0})
+[Rank 2] decoding ['142ca369_0.permute4150723698.ex120', '142ca369_0.permute6720984531.ex021', '142ca369_0.rot90.rot90.permute7931086254.ex012', '142ca369_0.rot90.rot90.permute9302675184.ex120']
+[Rank 1] scoring 0934a4d8_0.rot90.rot90.permute8579032416.ex3201 #0
+[Rank 1] scoring 0934a4d8_0.permute9302675184.ex1302 #0
+[Rank 1] decoding ['0934a4d8_0.rot90.permute4281673590.ex0213', '0934a4d8_0.rot90.permute4950812673.ex2013', '0934a4d8_0.rot90.rot90.rot90.permute1654278039.ex3120', '0934a4d8_0.rot90.rot90.rot90.permute4965803712.ex1023']
+[Rank 1] scoring 0934a4d8_0.rot90.permute4281673590.ex0213 #0
+[Rank 2] scoring 142ca369_0.permute4150723698.ex120 #0
+[Rank 3] decoding ['13e47133_1.permute1602397845.ex201', '13e47133_1.permute6827490351.ex102', '13e47133_1.rot90.rot90.permute9180254367.ex210', '13e47133_1.rot90.rot90.permute9368452107.ex102']
+[Rank 0] scoring 135a2760_0.rot90.permute4950812673.ex01 #1
+[Rank 1] scoring 0934a4d8_0.rot90.permute4281673590.ex0213 #1
+[Rank 2] scoring 142ca369_0.rot90.rot90.permute7931086254.ex012 #0
+[Rank 0] scoring 135a2760_0.rot90.rot90.rot90.permute4965803712.ex01 #0
+[Rank 2] decoding ['142ca369_0.rot90.permute1258796043.ex201', '142ca369_0.rot90.permute5386701942.ex021', '142ca369_0.rot90.rot90.rot90.permute2908315674.ex012', '142ca369_0.rot90.rot90.rot90.permute8579032416.ex012']
+[Rank 1] scoring 0934a4d8_0.rot90.permute4950812673.ex2013 #0
+[Rank 0] decoding ['135a2760_0.transpose.permute1602397845.ex01', '135a2760_0.transpose.permute9180254367.ex01', '135a2760_0.transpose.rot90.rot90.permute0986123745.ex01', '135a2760_0.transpose.rot90.rot90.permute5436201789.ex10']
+[Rank 1] scoring 0934a4d8_0.rot90.permute4950812673.ex2013 #1
+[Rank 1] scoring 0934a4d8_0.rot90.rot90.rot90.permute1654278039.ex3120 #0
+[Rank 1] scoring 0934a4d8_0.rot90.rot90.rot90.permute1654278039.ex3120 #1
+[Rank 2] scoring 142ca369_0.rot90.permute1258796043.ex201 #0
+[Rank 1] scoring 0934a4d8_0.rot90.rot90.rot90.permute4965803712.ex1023 #0
+[Rank 2] scoring 142ca369_0.rot90.rot90.rot90.permute2908315674.ex012 #0
+[Rank 2] decoding ['142ca369_1.permute1602397845.ex201', '142ca369_1.permute6827490351.ex102', '142ca369_1.rot90.rot90.permute9180254367.ex210', '142ca369_1.rot90.rot90.permute9368452107.ex102']
+[Rank 1] scoring 0934a4d8_0.rot90.rot90.rot90.permute4965803712.ex1023 #1
+[Rank 1] decoding ['0934a4d8_0.transpose.permute1602397845.ex2013', '0934a4d8_0.transpose.permute9180254367.ex1230', '0934a4d8_0.transpose.rot90.rot90.permute0986123745.ex2103', '0934a4d8_0.transpose.rot90.rot90.permute5436201789.ex2301']
+[Rank 1] scoring 0934a4d8_0.transpose.permute1602397845.ex2013 #0
+[Rank 1] scoring 0934a4d8_0.transpose.rot90.rot90.permute0986123745.ex2103 #0
+[Rank 1] scoring 0934a4d8_0.transpose.rot90.rot90.permute5436201789.ex2301 #0
+[Rank 3] decoding ['13e47133_1.rot90.permute5436201789.ex021', '13e47133_1.rot90.permute8024967315.ex210', '13e47133_1.rot90.rot90.rot90.permute0986123745.ex012', '13e47133_1.rot90.rot90.rot90.permute7068392154.ex201']
+[Rank 2] scoring 142ca369_1.permute1602397845.ex201 #0
+[Rank 1] decoding ['0934a4d8_0.transpose.rot90.permute4907281356.ex3210', '0934a4d8_0.transpose.rot90.permute5980213764.ex1023', '0934a4d8_0.transpose.rot90.rot90.rot90.permute6142358709.ex3120', '0934a4d8_0.transpose.rot90.rot90.rot90.permute7690351428.ex0231']
+[Rank 2] scoring 142ca369_1.rot90.rot90.permute9180254367.ex210 #0
+[Rank 1] scoring 0934a4d8_0.transpose.rot90.permute4907281356.ex3210 #0
+[Rank 2] decoding ['142ca369_1.rot90.permute5436201789.ex021', '142ca369_1.rot90.permute8024967315.ex210', '142ca369_1.rot90.rot90.rot90.permute0986123745.ex012', '142ca369_1.rot90.rot90.rot90.permute7068392154.ex201']
+[Rank 1] scoring 0934a4d8_0.transpose.rot90.rot90.rot90.permute6142358709.ex3120 #0
+[Rank 1] scoring 0934a4d8_0.transpose.rot90.rot90.rot90.permute7690351428.ex0231 #0
+[Rank 1] allocated 14719MB for inference
+[Rank 1] finished 0934a4d8 in 606.2s
+[Rank 0] scoring 135a2760_0.transpose.permute9180254367.ex01 #0
+[Rank 0] scoring 135a2760_0.transpose.rot90.rot90.permute5436201789.ex10 #1
+[Rank 0] decoding ['135a2760_0.transpose.rot90.permute4907281356.ex10', '135a2760_0.transpose.rot90.permute5980213764.ex01', '135a2760_0.transpose.rot90.rot90.rot90.permute6142358709.ex01', '135a2760_0.transpose.rot90.rot90.rot90.permute7690351428.ex01']
+[Rank 2] scoring 142ca369_1.rot90.permute5436201789.ex021 #0
+[Rank 2] scoring 142ca369_1.rot90.rot90.rot90.permute0986123745.ex012 #0
+[Rank 2] scoring 142ca369_1.rot90.rot90.rot90.permute0986123745.ex012 #1
+[Rank 2] decoding ['142ca369_0.transpose.permute4950812673.ex012', '142ca369_0.transpose.permute9316478025.ex012', '142ca369_0.transpose.rot90.rot90.permute4281673590.ex201', '142ca369_0.transpose.rot90.rot90.permute7284135096.ex102']
+[Rank 3] scoring 13e47133_1.rot90.rot90.rot90.permute0986123745.ex012 #0
+[Rank 3] decoding ['13e47133_0.transpose.permute4950812673.ex012', '13e47133_0.transpose.permute9316478025.ex012', '13e47133_0.transpose.rot90.rot90.permute4281673590.ex201', '13e47133_0.transpose.rot90.rot90.permute7284135096.ex102']
+[Rank 0] allocated 11892MB for inference
+[Rank 0] finished 135a2760 in 710.6s
+[Rank 2] scoring 142ca369_0.transpose.permute4950812673.ex012 #1
+[Rank 3] decoding ['13e47133_0.transpose.rot90.permute1654278039.ex021', '13e47133_0.transpose.rot90.permute3170468295.ex201', '13e47133_0.transpose.rot90.rot90.rot90.permute4965803712.ex120', '13e47133_0.transpose.rot90.rot90.rot90.permute7568409321.ex210']
+[Rank 2] scoring 142ca369_0.transpose.permute9316478025.ex012 #1
+[Rank 2] scoring 142ca369_0.transpose.rot90.rot90.permute4281673590.ex201 #0
+[Rank 2] scoring 142ca369_0.transpose.rot90.rot90.permute4281673590.ex201 #1
+[Rank 0] allocated 13012MB for training
+[Rank 0] training stats for puzzle 16de56c4: TrainOutput(global_step=128, training_loss=0.011087573133409023, metrics={'train_runtime': 90.2549, 'train_samples_per_second': 1.418, 'train_steps_per_second': 1.418, 'total_flos': 2800111654010880.0, 'train_loss': 0.011087573133409023, 'epoch': 1.0})
+[Rank 0] decoding ['16de56c4_0.permute4150723698.ex120', '16de56c4_0.permute6720984531.ex021', '16de56c4_0.rot90.rot90.permute7931086254.ex012', '16de56c4_0.rot90.rot90.permute9302675184.ex120']
+[Rank 2] scoring 142ca369_0.transpose.rot90.rot90.permute7284135096.ex102 #0
+[Rank 2] decoding ['142ca369_0.transpose.rot90.permute1654278039.ex021', '142ca369_0.transpose.rot90.permute3170468295.ex201', '142ca369_0.transpose.rot90.rot90.rot90.permute4965803712.ex120', '142ca369_0.transpose.rot90.rot90.rot90.permute7568409321.ex210']
+[Rank 0] decoding ['16de56c4_0.rot90.permute1258796043.ex201', '16de56c4_0.rot90.permute5386701942.ex021', '16de56c4_0.rot90.rot90.rot90.permute2908315674.ex012', '16de56c4_0.rot90.rot90.rot90.permute8579032416.ex012']
+[Rank 2] decoding ['142ca369_1.transpose.permute5980213764.ex021', '142ca369_1.transpose.permute6703249158.ex021', '142ca369_1.transpose.rot90.rot90.permute4907281356.ex012', '142ca369_1.transpose.rot90.rot90.permute7562830149.ex102']
+[Rank 0] decoding ['16de56c4_1.permute1602397845.ex201', '16de56c4_1.permute6827490351.ex102', '16de56c4_1.rot90.rot90.permute9180254367.ex210', '16de56c4_1.rot90.rot90.permute9368452107.ex102']
+[Rank 3] decoding ['13e47133_1.transpose.permute5980213764.ex021', '13e47133_1.transpose.permute6703249158.ex021', '13e47133_1.transpose.rot90.rot90.permute4907281356.ex012', '13e47133_1.transpose.rot90.rot90.permute7562830149.ex102']
+[Rank 0] scoring 16de56c4_1.permute6827490351.ex102 #0
+[Rank 0] decoding ['16de56c4_1.rot90.permute5436201789.ex021', '16de56c4_1.rot90.permute8024967315.ex210', '16de56c4_1.rot90.rot90.rot90.permute0986123745.ex012', '16de56c4_1.rot90.rot90.rot90.permute7068392154.ex201']
+[Rank 2] scoring 142ca369_1.transpose.permute5980213764.ex021 #1
+[Rank 2] decoding ['142ca369_1.transpose.rot90.permute7613284905.ex120', '142ca369_1.transpose.rot90.permute7690351428.ex120', '142ca369_1.transpose.rot90.rot90.rot90.permute6142358709.ex201', '142ca369_1.transpose.rot90.rot90.rot90.permute6150492378.ex012']
+[Rank 0] scoring 16de56c4_1.rot90.permute5436201789.ex021 #0
+[Rank 0] scoring 16de56c4_1.rot90.permute5436201789.ex021 #1
+[Rank 0] scoring 16de56c4_1.rot90.permute8024967315.ex210 #0
+[Rank 0] decoding ['16de56c4_0.transpose.permute4950812673.ex012', '16de56c4_0.transpose.permute9316478025.ex012', '16de56c4_0.transpose.rot90.rot90.permute4281673590.ex201', '16de56c4_0.transpose.rot90.rot90.permute7284135096.ex102']
+[Rank 2] allocated 12443MB for inference
+[Rank 2] finished 142ca369 in 745.6s
+[Rank 0] scoring 16de56c4_0.transpose.rot90.rot90.permute7284135096.ex102 #0
+[Rank 0] decoding ['16de56c4_0.transpose.rot90.permute1654278039.ex021', '16de56c4_0.transpose.rot90.permute3170468295.ex201', '16de56c4_0.transpose.rot90.rot90.rot90.permute4965803712.ex120', '16de56c4_0.transpose.rot90.rot90.rot90.permute7568409321.ex210']
+[Rank 3] decoding ['13e47133_1.transpose.rot90.permute7613284905.ex120', '13e47133_1.transpose.rot90.permute7690351428.ex120', '13e47133_1.transpose.rot90.rot90.rot90.permute6142358709.ex201', '13e47133_1.transpose.rot90.rot90.rot90.permute6150492378.ex012']
+[Rank 1] allocated 13012MB for training
+[Rank 1] training stats for puzzle 16b78196: TrainOutput(global_step=128, training_loss=0.004821521230041981, metrics={'train_runtime': 376.4046, 'train_samples_per_second': 0.34, 'train_steps_per_second': 0.34, 'total_flos': 1.192924279996416e+16, 'train_loss': 0.004821521230041981, 'epoch': 1.0})
+[Rank 1] decoding ['16b78196_0.permute4150723698.ex10', '16b78196_0.permute9302675184.ex10', '16b78196_0.rot90.rot90.permute5386701942.ex01', '16b78196_0.rot90.rot90.permute8579032416.ex01']
+[Rank 0] scoring 16de56c4_0.transpose.rot90.rot90.rot90.permute4965803712.ex120 #0
+[Rank 0] scoring 16de56c4_0.transpose.rot90.rot90.rot90.permute4965803712.ex120 #1
+[Rank 0] decoding ['16de56c4_1.transpose.permute5980213764.ex021', '16de56c4_1.transpose.permute6703249158.ex021', '16de56c4_1.transpose.rot90.rot90.permute4907281356.ex012', '16de56c4_1.transpose.rot90.rot90.permute7562830149.ex102']
+[Rank 0] scoring 16de56c4_1.transpose.permute5980213764.ex021 #1
+[Rank 0] scoring 16de56c4_1.transpose.permute6703249158.ex021 #0
+[Rank 0] scoring 16de56c4_1.transpose.permute6703249158.ex021 #1
+[Rank 0] decoding ['16de56c4_1.transpose.rot90.permute7613284905.ex120', '16de56c4_1.transpose.rot90.permute7690351428.ex120', '16de56c4_1.transpose.rot90.rot90.rot90.permute6142358709.ex201', '16de56c4_1.transpose.rot90.rot90.rot90.permute6150492378.ex012']
+[Rank 2] allocated 13012MB for training
+[Rank 2] training stats for puzzle 1818057f: TrainOutput(global_step=128, training_loss=0.007502147462219, metrics={'train_runtime': 110.9914, 'train_samples_per_second': 1.153, 'train_steps_per_second': 1.153, 'total_flos': 3624802072657920.0, 'train_loss': 0.007502147462219, 'epoch': 1.0})
+[Rank 2] decoding ['1818057f_0.permute4150723698.ex012', '1818057f_0.permute9302675184.ex012', '1818057f_0.rot90.rot90.permute5386701942.ex021', '1818057f_0.rot90.rot90.permute8579032416.ex120']
+[Rank 0] scoring 16de56c4_1.transpose.rot90.rot90.rot90.permute6142358709.ex201 #0
+[Rank 0] scoring 16de56c4_1.transpose.rot90.rot90.rot90.permute6150492378.ex012 #0
+[Rank 0] allocated 10535MB for inference
+[Rank 0] finished 16de56c4 in 366.2s
+[Rank 3] allocated 12939MB for inference
+[Rank 3] finished 13e47133 in 1043.2s
+[Rank 2] scoring 1818057f_0.permute4150723698.ex012 #0
+[Rank 2] decoding ['1818057f_0.rot90.permute4281673590.ex102', '1818057f_0.rot90.permute4950812673.ex201', '1818057f_0.rot90.rot90.rot90.permute1654278039.ex210', '1818057f_0.rot90.rot90.rot90.permute4965803712.ex210']
+[Rank 1] scoring 16b78196_0.permute9302675184.ex10 #0
+[Rank 1] scoring 16b78196_0.permute4150723698.ex10 #0
+[Rank 2] decoding ['1818057f_0.transpose.permute1602397845.ex201', '1818057f_0.transpose.permute9180254367.ex021', '1818057f_0.transpose.rot90.rot90.permute0986123745.ex021', '1818057f_0.transpose.rot90.rot90.permute5436201789.ex021']
+[Rank 1] decoding ['16b78196_0.rot90.permute4281673590.ex10', '16b78196_0.rot90.permute4950812673.ex01', '16b78196_0.rot90.rot90.rot90.permute1654278039.ex01', '16b78196_0.rot90.rot90.rot90.permute4965803712.ex01']
+[Rank 3] allocated 13012MB for training
+[Rank 3] training stats for puzzle 1ae2feb7: TrainOutput(global_step=128, training_loss=0.014623535796999931, metrics={'train_runtime': 113.6475, 'train_samples_per_second': 1.126, 'train_steps_per_second': 1.126, 'total_flos': 3816590542110720.0, 'train_loss': 0.014623535796999931, 'epoch': 1.0})
+[Rank 3] decoding ['1ae2feb7_0.permute4150723698.ex120', '1ae2feb7_0.permute7931086254.ex201', '1ae2feb7_0.rot90.rot90.permute0165489723.ex201', '1ae2feb7_0.rot90.rot90.permute8579032416.ex201']
+[Rank 2] scoring 1818057f_0.transpose.rot90.rot90.permute0986123745.ex021 #1
+[Rank 2] decoding ['1818057f_0.transpose.rot90.permute4907281356.ex102', '1818057f_0.transpose.rot90.permute5980213764.ex102', '1818057f_0.transpose.rot90.rot90.rot90.permute6142358709.ex021', '1818057f_0.transpose.rot90.rot90.rot90.permute7690351428.ex210']
+[Rank 1] decoding ['16b78196_0.transpose.permute1602397845.ex01', '16b78196_0.transpose.permute9180254367.ex01', '16b78196_0.transpose.rot90.rot90.permute0986123745.ex01', '16b78196_0.transpose.rot90.rot90.permute5436201789.ex10']
+[Rank 3] scoring 1ae2feb7_0.permute4150723698.ex120 #0
+[Rank 3] scoring 1ae2feb7_0.permute4150723698.ex120 #1
+[Rank 3] scoring 1ae2feb7_0.permute7931086254.ex201 #0
+[Rank 3] decoding ['1ae2feb7_0.rot90.permute1654278039.ex102', '1ae2feb7_0.rot90.permute7568409321.ex102', '1ae2feb7_0.rot90.rot90.rot90.permute1456732089.ex120', '1ae2feb7_0.rot90.rot90.rot90.permute9316478025.ex201']
+[Rank 2] allocated 11153MB for inference
+[Rank 2] finished 1818057f in 339.6s
+[Rank 3] scoring 1ae2feb7_0.rot90.permute1654278039.ex102 #0
+[Rank 3] scoring 1ae2feb7_0.rot90.rot90.rot90.permute1456732089.ex120 #1
+[Rank 3] scoring 1ae2feb7_0.rot90.rot90.rot90.permute9316478025.ex201 #0
+[Rank 3] scoring 1ae2feb7_0.rot90.rot90.rot90.permute9316478025.ex201 #1
+[Rank 3] decoding ['1ae2feb7_1.permute1602397845.ex021', '1ae2feb7_1.permute9368452107.ex102', '1ae2feb7_1.rot90.rot90.permute0986123745.ex102', '1ae2feb7_1.rot90.rot90.permute1678240593.ex012']
+[Rank 3] scoring 1ae2feb7_1.permute1602397845.ex021 #0
+[Rank 3] scoring 1ae2feb7_1.rot90.rot90.permute0986123745.ex102 #0
+[Rank 3] scoring 1ae2feb7_1.rot90.rot90.permute1678240593.ex012 #0
+[Rank 3] decoding ['1ae2feb7_1.rot90.permute6150492378.ex201', '1ae2feb7_1.rot90.permute7690351428.ex021', '1ae2feb7_1.rot90.rot90.rot90.permute6572109834.ex021', '1ae2feb7_1.rot90.rot90.rot90.permute6703249158.ex201']
+[Rank 2] allocated 13012MB for training
+[Rank 2] training stats for puzzle 20270e3b: TrainOutput(global_step=128, training_loss=0.026488320901989937, metrics={'train_runtime': 71.5755, 'train_samples_per_second': 1.788, 'train_steps_per_second': 1.788, 'total_flos': 1703720903639040.0, 'train_loss': 0.026488320901989937, 'epoch': 1.0})
+[Rank 2] decoding ['20270e3b_0.permute4150723698.ex3120', '20270e3b_0.permute6720984531.ex1023', '20270e3b_0.rot90.rot90.permute7931086254.ex1032', '20270e3b_0.rot90.rot90.permute9302675184.ex3012']
+[Rank 1] scoring 16b78196_0.transpose.permute1602397845.ex01 #0
+[Rank 2] scoring 20270e3b_0.rot90.rot90.permute7931086254.ex1032 #0
+[Rank 2] scoring 20270e3b_0.rot90.rot90.permute7931086254.ex1032 #1
+[Rank 2] scoring 20270e3b_0.permute4150723698.ex3120 #0
+[Rank 2] scoring 20270e3b_0.permute6720984531.ex1023 #0
+[Rank 2] scoring 20270e3b_0.permute6720984531.ex1023 #1
+[Rank 2] decoding ['20270e3b_0.rot90.permute1258796043.ex3201', '20270e3b_0.rot90.permute5386701942.ex1203', '20270e3b_0.rot90.rot90.rot90.permute2908315674.ex3201', '20270e3b_0.rot90.rot90.rot90.permute8579032416.ex0213']
+[Rank 1] scoring 16b78196_0.transpose.rot90.rot90.permute0986123745.ex01 #0
+[Rank 3] scoring 1ae2feb7_1.rot90.permute6150492378.ex201 #0
+[Rank 3] decoding ['1ae2feb7_2.permute4950812673.ex120', '1ae2feb7_2.permute7284135096.ex201', '1ae2feb7_2.rot90.rot90.permute3450786921.ex210', '1ae2feb7_2.rot90.rot90.permute4965803712.ex102']
+[Rank 1] scoring 16b78196_0.transpose.rot90.rot90.permute0986123745.ex01 #1
+[Rank 2] scoring 20270e3b_0.rot90.permute5386701942.ex1203 #0
+[Rank 2] scoring 20270e3b_0.rot90.permute1258796043.ex3201 #0
+[Rank 2] scoring 20270e3b_0.rot90.rot90.rot90.permute2908315674.ex3201 #0
+[Rank 2] scoring 20270e3b_0.rot90.rot90.rot90.permute2908315674.ex3201 #1
+[Rank 2] decoding ['20270e3b_1.permute1602397845.ex0132', '20270e3b_1.permute6827490351.ex0132', '20270e3b_1.rot90.rot90.permute9180254367.ex3012', '20270e3b_1.rot90.rot90.permute9368452107.ex3012']
+[Rank 1] decoding ['16b78196_0.transpose.rot90.permute4907281356.ex10', '16b78196_0.transpose.rot90.permute5980213764.ex01', '16b78196_0.transpose.rot90.rot90.rot90.permute6142358709.ex01', '16b78196_0.transpose.rot90.rot90.rot90.permute7690351428.ex01']
+[Rank 2] scoring 20270e3b_1.permute1602397845.ex0132 #0
+[Rank 3] scoring 1ae2feb7_2.permute4950812673.ex120 #0
+[Rank 2] decoding ['20270e3b_1.rot90.permute5436201789.ex1320', '20270e3b_1.rot90.permute8024967315.ex0321', '20270e3b_1.rot90.rot90.rot90.permute0986123745.ex3021', '20270e3b_1.rot90.rot90.rot90.permute7068392154.ex3120']
+[Rank 3] scoring 1ae2feb7_2.permute7284135096.ex201 #0
+[Rank 3] scoring 1ae2feb7_2.rot90.rot90.permute3450786921.ex210 #0
+[Rank 3] scoring 1ae2feb7_2.rot90.rot90.permute4965803712.ex102 #0
+[Rank 3] decoding ['1ae2feb7_2.rot90.permute0845731926.ex021', '1ae2feb7_2.rot90.permute9302675184.ex021', '1ae2feb7_2.rot90.rot90.rot90.permute1258796043.ex120', '1ae2feb7_2.rot90.rot90.rot90.permute1948706532.ex201']
+[Rank 2] scoring 20270e3b_1.rot90.permute5436201789.ex1320 #0
+[Rank 2] scoring 20270e3b_1.rot90.permute5436201789.ex1320 #1
+[Rank 2] decoding ['20270e3b_0.transpose.permute4950812673.ex0231', '20270e3b_0.transpose.permute9316478025.ex0132', '20270e3b_0.transpose.rot90.rot90.permute4281673590.ex0213', '20270e3b_0.transpose.rot90.rot90.permute7284135096.ex0123']
+[Rank 3] scoring 1ae2feb7_2.rot90.rot90.rot90.permute1258796043.ex120 #0
+[Rank 3] decoding ['1ae2feb7_0.transpose.permute5980213764.ex201', '1ae2feb7_0.transpose.permute7562830149.ex210', '1ae2feb7_0.transpose.rot90.rot90.permute6142358709.ex102', '1ae2feb7_0.transpose.rot90.rot90.permute9578240136.ex012']
+[Rank 0] allocated 13012MB for training
+[Rank 0] training stats for puzzle 195c6913: TrainOutput(global_step=128, training_loss=0.01482646819204092, metrics={'train_runtime': 354.345, 'train_samples_per_second': 0.361, 'train_steps_per_second': 0.361, 'total_flos': 1.105340878946304e+16, 'train_loss': 0.01482646819204092, 'epoch': 1.0})
+[Rank 0] decoding ['195c6913_0.permute4150723698.ex120', '195c6913_0.permute6720984531.ex021', '195c6913_0.rot90.rot90.permute7931086254.ex012', '195c6913_0.rot90.rot90.permute9302675184.ex120']
+[Rank 2] scoring 20270e3b_0.transpose.rot90.rot90.permute4281673590.ex0213 #0
+[Rank 2] scoring 20270e3b_0.transpose.rot90.rot90.permute4281673590.ex0213 #1
+[Rank 2] scoring 20270e3b_0.transpose.permute9316478025.ex0132 #0
+[Rank 2] scoring 20270e3b_0.transpose.permute9316478025.ex0132 #1
+[Rank 2] decoding ['20270e3b_0.transpose.rot90.permute1654278039.ex2031', '20270e3b_0.transpose.rot90.permute3170468295.ex0132', '20270e3b_0.transpose.rot90.rot90.rot90.permute4965803712.ex2013', '20270e3b_0.transpose.rot90.rot90.rot90.permute7568409321.ex0213']
+[Rank 2] scoring 20270e3b_0.transpose.rot90.rot90.rot90.permute4965803712.ex2013 #0
+[Rank 2] scoring 20270e3b_0.transpose.rot90.permute1654278039.ex2031 #0
+[Rank 2] decoding ['20270e3b_1.transpose.permute5980213764.ex0231', '20270e3b_1.transpose.permute6703249158.ex0123', '20270e3b_1.transpose.rot90.rot90.permute4907281356.ex1032', '20270e3b_1.transpose.rot90.rot90.permute7562830149.ex0312']
+[Rank 3] scoring 1ae2feb7_0.transpose.permute5980213764.ex201 #0
+[Rank 3] scoring 1ae2feb7_0.transpose.permute5980213764.ex201 #1
+[Rank 3] scoring 1ae2feb7_0.transpose.rot90.rot90.permute6142358709.ex102 #0
+[Rank 3] decoding ['1ae2feb7_0.transpose.rot90.permute5431627809.ex021', '1ae2feb7_0.transpose.rot90.permute9180254367.ex201', '1ae2feb7_0.transpose.rot90.rot90.rot90.permute8024967315.ex210', '1ae2feb7_0.transpose.rot90.rot90.rot90.permute8271654930.ex021']
+[Rank 2] scoring 20270e3b_1.transpose.permute5980213764.ex0231 #0
+[Rank 2] scoring 20270e3b_1.transpose.rot90.rot90.permute7562830149.ex0312 #0
+[Rank 2] decoding ['20270e3b_1.transpose.rot90.permute7613284905.ex0312', '20270e3b_1.transpose.rot90.permute7690351428.ex0132', '20270e3b_1.transpose.rot90.rot90.rot90.permute6142358709.ex1230', '20270e3b_1.transpose.rot90.rot90.rot90.permute6150492378.ex2103']
+[Rank 2] scoring 20270e3b_1.transpose.rot90.rot90.rot90.permute6150492378.ex2103 #0
+[Rank 2] scoring 20270e3b_1.transpose.rot90.rot90.rot90.permute6142358709.ex1230 #1
+[Rank 2] scoring 20270e3b_1.transpose.rot90.rot90.rot90.permute6142358709.ex1230 #2
+[Rank 3] scoring 1ae2feb7_0.transpose.rot90.rot90.rot90.permute8024967315.ex210 #0
+[Rank 2] allocated 10033MB for inference
+[Rank 2] finished 20270e3b in 206.6s
+[Rank 3] scoring 1ae2feb7_0.transpose.rot90.rot90.rot90.permute8271654930.ex021 #0
+[Rank 3] decoding ['1ae2feb7_1.transpose.permute2908315674.ex102', '1ae2feb7_1.transpose.permute5386701942.ex201', '1ae2feb7_1.transpose.rot90.rot90.permute6720984531.ex021', '1ae2feb7_1.transpose.rot90.rot90.permute9756482013.ex120']
+[Rank 1] scoring 16b78196_0.transpose.rot90.rot90.rot90.permute6142358709.ex01 #0
+[Rank 1] allocated 14948MB for inference
+[Rank 1] finished 16b78196 in 912.2s
+[Rank 3] scoring 1ae2feb7_1.transpose.rot90.rot90.permute9756482013.ex120 #0
+[Rank 3] decoding ['1ae2feb7_1.transpose.rot90.permute0859274163.ex012', '1ae2feb7_1.transpose.rot90.permute4281673590.ex102', '1ae2feb7_1.transpose.rot90.rot90.rot90.permute3170468295.ex120', '1ae2feb7_1.transpose.rot90.rot90.rot90.permute8356214097.ex102']
+[Rank 3] decoding ['1ae2feb7_2.transpose.permute5436201789.ex102', '1ae2feb7_2.transpose.permute7068392154.ex102', '1ae2feb7_2.transpose.rot90.rot90.permute6827490351.ex210', '1ae2feb7_2.transpose.rot90.rot90.permute8431095762.ex201']
+[Rank 3] decoding ['1ae2feb7_2.transpose.rot90.permute4095713862.ex120', '1ae2feb7_2.transpose.rot90.permute4907281356.ex210', '1ae2feb7_2.transpose.rot90.rot90.rot90.permute5198207463.ex102', '1ae2feb7_2.transpose.rot90.rot90.rot90.permute7613284905.ex021']
+[Rank 3] scoring 1ae2feb7_2.transpose.rot90.permute4095713862.ex120 #0
+[Rank 3] scoring 1ae2feb7_2.transpose.rot90.permute4095713862.ex120 #1
+[Rank 3] scoring 1ae2feb7_2.transpose.rot90.permute4907281356.ex210 #0
+[Rank 3] scoring 1ae2feb7_2.transpose.rot90.permute4907281356.ex210 #1
+[Rank 3] allocated 10903MB for inference
+[Rank 3] finished 1ae2feb7 in 497.6s
+[Rank 0] scoring 195c6913_0.permute4150723698.ex120 #0
+[Rank 1] allocated 13012MB for training
+[Rank 1] training stats for puzzle 21897d95: TrainOutput(global_step=128, training_loss=0.04172586277127266, metrics={'train_runtime': 112.2868, 'train_samples_per_second': 1.14, 'train_steps_per_second': 1.14, 'total_flos': 3679142139002880.0, 'train_loss': 0.04172586277127266, 'epoch': 1.0})
+[Rank 1] decoding ['21897d95_0.permute4150723698.ex3120', '21897d95_0.permute6720984531.ex1023', '21897d95_0.rot90.rot90.permute7931086254.ex1032', '21897d95_0.rot90.rot90.permute9302675184.ex3012']
+[Rank 0] scoring 195c6913_0.permute6720984531.ex021 #1
+[Rank 0] decoding ['195c6913_0.rot90.permute1258796043.ex201', '195c6913_0.rot90.permute5386701942.ex021', '195c6913_0.rot90.rot90.rot90.permute2908315674.ex012', '195c6913_0.rot90.rot90.rot90.permute8579032416.ex012']
+[Rank 1] decoding ['21897d95_0.rot90.permute1258796043.ex3201', '21897d95_0.rot90.permute5386701942.ex1203', '21897d95_0.rot90.rot90.rot90.permute2908315674.ex3201', '21897d95_0.rot90.rot90.rot90.permute8579032416.ex0213']
+[Rank 1] decoding ['21897d95_1.permute1602397845.ex0132', '21897d95_1.permute6827490351.ex0132', '21897d95_1.rot90.rot90.permute9180254367.ex3012', '21897d95_1.rot90.rot90.permute9368452107.ex3012']
+[Rank 2] allocated 13012MB for training
+[Rank 2] training stats for puzzle 20a9e565: TrainOutput(global_step=128, training_loss=0.049862030893564224, metrics={'train_runtime': 272.7656, 'train_samples_per_second': 0.469, 'train_steps_per_second': 0.469, 'total_flos': 9165890602598400.0, 'train_loss': 0.049862030893564224, 'epoch': 1.0})
+[Rank 2] decoding ['20a9e565_0.permute4150723698.ex120', '20a9e565_0.permute6720984531.ex021', '20a9e565_0.rot90.rot90.permute7931086254.ex012', '20a9e565_0.rot90.rot90.permute9302675184.ex120']
+[Rank 2] scoring 20a9e565_0.rot90.rot90.permute9302675184.ex120 #0
+[Rank 2] scoring 20a9e565_0.rot90.rot90.permute7931086254.ex012 #0
+[Rank 2] scoring 20a9e565_0.permute6720984531.ex021 #0
+[Rank 0] scoring 195c6913_0.rot90.permute1258796043.ex201 #0
+[Rank 2] decoding ['20a9e565_0.rot90.permute1258796043.ex201', '20a9e565_0.rot90.permute5386701942.ex021', '20a9e565_0.rot90.rot90.rot90.permute2908315674.ex012', '20a9e565_0.rot90.rot90.rot90.permute8579032416.ex012']
+[Rank 0] scoring 195c6913_0.rot90.permute5386701942.ex021 #0
+[Rank 0] scoring 195c6913_0.rot90.rot90.rot90.permute2908315674.ex012 #0
+[Rank 2] scoring 20a9e565_0.rot90.permute5386701942.ex021 #0
+[Rank 2] scoring 20a9e565_0.rot90.rot90.rot90.permute2908315674.ex012 #0
+[Rank 0] scoring 195c6913_0.rot90.rot90.rot90.permute2908315674.ex012 #1
+[Rank 2] scoring 20a9e565_0.rot90.permute1258796043.ex201 #0
+[Rank 0] scoring 195c6913_0.rot90.rot90.rot90.permute8579032416.ex012 #0
+[Rank 2] decoding ['20a9e565_1.permute1602397845.ex201', '20a9e565_1.permute6827490351.ex102', '20a9e565_1.rot90.rot90.permute9180254367.ex210', '20a9e565_1.rot90.rot90.permute9368452107.ex102']
+[Rank 3] allocated 13012MB for training
+[Rank 3] training stats for puzzle 221dfab4: TrainOutput(global_step=128, training_loss=0.005035255569964647, metrics={'train_runtime': 241.9363, 'train_samples_per_second': 0.529, 'train_steps_per_second': 0.529, 'total_flos': 8521800992686080.0, 'train_loss': 0.005035255569964647, 'epoch': 1.0})
+[Rank 3] decoding ['221dfab4_0.permute4150723698.ex10', '221dfab4_0.permute6720984531.ex10', '221dfab4_0.rot90.rot90.permute7931086254.ex01', '221dfab4_0.rot90.rot90.permute9302675184.ex01']
+[Rank 1] scoring 21897d95_1.permute1602397845.ex0132 #0
+[Rank 1] decoding ['21897d95_1.rot90.permute5436201789.ex1320', '21897d95_1.rot90.permute8024967315.ex0321', '21897d95_1.rot90.rot90.rot90.permute0986123745.ex3021', '21897d95_1.rot90.rot90.rot90.permute7068392154.ex3120']
+[Rank 0] decoding ['195c6913_1.permute1602397845.ex201', '195c6913_1.permute6827490351.ex102', '195c6913_1.rot90.rot90.permute9180254367.ex210', '195c6913_1.rot90.rot90.permute9368452107.ex102']
+[Rank 2] scoring 20a9e565_1.permute6827490351.ex102 #0
+[Rank 2] decoding ['20a9e565_1.rot90.permute5436201789.ex021', '20a9e565_1.rot90.permute8024967315.ex210', '20a9e565_1.rot90.rot90.rot90.permute0986123745.ex012', '20a9e565_1.rot90.rot90.rot90.permute7068392154.ex201']
+[Rank 2] scoring 20a9e565_1.rot90.permute8024967315.ex210 #0
+[Rank 2] scoring 20a9e565_1.rot90.permute5436201789.ex021 #0
+[Rank 2] decoding ['20a9e565_0.transpose.permute4950812673.ex012', '20a9e565_0.transpose.permute9316478025.ex012', '20a9e565_0.transpose.rot90.rot90.permute4281673590.ex201', '20a9e565_0.transpose.rot90.rot90.permute7284135096.ex102']
+[Rank 3] scoring 221dfab4_0.permute4150723698.ex10 #0
+[Rank 3] scoring 221dfab4_0.rot90.rot90.permute7931086254.ex01 #0
+[Rank 3] decoding ['221dfab4_0.rot90.permute1258796043.ex01', '221dfab4_0.rot90.permute5386701942.ex10', '221dfab4_0.rot90.rot90.rot90.permute2908315674.ex01', '221dfab4_0.rot90.rot90.rot90.permute8579032416.ex01']
+[Rank 0] scoring 195c6913_1.permute1602397845.ex201 #0
+[Rank 2] scoring 20a9e565_0.transpose.rot90.rot90.permute7284135096.ex102 #0
+[Rank 2] scoring 20a9e565_0.transpose.permute4950812673.ex012 #0
+[Rank 1] decoding ['21897d95_0.transpose.permute4950812673.ex0231', '21897d95_0.transpose.permute9316478025.ex0132', '21897d95_0.transpose.rot90.rot90.permute4281673590.ex0213', '21897d95_0.transpose.rot90.rot90.permute7284135096.ex0123']
+[Rank 0] scoring 195c6913_1.rot90.rot90.permute9180254367.ex210 #0
+[Rank 2] scoring 20a9e565_0.transpose.permute9316478025.ex012 #0
+[Rank 0] decoding ['195c6913_1.rot90.permute5436201789.ex021', '195c6913_1.rot90.permute8024967315.ex210', '195c6913_1.rot90.rot90.rot90.permute0986123745.ex012', '195c6913_1.rot90.rot90.rot90.permute7068392154.ex201']
+[Rank 2] decoding ['20a9e565_0.transpose.rot90.permute1654278039.ex021', '20a9e565_0.transpose.rot90.permute3170468295.ex201', '20a9e565_0.transpose.rot90.rot90.rot90.permute4965803712.ex120', '20a9e565_0.transpose.rot90.rot90.rot90.permute7568409321.ex210']
+[Rank 2] scoring 20a9e565_0.transpose.rot90.rot90.rot90.permute4965803712.ex120 #0
+[Rank 2] scoring 20a9e565_0.transpose.rot90.permute1654278039.ex021 #0
+[Rank 2] scoring 20a9e565_0.transpose.rot90.permute1654278039.ex021 #1
+[Rank 2] scoring 20a9e565_0.transpose.rot90.permute3170468295.ex201 #0
+[Rank 2] decoding ['20a9e565_1.transpose.permute5980213764.ex021', '20a9e565_1.transpose.permute6703249158.ex021', '20a9e565_1.transpose.rot90.rot90.permute4907281356.ex012', '20a9e565_1.transpose.rot90.rot90.permute7562830149.ex102']
+[Rank 3] scoring 221dfab4_0.rot90.rot90.rot90.permute2908315674.ex01 #0
+[Rank 2] scoring 20a9e565_1.transpose.rot90.rot90.permute7562830149.ex102 #0
+[Rank 3] decoding ['221dfab4_1.permute1602397845.ex10', '221dfab4_1.permute6827490351.ex10', '221dfab4_1.rot90.rot90.permute9180254367.ex01', '221dfab4_1.rot90.rot90.permute9368452107.ex10']
+[Rank 2] scoring 20a9e565_1.transpose.rot90.rot90.permute4907281356.ex012 #0
+[Rank 2] decoding ['20a9e565_1.transpose.rot90.permute7613284905.ex120', '20a9e565_1.transpose.rot90.permute7690351428.ex120', '20a9e565_1.transpose.rot90.rot90.rot90.permute6142358709.ex201', '20a9e565_1.transpose.rot90.rot90.rot90.permute6150492378.ex012']
+[Rank 1] scoring 21897d95_0.transpose.rot90.rot90.permute4281673590.ex0213 #0
+[Rank 1] decoding ['21897d95_0.transpose.rot90.permute1654278039.ex2031', '21897d95_0.transpose.rot90.permute3170468295.ex0132', '21897d95_0.transpose.rot90.rot90.rot90.permute4965803712.ex2013', '21897d95_0.transpose.rot90.rot90.rot90.permute7568409321.ex0213']
+[Rank 2] scoring 20a9e565_1.transpose.rot90.rot90.rot90.permute6150492378.ex012 #0
+[Rank 2] scoring 20a9e565_1.transpose.rot90.rot90.rot90.permute6142358709.ex201 #0
+[Rank 2] scoring 20a9e565_1.transpose.rot90.permute7690351428.ex120 #0
+[Rank 2] allocated 13617MB for inference
+[Rank 2] finished 20a9e565 in 589.2s
+[Rank 1] decoding ['21897d95_1.transpose.permute5980213764.ex0231', '21897d95_1.transpose.permute6703249158.ex0123', '21897d95_1.transpose.rot90.rot90.permute4907281356.ex1032', '21897d95_1.transpose.rot90.rot90.permute7562830149.ex0312']
+[Rank 0] scoring 195c6913_1.rot90.permute5436201789.ex021 #0
+[Rank 0] scoring 195c6913_1.rot90.permute8024967315.ex210 #0
+[Rank 0] scoring 195c6913_1.rot90.rot90.rot90.permute0986123745.ex012 #0
+[Rank 0] scoring 195c6913_1.rot90.rot90.rot90.permute0986123745.ex012 #1
+[Rank 0] scoring 195c6913_1.rot90.rot90.rot90.permute7068392154.ex201 #0
+[Rank 0] decoding ['195c6913_0.transpose.permute4950812673.ex012', '195c6913_0.transpose.permute9316478025.ex012', '195c6913_0.transpose.rot90.rot90.permute4281673590.ex201', '195c6913_0.transpose.rot90.rot90.permute7284135096.ex102']
+[Rank 2] allocated 13012MB for training
+[Rank 2] training stats for puzzle 247ef758: TrainOutput(global_step=128, training_loss=0.006420930381864309, metrics={'train_runtime': 109.7035, 'train_samples_per_second': 1.167, 'train_steps_per_second': 1.167, 'total_flos': 3544890210385920.0, 'train_loss': 0.006420930381864309, 'epoch': 1.0})
+[Rank 2] decoding ['247ef758_0.permute4150723698.ex120', '247ef758_0.permute6720984531.ex021', '247ef758_0.rot90.rot90.permute7931086254.ex012', '247ef758_0.rot90.rot90.permute9302675184.ex120']
+[Rank 2] decoding ['247ef758_0.rot90.permute1258796043.ex201', '247ef758_0.rot90.permute5386701942.ex021', '247ef758_0.rot90.rot90.rot90.permute2908315674.ex012', '247ef758_0.rot90.rot90.rot90.permute8579032416.ex012']
+[Rank 1] scoring 21897d95_1.transpose.permute5980213764.ex0231 #0
+[Rank 1] scoring 21897d95_1.transpose.rot90.rot90.permute4907281356.ex1032 #0
+[Rank 1] decoding ['21897d95_1.transpose.rot90.permute7613284905.ex0312', '21897d95_1.transpose.rot90.permute7690351428.ex0132', '21897d95_1.transpose.rot90.rot90.rot90.permute6142358709.ex1230', '21897d95_1.transpose.rot90.rot90.rot90.permute6150492378.ex2103']
+[Rank 1] allocated 11977MB for inference
+[Rank 1] finished 21897d95 in 751.9s
+[Rank 2] scoring 247ef758_0.rot90.rot90.rot90.permute2908315674.ex012 #0
+[Rank 2] decoding ['247ef758_1.permute1602397845.ex201', '247ef758_1.permute6827490351.ex102', '247ef758_1.rot90.rot90.permute9180254367.ex210', '247ef758_1.rot90.rot90.permute9368452107.ex102']
+[Rank 3] scoring 221dfab4_1.permute1602397845.ex10 #0
+[Rank 3] scoring 221dfab4_1.permute6827490351.ex10 #0
+[Rank 3] scoring 221dfab4_1.rot90.rot90.permute9368452107.ex10 #0
+[Rank 3] scoring 221dfab4_1.rot90.rot90.permute9180254367.ex01 #1
+[Rank 3] decoding ['221dfab4_1.rot90.permute5436201789.ex01', '221dfab4_1.rot90.permute8024967315.ex01', '221dfab4_1.rot90.rot90.rot90.permute0986123745.ex01', '221dfab4_1.rot90.rot90.rot90.permute7068392154.ex10']
+[Rank 2] scoring 247ef758_1.permute6827490351.ex102 #0
+[Rank 2] scoring 247ef758_1.rot90.rot90.permute9368452107.ex102 #0
+[Rank 2] decoding ['247ef758_1.rot90.permute5436201789.ex021', '247ef758_1.rot90.permute8024967315.ex210', '247ef758_1.rot90.rot90.rot90.permute0986123745.ex012', '247ef758_1.rot90.rot90.rot90.permute7068392154.ex201']
+[Rank 2] scoring 247ef758_1.rot90.permute8024967315.ex210 #0
+[Rank 2] decoding ['247ef758_0.transpose.permute4950812673.ex012', '247ef758_0.transpose.permute9316478025.ex012', '247ef758_0.transpose.rot90.rot90.permute4281673590.ex201', '247ef758_0.transpose.rot90.rot90.permute7284135096.ex102']
+[Rank 0] timeout after 1317.6s for puzzle 195c6913
+[Rank 0] allocated 14644MB for inference
+[Rank 0] finished 195c6913 in 1317.6s
+[Rank 2] scoring 247ef758_0.transpose.permute4950812673.ex012 #0
+[Rank 2] scoring 247ef758_0.transpose.rot90.rot90.permute4281673590.ex201 #0
+[Rank 2] scoring 247ef758_0.transpose.rot90.rot90.permute7284135096.ex102 #0
+[Rank 2] decoding ['247ef758_0.transpose.rot90.permute1654278039.ex021', '247ef758_0.transpose.rot90.permute3170468295.ex201', '247ef758_0.transpose.rot90.rot90.rot90.permute4965803712.ex120', '247ef758_0.transpose.rot90.rot90.rot90.permute7568409321.ex210']
+[Rank 3] scoring 221dfab4_1.rot90.permute5436201789.ex01 #0
+[Rank 3] scoring 221dfab4_1.rot90.permute5436201789.ex01 #1
+[Rank 2] decoding ['247ef758_1.transpose.permute5980213764.ex021', '247ef758_1.transpose.permute6703249158.ex021', '247ef758_1.transpose.rot90.rot90.permute4907281356.ex012', '247ef758_1.transpose.rot90.rot90.permute7562830149.ex102']
+[Rank 3] scoring 221dfab4_1.rot90.permute8024967315.ex01 #0
+[Rank 3] scoring 221dfab4_1.rot90.rot90.rot90.permute0986123745.ex01 #0
+[Rank 3] decoding ['221dfab4_0.transpose.permute4950812673.ex01', '221dfab4_0.transpose.permute9316478025.ex10', '221dfab4_0.transpose.rot90.rot90.permute4281673590.ex01', '221dfab4_0.transpose.rot90.rot90.permute7284135096.ex01']
+[Rank 2] scoring 247ef758_1.transpose.rot90.rot90.permute7562830149.ex102 #0
+[Rank 2] decoding ['247ef758_1.transpose.rot90.permute7613284905.ex120', '247ef758_1.transpose.rot90.permute7690351428.ex120', '247ef758_1.transpose.rot90.rot90.rot90.permute6142358709.ex201', '247ef758_1.transpose.rot90.rot90.rot90.permute6150492378.ex012']
+[Rank 0] allocated 13012MB for training
+[Rank 0] training stats for puzzle 271d71e2: TrainOutput(global_step=128, training_loss=0.017428450286388397, metrics={'train_runtime': 112.3754, 'train_samples_per_second': 1.139, 'train_steps_per_second': 1.139, 'total_flos': 3471371297095680.0, 'train_loss': 0.017428450286388397, 'epoch': 1.0})
+[Rank 0] decoding ['271d71e2_0.permute4150723698.ex012', '271d71e2_0.permute9302675184.ex012', '271d71e2_0.rot90.rot90.permute5386701942.ex021', '271d71e2_0.rot90.rot90.permute8579032416.ex120']
+[Rank 1] allocated 13012MB for training
+[Rank 1] training stats for puzzle 269e22fb: TrainOutput(global_step=128, training_loss=0.06148893013596535, metrics={'train_runtime': 262.6886, 'train_samples_per_second': 0.487, 'train_steps_per_second': 0.487, 'total_flos': 8715187699384320.0, 'train_loss': 0.06148893013596535, 'epoch': 1.0})
+[Rank 1] decoding ['269e22fb_0.permute4150723698.ex30124', '269e22fb_0.permute6720984531.ex30412', '269e22fb_0.rot90.rot90.permute7931086254.ex24310', '269e22fb_0.rot90.rot90.permute9302675184.ex20413']
+[Rank 2] scoring 247ef758_1.transpose.rot90.permute7690351428.ex120 #0
+[Rank 3] scoring 221dfab4_0.transpose.rot90.rot90.permute4281673590.ex01 #0
+[Rank 2] scoring 247ef758_1.transpose.rot90.permute7690351428.ex120 #1
+[Rank 2] scoring 247ef758_1.transpose.rot90.rot90.rot90.permute6142358709.ex201 #0
+[Rank 3] decoding ['221dfab4_0.transpose.rot90.permute1654278039.ex01', '221dfab4_0.transpose.rot90.permute3170468295.ex10', '221dfab4_0.transpose.rot90.rot90.rot90.permute4965803712.ex10', '221dfab4_0.transpose.rot90.rot90.rot90.permute7568409321.ex10']
+[Rank 2] scoring 247ef758_1.transpose.rot90.rot90.rot90.permute6142358709.ex201 #1
+[Rank 2] scoring 247ef758_1.transpose.rot90.rot90.rot90.permute6142358709.ex201 #2
+[Rank 0] decoding ['271d71e2_0.rot90.permute4281673590.ex102', '271d71e2_0.rot90.permute4950812673.ex201', '271d71e2_0.rot90.rot90.rot90.permute1654278039.ex210', '271d71e2_0.rot90.rot90.rot90.permute4965803712.ex210']
+[Rank 2] allocated 10923MB for inference
+[Rank 2] finished 247ef758 in 473.3s
+[Rank 0] decoding ['271d71e2_0.transpose.permute1602397845.ex201', '271d71e2_0.transpose.permute9180254367.ex021', '271d71e2_0.transpose.rot90.rot90.permute0986123745.ex021', '271d71e2_0.transpose.rot90.rot90.permute5436201789.ex021']
+[Rank 3] decoding ['221dfab4_1.transpose.permute5980213764.ex10', '221dfab4_1.transpose.permute6703249158.ex01', '221dfab4_1.transpose.rot90.rot90.permute4907281356.ex01', '221dfab4_1.transpose.rot90.rot90.permute7562830149.ex10']
+[Rank 1] scoring 269e22fb_0.permute4150723698.ex30124 #0
+[Rank 1] scoring 269e22fb_0.rot90.rot90.permute7931086254.ex24310 #0
+[Rank 1] scoring 269e22fb_0.rot90.rot90.permute9302675184.ex20413 #1
+[Rank 1] decoding ['269e22fb_0.rot90.permute1258796043.ex42103', '269e22fb_0.rot90.permute5386701942.ex24310', '269e22fb_0.rot90.rot90.rot90.permute2908315674.ex12340', '269e22fb_0.rot90.rot90.rot90.permute8579032416.ex10432']
+[Rank 2] allocated 13012MB for training
+[Rank 2] training stats for puzzle 28a6681f: TrainOutput(global_step=128, training_loss=0.014875441789627075, metrics={'train_runtime': 77.2406, 'train_samples_per_second': 1.657, 'train_steps_per_second': 1.657, 'total_flos': 2167209704816640.0, 'train_loss': 0.014875441789627075, 'epoch': 1.0})
+[Rank 2] decoding ['28a6681f_0.permute4150723698.ex012', '28a6681f_0.permute9302675184.ex012', '28a6681f_0.rot90.rot90.permute5386701942.ex021', '28a6681f_0.rot90.rot90.permute8579032416.ex120']
+[Rank 0] decoding ['271d71e2_0.transpose.rot90.permute4907281356.ex102', '271d71e2_0.transpose.rot90.permute5980213764.ex102', '271d71e2_0.transpose.rot90.rot90.rot90.permute6142358709.ex021', '271d71e2_0.transpose.rot90.rot90.rot90.permute7690351428.ex210']
+[Rank 2] scoring 28a6681f_0.permute4150723698.ex012 #0
+[Rank 2] scoring 28a6681f_0.permute9302675184.ex012 #1
+[Rank 2] scoring 28a6681f_0.rot90.rot90.permute5386701942.ex021 #0
+[Rank 2] scoring 28a6681f_0.rot90.rot90.permute5386701942.ex021 #1
+[Rank 2] scoring 28a6681f_0.rot90.rot90.permute8579032416.ex120 #0
+[Rank 2] decoding ['28a6681f_0.rot90.permute4281673590.ex102', '28a6681f_0.rot90.permute4950812673.ex201', '28a6681f_0.rot90.rot90.rot90.permute1654278039.ex210', '28a6681f_0.rot90.rot90.rot90.permute4965803712.ex210']
+[Rank 0] allocated 11316MB for inference
+[Rank 0] finished 271d71e2 in 287.7s
+[Rank 2] scoring 28a6681f_0.rot90.permute4281673590.ex102 #1
+[Rank 2] decoding ['28a6681f_0.transpose.permute1602397845.ex201', '28a6681f_0.transpose.permute9180254367.ex021', '28a6681f_0.transpose.rot90.rot90.permute0986123745.ex021', '28a6681f_0.transpose.rot90.rot90.permute5436201789.ex021']
+[Rank 2] scoring 28a6681f_0.transpose.permute1602397845.ex201 #0
+[Rank 2] scoring 28a6681f_0.transpose.permute1602397845.ex201 #1
+[Rank 2] decoding ['28a6681f_0.transpose.rot90.permute4907281356.ex102', '28a6681f_0.transpose.rot90.permute5980213764.ex102', '28a6681f_0.transpose.rot90.rot90.rot90.permute6142358709.ex021', '28a6681f_0.transpose.rot90.rot90.rot90.permute7690351428.ex210']
+[Rank 1] scoring 269e22fb_0.rot90.rot90.rot90.permute2908315674.ex12340 #0
+[Rank 1] scoring 269e22fb_0.rot90.permute5386701942.ex24310 #0
+[Rank 2] scoring 28a6681f_0.transpose.rot90.permute5980213764.ex102 #1
+[Rank 2] scoring 28a6681f_0.transpose.rot90.rot90.rot90.permute6142358709.ex021 #0
+[Rank 2] allocated 10178MB for inference
+[Rank 2] finished 28a6681f in 188.1s
+[Rank 1] decoding ['269e22fb_1.permute1602397845.ex02431', '269e22fb_1.permute6827490351.ex34201', '269e22fb_1.rot90.rot90.permute9180254367.ex20134', '269e22fb_1.rot90.rot90.permute9368452107.ex03421']
+[Rank 0] allocated 13012MB for training
+[Rank 0] training stats for puzzle 291dc1e1: TrainOutput(global_step=128, training_loss=0.053715165704488754, metrics={'train_runtime': 112.1637, 'train_samples_per_second': 1.141, 'train_steps_per_second': 1.141, 'total_flos': 3429817128714240.0, 'train_loss': 0.053715165704488754, 'epoch': 1.0})
+[Rank 0] decoding ['291dc1e1_0.permute4150723698.ex0312', '291dc1e1_0.permute9302675184.ex1302', '291dc1e1_0.rot90.rot90.permute5386701942.ex0213', '291dc1e1_0.rot90.rot90.permute8579032416.ex3201']
+[Rank 3] scoring 221dfab4_1.transpose.permute5980213764.ex10 #0
+[Rank 3] scoring 221dfab4_1.transpose.permute6703249158.ex01 #0
+[Rank 0] scoring 291dc1e1_0.rot90.rot90.permute5386701942.ex0213 #0
+[Rank 3] scoring 221dfab4_1.transpose.permute6703249158.ex01 #1
+[Rank 0] decoding ['291dc1e1_0.rot90.permute4281673590.ex0213', '291dc1e1_0.rot90.permute4950812673.ex2013', '291dc1e1_0.rot90.rot90.rot90.permute1654278039.ex3120', '291dc1e1_0.rot90.rot90.rot90.permute4965803712.ex1023']
+[Rank 3] scoring 221dfab4_1.transpose.rot90.rot90.permute4907281356.ex01 #0
+[Rank 0] decoding ['291dc1e1_0.transpose.permute1602397845.ex2013', '291dc1e1_0.transpose.permute9180254367.ex1230', '291dc1e1_0.transpose.rot90.rot90.permute0986123745.ex2103', '291dc1e1_0.transpose.rot90.rot90.permute5436201789.ex2301']
+[Rank 3] scoring 221dfab4_1.transpose.rot90.rot90.permute7562830149.ex10 #0
+[Rank 3] timeout after 1236.5s for puzzle 221dfab4
+[Rank 3] allocated 13752MB for inference
+[Rank 3] finished 221dfab4 in 1236.5s
+[Rank 0] decoding ['291dc1e1_0.transpose.rot90.permute4907281356.ex3210', '291dc1e1_0.transpose.rot90.permute5980213764.ex1023', '291dc1e1_0.transpose.rot90.rot90.rot90.permute6142358709.ex3120', '291dc1e1_0.transpose.rot90.rot90.rot90.permute7690351428.ex0231']
+[Rank 1] scoring 269e22fb_1.permute6827490351.ex34201 #0
+[Rank 1] scoring 269e22fb_1.rot90.rot90.permute9368452107.ex03421 #0
+[Rank 1] scoring 269e22fb_1.rot90.rot90.permute9368452107.ex03421 #1
+[Rank 2] allocated 13012MB for training
+[Rank 2] training stats for puzzle 2b83f449: TrainOutput(global_step=128, training_loss=0.024847563356161118, metrics={'train_runtime': 101.2916, 'train_samples_per_second': 1.264, 'train_steps_per_second': 1.264, 'total_flos': 2931167108136960.0, 'train_loss': 0.024847563356161118, 'epoch': 1.0})
+[Rank 2] decoding ['2b83f449_0.permute4150723698.ex10', '2b83f449_0.permute9302675184.ex10', '2b83f449_0.rot90.rot90.permute5386701942.ex01', '2b83f449_0.rot90.rot90.permute8579032416.ex01']
+[Rank 0] allocated 10787MB for inference
+[Rank 0] finished 291dc1e1 in 178.3s
+[Rank 1] decoding ['269e22fb_1.rot90.permute5436201789.ex01423', '269e22fb_1.rot90.permute8024967315.ex41230', '269e22fb_1.rot90.rot90.rot90.permute0986123745.ex01243', '269e22fb_1.rot90.rot90.rot90.permute7068392154.ex40321']
+[Rank 1] scoring 269e22fb_1.rot90.permute8024967315.ex41230 #0
+[Rank 1] decoding ['269e22fb_0.transpose.permute4950812673.ex02341', '269e22fb_0.transpose.permute9316478025.ex42013', '269e22fb_0.transpose.rot90.rot90.permute4281673590.ex31204', '269e22fb_0.transpose.rot90.rot90.permute7284135096.ex13240']
+[Rank 2] scoring 2b83f449_0.rot90.rot90.permute5386701942.ex01 #0
+[Rank 2] scoring 2b83f449_0.permute9302675184.ex10 #0
+[Rank 2] decoding ['2b83f449_0.rot90.permute4281673590.ex10', '2b83f449_0.rot90.permute4950812673.ex01', '2b83f449_0.rot90.rot90.rot90.permute1654278039.ex01', '2b83f449_0.rot90.rot90.rot90.permute4965803712.ex01']
+[Rank 1] scoring 269e22fb_0.transpose.permute4950812673.ex02341 #0
+[Rank 1] scoring 269e22fb_0.transpose.rot90.rot90.permute4281673590.ex31204 #0
+[Rank 1] scoring 269e22fb_0.transpose.rot90.rot90.permute4281673590.ex31204 #1
+[Rank 1] decoding ['269e22fb_0.transpose.rot90.permute1654278039.ex30124', '269e22fb_0.transpose.rot90.permute3170468295.ex30124', '269e22fb_0.transpose.rot90.rot90.rot90.permute4965803712.ex23140', '269e22fb_0.transpose.rot90.rot90.rot90.permute7568409321.ex30142']
+[Rank 2] scoring 2b83f449_0.rot90.rot90.rot90.permute1654278039.ex01 #0
+[Rank 2] scoring 2b83f449_0.rot90.rot90.rot90.permute1654278039.ex01 #1
+[Rank 2] decoding ['2b83f449_0.transpose.permute1602397845.ex01', '2b83f449_0.transpose.permute9180254367.ex01', '2b83f449_0.transpose.rot90.rot90.permute0986123745.ex01', '2b83f449_0.transpose.rot90.rot90.permute5436201789.ex10']
+[Rank 3] allocated 13012MB for training
+[Rank 3] training stats for puzzle 2ba387bc: TrainOutput(global_step=128, training_loss=0.009575268253684044, metrics={'train_runtime': 229.7215, 'train_samples_per_second': 0.557, 'train_steps_per_second': 0.557, 'total_flos': 7836157214392320.0, 'train_loss': 0.009575268253684044, 'epoch': 1.0})
+[Rank 3] decoding ['2ba387bc_0.permute4150723698.ex0312', '2ba387bc_0.permute9302675184.ex1302', '2ba387bc_0.rot90.rot90.permute5386701942.ex0213', '2ba387bc_0.rot90.rot90.permute8579032416.ex3201']
+[Rank 3] scoring 2ba387bc_0.permute4150723698.ex0312 #0
+[Rank 3] scoring 2ba387bc_0.rot90.rot90.permute5386701942.ex0213 #0
+[Rank 3] decoding ['2ba387bc_0.rot90.permute4281673590.ex0213', '2ba387bc_0.rot90.permute4950812673.ex2013', '2ba387bc_0.rot90.rot90.rot90.permute1654278039.ex3120', '2ba387bc_0.rot90.rot90.rot90.permute4965803712.ex1023']
+[Rank 2] scoring 2b83f449_0.transpose.permute1602397845.ex01 #0
+[Rank 2] scoring 2b83f449_0.transpose.permute9180254367.ex01 #0
+[Rank 2] scoring 2b83f449_0.transpose.rot90.rot90.permute5436201789.ex10 #0
+[Rank 2] decoding ['2b83f449_0.transpose.rot90.permute4907281356.ex10', '2b83f449_0.transpose.rot90.permute5980213764.ex01', '2b83f449_0.transpose.rot90.rot90.rot90.permute6142358709.ex01', '2b83f449_0.transpose.rot90.rot90.rot90.permute7690351428.ex01']
+[Rank 3] scoring 2ba387bc_0.rot90.rot90.rot90.permute1654278039.ex3120 #0
+[Rank 3] scoring 2ba387bc_0.rot90.rot90.rot90.permute1654278039.ex3120 #1
+[Rank 3] decoding ['2ba387bc_0.transpose.permute1602397845.ex2013', '2ba387bc_0.transpose.permute9180254367.ex1230', '2ba387bc_0.transpose.rot90.rot90.permute0986123745.ex2103', '2ba387bc_0.transpose.rot90.rot90.permute5436201789.ex2301']
+[Rank 0] allocated 13012MB for training
+[Rank 0] training stats for puzzle 2c181942: TrainOutput(global_step=128, training_loss=0.004662003368139267, metrics={'train_runtime': 281.2116, 'train_samples_per_second': 0.455, 'train_steps_per_second': 0.455, 'total_flos': 9017254538772480.0, 'train_loss': 0.004662003368139267, 'epoch': 1.0})
+[Rank 0] decoding ['2c181942_0.permute4150723698.ex012', '2c181942_0.permute9302675184.ex012', '2c181942_0.rot90.rot90.permute5386701942.ex021', '2c181942_0.rot90.rot90.permute8579032416.ex120']
+[Rank 3] scoring 2ba387bc_0.transpose.permute1602397845.ex2013 #0
+[Rank 3] scoring 2ba387bc_0.transpose.permute9180254367.ex1230 #1
+[Rank 3] scoring 2ba387bc_0.transpose.permute9180254367.ex1230 #2
+[Rank 3] scoring 2ba387bc_0.transpose.permute9180254367.ex1230 #3
+[Rank 1] decoding ['269e22fb_1.transpose.permute5980213764.ex12340', '269e22fb_1.transpose.permute6703249158.ex03124', '269e22fb_1.transpose.rot90.rot90.permute4907281356.ex14023', '269e22fb_1.transpose.rot90.rot90.permute7562830149.ex14203']
+[Rank 3] decoding ['2ba387bc_0.transpose.rot90.permute4907281356.ex3210', '2ba387bc_0.transpose.rot90.permute5980213764.ex1023', '2ba387bc_0.transpose.rot90.rot90.rot90.permute6142358709.ex3120', '2ba387bc_0.transpose.rot90.rot90.rot90.permute7690351428.ex0231']
+[Rank 3] allocated 12615MB for inference
+[Rank 3] finished 2ba387bc in 352.0s
+[Rank 2] scoring 2b83f449_0.transpose.rot90.permute4907281356.ex10 #0
+[Rank 2] scoring 2b83f449_0.transpose.rot90.permute4907281356.ex10 #1
+[Rank 2] scoring 2b83f449_0.transpose.rot90.rot90.rot90.permute6142358709.ex01 #0
+[Rank 2] scoring 2b83f449_0.transpose.rot90.rot90.rot90.permute7690351428.ex01 #1
+[Rank 2] scoring 2b83f449_0.transpose.rot90.rot90.rot90.permute7690351428.ex01 #2
+[Rank 2] allocated 10724MB for inference
+[Rank 2] finished 2b83f449 in 477.1s
+[Rank 0] scoring 2c181942_0.permute9302675184.ex012 #0
+[Rank 0] scoring 2c181942_0.rot90.rot90.permute5386701942.ex021 #0
+[Rank 1] scoring 269e22fb_1.transpose.rot90.rot90.permute4907281356.ex14023 #1
+[Rank 1] decoding ['269e22fb_1.transpose.rot90.permute7613284905.ex30142', '269e22fb_1.transpose.rot90.permute7690351428.ex30241', '269e22fb_1.transpose.rot90.rot90.rot90.permute6142358709.ex01423', '269e22fb_1.transpose.rot90.rot90.rot90.permute6150492378.ex31420']
+[Rank 0] scoring 2c181942_0.rot90.rot90.permute5386701942.ex021 #1
+[Rank 0] decoding ['2c181942_0.rot90.permute4281673590.ex102', '2c181942_0.rot90.permute4950812673.ex201', '2c181942_0.rot90.rot90.rot90.permute1654278039.ex210', '2c181942_0.rot90.rot90.rot90.permute4965803712.ex210']
+[Rank 0] decoding ['2c181942_0.transpose.permute1602397845.ex201', '2c181942_0.transpose.permute9180254367.ex021', '2c181942_0.transpose.rot90.rot90.permute0986123745.ex021', '2c181942_0.transpose.rot90.rot90.permute5436201789.ex021']
+[Rank 2] allocated 13012MB for training
+[Rank 2] training stats for puzzle 31f7f899: TrainOutput(global_step=128, training_loss=0.002612586598843336, metrics={'train_runtime': 101.719, 'train_samples_per_second': 1.258, 'train_steps_per_second': 1.258, 'total_flos': 3113366154117120.0, 'train_loss': 0.002612586598843336, 'epoch': 1.0})
+[Rank 2] decoding ['31f7f899_0.permute4150723698.ex012', '31f7f899_0.permute9302675184.ex012', '31f7f899_0.rot90.rot90.permute5386701942.ex021', '31f7f899_0.rot90.rot90.permute8579032416.ex120']
+[Rank 1] scoring 269e22fb_1.transpose.rot90.permute7613284905.ex30142 #0
+[Rank 1] scoring 269e22fb_1.transpose.rot90.rot90.rot90.permute6142358709.ex01423 #0
+[Rank 1] allocated 12520MB for inference
+[Rank 1] finished 269e22fb in 1090.2s
+[Rank 2] scoring 31f7f899_0.permute4150723698.ex012 #0
+[Rank 2] scoring 31f7f899_0.rot90.rot90.permute5386701942.ex021 #0
+[Rank 2] scoring 31f7f899_0.rot90.rot90.permute5386701942.ex021 #1
+[Rank 3] allocated 13012MB for training
+[Rank 3] training stats for puzzle 2d0172a1: TrainOutput(global_step=128, training_loss=0.024624278768897057, metrics={'train_runtime': 189.8855, 'train_samples_per_second': 0.674, 'train_steps_per_second': 0.674, 'total_flos': 6611907484385280.0, 'train_loss': 0.024624278768897057, 'epoch': 1.0})
+[Rank 3] decoding ['2d0172a1_0.permute4150723698.ex3120', '2d0172a1_0.permute6720984531.ex1023', '2d0172a1_0.rot90.rot90.permute7931086254.ex1032', '2d0172a1_0.rot90.rot90.permute9302675184.ex3012']
+[Rank 2] decoding ['31f7f899_0.rot90.permute4281673590.ex102', '31f7f899_0.rot90.permute4950812673.ex201', '31f7f899_0.rot90.rot90.rot90.permute1654278039.ex210', '31f7f899_0.rot90.rot90.rot90.permute4965803712.ex210']
+[Rank 2] scoring 31f7f899_0.rot90.permute4281673590.ex102 #1
+[Rank 2] decoding ['31f7f899_0.transpose.permute1602397845.ex201', '31f7f899_0.transpose.permute9180254367.ex021', '31f7f899_0.transpose.rot90.rot90.permute0986123745.ex021', '31f7f899_0.transpose.rot90.rot90.permute5436201789.ex021']
+[Rank 3] scoring 2d0172a1_0.rot90.rot90.permute7931086254.ex1032 #0
+[Rank 0] scoring 2c181942_0.transpose.permute9180254367.ex021 #0
+[Rank 3] scoring 2d0172a1_0.rot90.rot90.permute7931086254.ex1032 #1
+[Rank 3] scoring 2d0172a1_0.permute4150723698.ex3120 #0
+[Rank 0] scoring 2c181942_0.transpose.permute9180254367.ex021 #1
+[Rank 3] scoring 2d0172a1_0.permute4150723698.ex3120 #1
+[Rank 0] decoding ['2c181942_0.transpose.rot90.permute4907281356.ex102', '2c181942_0.transpose.rot90.permute5980213764.ex102', '2c181942_0.transpose.rot90.rot90.rot90.permute6142358709.ex021', '2c181942_0.transpose.rot90.rot90.rot90.permute7690351428.ex210']
+[Rank 3] scoring 2d0172a1_0.permute6720984531.ex1023 #1
+[Rank 3] decoding ['2d0172a1_0.rot90.permute1258796043.ex3201', '2d0172a1_0.rot90.permute5386701942.ex1203', '2d0172a1_0.rot90.rot90.rot90.permute2908315674.ex3201', '2d0172a1_0.rot90.rot90.rot90.permute8579032416.ex0213']
+[Rank 2] decoding ['31f7f899_0.transpose.rot90.permute4907281356.ex102', '31f7f899_0.transpose.rot90.permute5980213764.ex102', '31f7f899_0.transpose.rot90.rot90.rot90.permute6142358709.ex021', '31f7f899_0.transpose.rot90.rot90.rot90.permute7690351428.ex210']
+[Rank 3] scoring 2d0172a1_0.rot90.permute5386701942.ex1203 #0
+[Rank 3] scoring 2d0172a1_0.rot90.permute1258796043.ex3201 #0
+[Rank 1] allocated 13012MB for training
+[Rank 1] training stats for puzzle 332f06d7: TrainOutput(global_step=128, training_loss=0.006012756377458572, metrics={'train_runtime': 144.6703, 'train_samples_per_second': 0.885, 'train_steps_per_second': 0.885, 'total_flos': 4858641226137600.0, 'train_loss': 0.006012756377458572, 'epoch': 1.0})
+[Rank 3] scoring 2d0172a1_0.rot90.permute1258796043.ex3201 #1
+[Rank 1] decoding ['332f06d7_0.permute4150723698.ex0312', '332f06d7_0.permute9302675184.ex1302', '332f06d7_0.rot90.rot90.permute5386701942.ex0213', '332f06d7_0.rot90.rot90.permute8579032416.ex3201']
+[Rank 3] scoring 2d0172a1_0.rot90.rot90.rot90.permute8579032416.ex0213 #0
+[Rank 3] scoring 2d0172a1_0.rot90.rot90.rot90.permute8579032416.ex0213 #1
+[Rank 3] scoring 2d0172a1_0.rot90.rot90.rot90.permute2908315674.ex3201 #0
+[Rank 3] decoding ['2d0172a1_1.permute1602397845.ex0132', '2d0172a1_1.permute6827490351.ex0132', '2d0172a1_1.rot90.rot90.permute9180254367.ex3012', '2d0172a1_1.rot90.rot90.permute9368452107.ex3012']
+[Rank 3] scoring 2d0172a1_1.permute1602397845.ex0132 #0
+[Rank 2] scoring 31f7f899_0.transpose.rot90.permute5980213764.ex102 #1
+[Rank 2] scoring 31f7f899_0.transpose.rot90.rot90.rot90.permute6142358709.ex021 #0
+[Rank 1] scoring 332f06d7_0.permute4150723698.ex0312 #0
+[Rank 3] decoding ['2d0172a1_1.rot90.permute5436201789.ex1320', '2d0172a1_1.rot90.permute8024967315.ex0321', '2d0172a1_1.rot90.rot90.rot90.permute0986123745.ex3021', '2d0172a1_1.rot90.rot90.rot90.permute7068392154.ex3120']
+[Rank 0] scoring 2c181942_0.transpose.rot90.permute4907281356.ex102 #0
+[Rank 2] allocated 10737MB for inference
+[Rank 2] finished 31f7f899 in 326.0s
+[Rank 1] decoding ['332f06d7_0.rot90.permute4281673590.ex0213', '332f06d7_0.rot90.permute4950812673.ex2013', '332f06d7_0.rot90.rot90.rot90.permute1654278039.ex3120', '332f06d7_0.rot90.rot90.rot90.permute4965803712.ex1023']
+[Rank 0] scoring 2c181942_0.transpose.rot90.permute5980213764.ex102 #0
+[Rank 0] allocated 13587MB for inference
+[Rank 0] finished 2c181942 in 708.9s
+[Rank 3] scoring 2d0172a1_1.rot90.permute5436201789.ex1320 #0
+[Rank 3] scoring 2d0172a1_1.rot90.rot90.rot90.permute0986123745.ex3021 #0
+[Rank 3] scoring 2d0172a1_1.rot90.rot90.rot90.permute7068392154.ex3120 #0
+[Rank 3] decoding ['2d0172a1_0.transpose.permute4950812673.ex0231', '2d0172a1_0.transpose.permute9316478025.ex0132', '2d0172a1_0.transpose.rot90.rot90.permute4281673590.ex0213', '2d0172a1_0.transpose.rot90.rot90.permute7284135096.ex0123']
+[Rank 1] decoding ['332f06d7_0.transpose.permute1602397845.ex2013', '332f06d7_0.transpose.permute9180254367.ex1230', '332f06d7_0.transpose.rot90.rot90.permute0986123745.ex2103', '332f06d7_0.transpose.rot90.rot90.permute5436201789.ex2301']
+[Rank 3] scoring 2d0172a1_0.transpose.permute4950812673.ex0231 #0
+[Rank 3] scoring 2d0172a1_0.transpose.rot90.rot90.permute4281673590.ex0213 #0
+[Rank 3] decoding ['2d0172a1_0.transpose.rot90.permute1654278039.ex2031', '2d0172a1_0.transpose.rot90.permute3170468295.ex0132', '2d0172a1_0.transpose.rot90.rot90.rot90.permute4965803712.ex2013', '2d0172a1_0.transpose.rot90.rot90.rot90.permute7568409321.ex0213']
+[Rank 1] decoding ['332f06d7_0.transpose.rot90.permute4907281356.ex3210', '332f06d7_0.transpose.rot90.permute5980213764.ex1023', '332f06d7_0.transpose.rot90.rot90.rot90.permute6142358709.ex3120', '332f06d7_0.transpose.rot90.rot90.rot90.permute7690351428.ex0231']
+[Rank 3] decoding ['2d0172a1_1.transpose.permute5980213764.ex0231', '2d0172a1_1.transpose.permute6703249158.ex0123', '2d0172a1_1.transpose.rot90.rot90.permute4907281356.ex1032', '2d0172a1_1.transpose.rot90.rot90.permute7562830149.ex0312']
+[Rank 3] scoring 2d0172a1_1.transpose.permute5980213764.ex0231 #0
+[Rank 3] scoring 2d0172a1_1.transpose.permute5980213764.ex0231 #1
+[Rank 3] decoding ['2d0172a1_1.transpose.rot90.permute7613284905.ex0312', '2d0172a1_1.transpose.rot90.permute7690351428.ex0132', '2d0172a1_1.transpose.rot90.rot90.rot90.permute6142358709.ex1230', '2d0172a1_1.transpose.rot90.rot90.rot90.permute6150492378.ex2103']
+[Rank 3] scoring 2d0172a1_1.transpose.rot90.permute7613284905.ex0312 #0
+[Rank 3] scoring 2d0172a1_1.transpose.rot90.rot90.rot90.permute6142358709.ex1230 #1
+[Rank 3] scoring 2d0172a1_1.transpose.rot90.rot90.rot90.permute6150492378.ex2103 #1
+[Rank 3] scoring 2d0172a1_1.transpose.rot90.rot90.rot90.permute6150492378.ex2103 #2
+[Rank 3] allocated 12370MB for inference
+[Rank 3] finished 2d0172a1 in 544.9s
+[Rank 2] allocated 13012MB for training
+[Rank 2] training stats for puzzle 35ab12c3: TrainOutput(global_step=128, training_loss=0.01454947516322136, metrics={'train_runtime': 188.9625, 'train_samples_per_second': 0.677, 'train_steps_per_second': 0.677, 'total_flos': 6463271420559360.0, 'train_loss': 0.01454947516322136, 'epoch': 1.0})
+[Rank 2] decoding ['35ab12c3_0.permute4150723698.ex012', '35ab12c3_0.permute9302675184.ex012', '35ab12c3_0.rot90.rot90.permute5386701942.ex021', '35ab12c3_0.rot90.rot90.permute8579032416.ex120']
+[Rank 1] scoring 332f06d7_0.transpose.rot90.permute5980213764.ex1023 #1
+[Rank 1] scoring 332f06d7_0.transpose.rot90.rot90.rot90.permute6142358709.ex3120 #0
+[Rank 1] scoring 332f06d7_0.transpose.rot90.rot90.rot90.permute6142358709.ex3120 #2
+[Rank 1] allocated 11489MB for inference
+[Rank 1] finished 332f06d7 in 406.8s
+[Rank 0] allocated 13012MB for training
+[Rank 0] training stats for puzzle 36a08778: TrainOutput(global_step=128, training_loss=0.005126648582518101, metrics={'train_runtime': 204.4297, 'train_samples_per_second': 0.626, 'train_steps_per_second': 0.626, 'total_flos': 6648666941030400.0, 'train_loss': 0.005126648582518101, 'epoch': 1.0})
+[Rank 0] decoding ['36a08778_0.permute4150723698.ex031524', '36a08778_0.permute6720984531.ex021543', '36a08778_0.rot90.rot90.permute7931086254.ex405132', '36a08778_0.rot90.rot90.permute9302675184.ex105324']
+[Rank 0] scoring 36a08778_0.permute4150723698.ex031524 #0
+[Rank 0] decoding ['36a08778_0.rot90.permute1258796043.ex532401', '36a08778_0.rot90.permute5386701942.ex542013', '36a08778_0.rot90.rot90.rot90.permute2908315674.ex251403', '36a08778_0.rot90.rot90.rot90.permute8579032416.ex304521']
+[Rank 2] scoring 35ab12c3_0.permute4150723698.ex012 #0
+[Rank 2] decoding ['35ab12c3_0.rot90.permute4281673590.ex102', '35ab12c3_0.rot90.permute4950812673.ex201', '35ab12c3_0.rot90.rot90.rot90.permute1654278039.ex210', '35ab12c3_0.rot90.rot90.rot90.permute4965803712.ex210']
+[Rank 0] scoring 36a08778_0.rot90.rot90.rot90.permute2908315674.ex251403 #0
+[Rank 0] scoring 36a08778_0.rot90.rot90.rot90.permute2908315674.ex251403 #1
+[Rank 0] decoding ['36a08778_1.permute1602397845.ex023451', '36a08778_1.permute6827490351.ex345120', '36a08778_1.rot90.rot90.permute9180254367.ex104352', '36a08778_1.rot90.rot90.permute9368452107.ex125430']
+[Rank 3] allocated 13012MB for training
+[Rank 3] training stats for puzzle 38007db0: TrainOutput(global_step=128, training_loss=0.003377900691702962, metrics={'train_runtime': 113.1107, 'train_samples_per_second': 1.132, 'train_steps_per_second': 1.132, 'total_flos': 3775036373729280.0, 'train_loss': 0.003377900691702962, 'epoch': 1.0})
+[Rank 3] decoding ['38007db0_0.permute4150723698.ex10', '38007db0_0.permute6720984531.ex10', '38007db0_0.rot90.rot90.permute7931086254.ex01', '38007db0_0.rot90.rot90.permute9302675184.ex01']
+[Rank 1] allocated 13012MB for training
+[Rank 1] training stats for puzzle 3a25b0d8: TrainOutput(global_step=128, training_loss=0.007142118643969297, metrics={'train_runtime': 118.3565, 'train_samples_per_second': 1.081, 'train_steps_per_second': 1.081, 'total_flos': 4017968435036160.0, 'train_loss': 0.007142118643969297, 'epoch': 1.0})
+[Rank 1] decoding ['3a25b0d8_0.permute4150723698.ex10', '3a25b0d8_0.permute6720984531.ex10', '3a25b0d8_0.rot90.rot90.permute7931086254.ex01', '3a25b0d8_0.rot90.rot90.permute9302675184.ex01']
+[Rank 3] scoring 38007db0_0.permute4150723698.ex10 #0
+[Rank 3] decoding ['38007db0_0.rot90.permute1258796043.ex01', '38007db0_0.rot90.permute5386701942.ex10', '38007db0_0.rot90.rot90.rot90.permute2908315674.ex01', '38007db0_0.rot90.rot90.rot90.permute8579032416.ex01']
+[Rank 2] scoring 35ab12c3_0.rot90.permute4281673590.ex102 #0
+[Rank 2] scoring 35ab12c3_0.rot90.permute4281673590.ex102 #1
+[Rank 2] scoring 35ab12c3_0.rot90.rot90.rot90.permute1654278039.ex210 #0
+[Rank 2] decoding ['35ab12c3_0.transpose.permute1602397845.ex201', '35ab12c3_0.transpose.permute9180254367.ex021', '35ab12c3_0.transpose.rot90.rot90.permute0986123745.ex021', '35ab12c3_0.transpose.rot90.rot90.permute5436201789.ex021']
+[Rank 3] decoding ['38007db0_1.permute1602397845.ex10', '38007db0_1.permute6827490351.ex10', '38007db0_1.rot90.rot90.permute9180254367.ex01', '38007db0_1.rot90.rot90.permute9368452107.ex10']
+[Rank 3] scoring 38007db0_1.permute1602397845.ex10 #0
+[Rank 3] decoding ['38007db0_1.rot90.permute5436201789.ex01', '38007db0_1.rot90.permute8024967315.ex01', '38007db0_1.rot90.rot90.rot90.permute0986123745.ex01', '38007db0_1.rot90.rot90.rot90.permute7068392154.ex10']
+[Rank 0] scoring 36a08778_1.permute1602397845.ex023451 #0
+[Rank 0] scoring 36a08778_1.rot90.rot90.permute9180254367.ex104352 #0
+[Rank 3] decoding ['38007db0_0.transpose.permute4950812673.ex01', '38007db0_0.transpose.permute9316478025.ex10', '38007db0_0.transpose.rot90.rot90.permute4281673590.ex01', '38007db0_0.transpose.rot90.rot90.permute7284135096.ex01']
+[Rank 0] decoding ['36a08778_1.rot90.permute5436201789.ex305412', '36a08778_1.rot90.permute8024967315.ex145203', '36a08778_1.rot90.rot90.rot90.permute0986123745.ex052341', '36a08778_1.rot90.rot90.rot90.permute7068392154.ex403215']
+[Rank 1] scoring 3a25b0d8_0.permute4150723698.ex10 #0
+[Rank 1] scoring 3a25b0d8_0.permute4150723698.ex10 #1
+[Rank 1] scoring 3a25b0d8_0.rot90.rot90.permute7931086254.ex01 #0
+[Rank 1] scoring 3a25b0d8_0.rot90.rot90.permute7931086254.ex01 #1
+[Rank 1] scoring 3a25b0d8_0.rot90.rot90.permute9302675184.ex01 #0
+[Rank 3] decoding ['38007db0_0.transpose.rot90.permute1654278039.ex01', '38007db0_0.transpose.rot90.permute3170468295.ex10', '38007db0_0.transpose.rot90.rot90.rot90.permute4965803712.ex10', '38007db0_0.transpose.rot90.rot90.rot90.permute7568409321.ex10']
+[Rank 1] scoring 3a25b0d8_0.rot90.rot90.permute9302675184.ex01 #1
+[Rank 1] decoding ['3a25b0d8_0.rot90.permute1258796043.ex01', '3a25b0d8_0.rot90.permute5386701942.ex10', '3a25b0d8_0.rot90.rot90.rot90.permute2908315674.ex01', '3a25b0d8_0.rot90.rot90.rot90.permute8579032416.ex01']
+[Rank 2] scoring 35ab12c3_0.transpose.permute1602397845.ex201 #0
+[Rank 2] scoring 35ab12c3_0.transpose.rot90.rot90.permute5436201789.ex021 #0
+[Rank 2] decoding ['35ab12c3_0.transpose.rot90.permute4907281356.ex102', '35ab12c3_0.transpose.rot90.permute5980213764.ex102', '35ab12c3_0.transpose.rot90.rot90.rot90.permute6142358709.ex021', '35ab12c3_0.transpose.rot90.rot90.rot90.permute7690351428.ex210']
+[Rank 3] decoding ['38007db0_1.transpose.permute5980213764.ex10', '38007db0_1.transpose.permute6703249158.ex01', '38007db0_1.transpose.rot90.rot90.permute4907281356.ex01', '38007db0_1.transpose.rot90.rot90.permute7562830149.ex10']
+[Rank 3] decoding ['38007db0_1.transpose.rot90.permute7613284905.ex10', '38007db0_1.transpose.rot90.permute7690351428.ex01', '38007db0_1.transpose.rot90.rot90.rot90.permute6142358709.ex10', '38007db0_1.transpose.rot90.rot90.rot90.permute6150492378.ex01']
+[Rank 3] allocated 11627MB for inference
+[Rank 3] finished 38007db0 in 310.5s
+[Rank 1] scoring 3a25b0d8_0.rot90.permute1258796043.ex01 #0
+[Rank 1] scoring 3a25b0d8_0.rot90.permute1258796043.ex01 #1
+[Rank 1] scoring 3a25b0d8_0.rot90.permute5386701942.ex10 #0
+[Rank 1] scoring 3a25b0d8_0.rot90.permute5386701942.ex10 #1
+[Rank 1] scoring 3a25b0d8_0.rot90.rot90.rot90.permute2908315674.ex01 #1
+[Rank 1] scoring 3a25b0d8_0.rot90.rot90.rot90.permute8579032416.ex01 #0
+[Rank 1] decoding ['3a25b0d8_1.permute1602397845.ex10', '3a25b0d8_1.permute6827490351.ex10', '3a25b0d8_1.rot90.rot90.permute9180254367.ex01', '3a25b0d8_1.rot90.rot90.permute9368452107.ex10']
+[Rank 1] scoring 3a25b0d8_1.permute1602397845.ex10 #0
+[Rank 1] scoring 3a25b0d8_1.rot90.rot90.permute9180254367.ex01 #0
+[Rank 1] decoding ['3a25b0d8_1.rot90.permute5436201789.ex01', '3a25b0d8_1.rot90.permute8024967315.ex01', '3a25b0d8_1.rot90.rot90.rot90.permute0986123745.ex01', '3a25b0d8_1.rot90.rot90.rot90.permute7068392154.ex10']
+[Rank 0] scoring 36a08778_1.rot90.permute5436201789.ex305412 #0
+[Rank 0] scoring 36a08778_1.rot90.permute5436201789.ex305412 #1
+[Rank 0] scoring 36a08778_1.rot90.rot90.rot90.permute0986123745.ex052341 #0
+[Rank 1] decoding ['3a25b0d8_0.transpose.permute4950812673.ex01', '3a25b0d8_0.transpose.permute9316478025.ex10', '3a25b0d8_0.transpose.rot90.rot90.permute4281673590.ex01', '3a25b0d8_0.transpose.rot90.rot90.permute7284135096.ex01']
+[Rank 3] allocated 13012MB for training
+[Rank 3] training stats for puzzle 3dc255db: TrainOutput(global_step=128, training_loss=0.009284049272537231, metrics={'train_runtime': 86.0635, 'train_samples_per_second': 1.487, 'train_steps_per_second': 1.487, 'total_flos': 2755361011138560.0, 'train_loss': 0.009284049272537231, 'epoch': 1.0})
+[Rank 3] decoding ['3dc255db_0.permute4150723698.ex012', '3dc255db_0.permute9302675184.ex012', '3dc255db_0.rot90.rot90.permute5386701942.ex021', '3dc255db_0.rot90.rot90.permute8579032416.ex120']
+[Rank 0] scoring 36a08778_1.rot90.rot90.rot90.permute0986123745.ex052341 #1
+[Rank 0] decoding ['36a08778_0.transpose.permute4950812673.ex132450', '36a08778_0.transpose.permute9316478025.ex301425', '36a08778_0.transpose.rot90.rot90.permute4281673590.ex401253', '36a08778_0.transpose.rot90.rot90.permute7284135096.ex214530']
+[Rank 2] scoring 35ab12c3_0.transpose.rot90.permute4907281356.ex102 #0
+[Rank 2] scoring 35ab12c3_0.transpose.rot90.permute5980213764.ex102 #1
+[Rank 2] scoring 35ab12c3_0.transpose.rot90.rot90.rot90.permute6142358709.ex021 #0
+[Rank 3] scoring 3dc255db_0.permute4150723698.ex012 #0
+[Rank 3] scoring 3dc255db_0.permute9302675184.ex012 #0
+[Rank 2] scoring 35ab12c3_0.transpose.rot90.rot90.rot90.permute7690351428.ex210 #0
+[Rank 3] scoring 3dc255db_0.rot90.rot90.permute5386701942.ex021 #0
+[Rank 3] scoring 3dc255db_0.rot90.rot90.permute8579032416.ex120 #0
+[Rank 3] decoding ['3dc255db_0.rot90.permute4281673590.ex102', '3dc255db_0.rot90.permute4950812673.ex201', '3dc255db_0.rot90.rot90.rot90.permute1654278039.ex210', '3dc255db_0.rot90.rot90.rot90.permute4965803712.ex210']
+[Rank 2] allocated 12107MB for inference
+[Rank 2] finished 35ab12c3 in 622.7s
+[Rank 0] scoring 36a08778_0.transpose.rot90.rot90.permute4281673590.ex401253 #0
+[Rank 1] scoring 3a25b0d8_0.transpose.permute9316478025.ex10 #0
+[Rank 0] decoding ['36a08778_0.transpose.rot90.permute1654278039.ex204513', '36a08778_0.transpose.rot90.permute3170468295.ex120534', '36a08778_0.transpose.rot90.rot90.rot90.permute4965803712.ex420135', '36a08778_0.transpose.rot90.rot90.rot90.permute7568409321.ex152304']
+[Rank 1] scoring 3a25b0d8_0.transpose.rot90.rot90.permute4281673590.ex01 #0
+[Rank 1] scoring 3a25b0d8_0.transpose.rot90.rot90.permute4281673590.ex01 #1
+[Rank 1] decoding ['3a25b0d8_0.transpose.rot90.permute1654278039.ex01', '3a25b0d8_0.transpose.rot90.permute3170468295.ex10', '3a25b0d8_0.transpose.rot90.rot90.rot90.permute4965803712.ex10', '3a25b0d8_0.transpose.rot90.rot90.rot90.permute7568409321.ex10']
+[Rank 3] scoring 3dc255db_0.rot90.permute4281673590.ex102 #0
+[Rank 3] scoring 3dc255db_0.rot90.permute4281673590.ex102 #1
+[Rank 3] scoring 3dc255db_0.rot90.rot90.rot90.permute1654278039.ex210 #0
+[Rank 3] scoring 3dc255db_0.rot90.rot90.rot90.permute1654278039.ex210 #1
+[Rank 3] scoring 3dc255db_0.rot90.rot90.rot90.permute4965803712.ex210 #0
+[Rank 3] decoding ['3dc255db_0.transpose.permute1602397845.ex201', '3dc255db_0.transpose.permute9180254367.ex021', '3dc255db_0.transpose.rot90.rot90.permute0986123745.ex021', '3dc255db_0.transpose.rot90.rot90.permute5436201789.ex021']
+[Rank 0] scoring 36a08778_0.transpose.rot90.permute3170468295.ex120534 #1
+[Rank 0] decoding ['36a08778_1.transpose.permute5980213764.ex420135', '36a08778_1.transpose.permute6703249158.ex254310', '36a08778_1.transpose.rot90.rot90.permute4907281356.ex105324', '36a08778_1.transpose.rot90.rot90.permute7562830149.ex320145']
+[Rank 3] decoding ['3dc255db_0.transpose.rot90.permute4907281356.ex102', '3dc255db_0.transpose.rot90.permute5980213764.ex102', '3dc255db_0.transpose.rot90.rot90.rot90.permute6142358709.ex021', '3dc255db_0.transpose.rot90.rot90.rot90.permute7690351428.ex210']
+[Rank 1] scoring 3a25b0d8_0.transpose.rot90.permute3170468295.ex10 #1
+[Rank 1] scoring 3a25b0d8_0.transpose.rot90.rot90.rot90.permute4965803712.ex10 #0
+[Rank 1] decoding ['3a25b0d8_1.transpose.permute5980213764.ex10', '3a25b0d8_1.transpose.permute6703249158.ex01', '3a25b0d8_1.transpose.rot90.rot90.permute4907281356.ex01', '3a25b0d8_1.transpose.rot90.rot90.permute7562830149.ex10']
+[Rank 3] scoring 3dc255db_0.transpose.rot90.permute4907281356.ex102 #0
+[Rank 3] scoring 3dc255db_0.transpose.rot90.rot90.rot90.permute7690351428.ex210 #0
+[Rank 1] decoding ['3a25b0d8_1.transpose.rot90.permute7613284905.ex10', '3a25b0d8_1.transpose.rot90.permute7690351428.ex01', '3a25b0d8_1.transpose.rot90.rot90.rot90.permute6142358709.ex10', '3a25b0d8_1.transpose.rot90.rot90.rot90.permute6150492378.ex01']
+[Rank 3] allocated 10456MB for inference
+[Rank 3] finished 3dc255db in 241.7s
+[Rank 1] scoring 3a25b0d8_1.transpose.rot90.permute7613284905.ex10 #1
+[Rank 1] scoring 3a25b0d8_1.transpose.rot90.permute7613284905.ex10 #2
+[Rank 1] allocated 11772MB for inference
+[Rank 1] finished 3a25b0d8 in 560.9s
+[Rank 1] allocated 13012MB for training
+[Rank 1] training stats for puzzle 446ef5d2: TrainOutput(global_step=128, training_loss=0.011943829245865345, metrics={'train_runtime': 79.5737, 'train_samples_per_second': 1.609, 'train_steps_per_second': 1.609, 'total_flos': 2378177021214720.0, 'train_loss': 0.011943829245865345, 'epoch': 1.0})
+[Rank 1] decoding ['446ef5d2_0.permute4150723698.ex10', '446ef5d2_0.permute6720984531.ex10', '446ef5d2_0.rot90.rot90.permute7931086254.ex01', '446ef5d2_0.rot90.rot90.permute9302675184.ex01']
+[Rank 1] decoding ['446ef5d2_0.rot90.permute1258796043.ex01', '446ef5d2_0.rot90.permute5386701942.ex10', '446ef5d2_0.rot90.rot90.rot90.permute2908315674.ex01', '446ef5d2_0.rot90.rot90.rot90.permute8579032416.ex01']
+[Rank 3] allocated 13012MB for training
+[Rank 3] training stats for puzzle 409aa875: TrainOutput(global_step=128, training_loss=0.018822498619556427, metrics={'train_runtime': 151.4629, 'train_samples_per_second': 0.845, 'train_steps_per_second': 0.845, 'total_flos': 5274182909952000.0, 'train_loss': 0.018822498619556427, 'epoch': 1.0})
+[Rank 3] decoding ['409aa875_0.permute4150723698.ex012', '409aa875_0.permute9302675184.ex012', '409aa875_0.rot90.rot90.permute5386701942.ex021', '409aa875_0.rot90.rot90.permute8579032416.ex120']
+[Rank 2] allocated 13012MB for training
+[Rank 2] training stats for puzzle 3e6067c3: TrainOutput(global_step=128, training_loss=0.004156057722866535, metrics={'train_runtime': 277.2294, 'train_samples_per_second': 0.462, 'train_steps_per_second': 0.462, 'total_flos': 9343294936842240.0, 'train_loss': 0.004156057722866535, 'epoch': 1.0})
+[Rank 2] decoding ['3e6067c3_0.permute4150723698.ex120', '3e6067c3_0.permute6720984531.ex021', '3e6067c3_0.rot90.rot90.permute7931086254.ex012', '3e6067c3_0.rot90.rot90.permute9302675184.ex120']
+[Rank 1] decoding ['446ef5d2_1.permute1602397845.ex10', '446ef5d2_1.permute6827490351.ex10', '446ef5d2_1.rot90.rot90.permute9180254367.ex01', '446ef5d2_1.rot90.rot90.permute9368452107.ex10']
+[Rank 0] scoring 36a08778_1.transpose.permute5980213764.ex420135 #0
+[Rank 0] scoring 36a08778_1.transpose.rot90.rot90.permute4907281356.ex105324 #0
+[Rank 0] scoring 36a08778_1.transpose.rot90.rot90.permute4907281356.ex105324 #1
+[Rank 0] scoring 36a08778_1.transpose.rot90.rot90.permute7562830149.ex320145 #1
+[Rank 0] decoding ['36a08778_1.transpose.rot90.permute7613284905.ex503421', '36a08778_1.transpose.rot90.permute7690351428.ex502134', '36a08778_1.transpose.rot90.rot90.rot90.permute6142358709.ex051324', '36a08778_1.transpose.rot90.rot90.rot90.permute6150492378.ex450312']
+[Rank 3] scoring 409aa875_0.permute4150723698.ex012 #0
+[Rank 3] scoring 409aa875_0.permute4150723698.ex012 #1
+[Rank 3] scoring 409aa875_0.permute4150723698.ex012 #2
+[Rank 3] scoring 409aa875_0.permute9302675184.ex012 #0
+[Rank 3] scoring 409aa875_0.rot90.rot90.permute5386701942.ex021 #0
+[Rank 3] scoring 409aa875_0.rot90.rot90.permute5386701942.ex021 #1
+[Rank 1] decoding ['446ef5d2_1.rot90.permute5436201789.ex01', '446ef5d2_1.rot90.permute8024967315.ex01', '446ef5d2_1.rot90.rot90.rot90.permute0986123745.ex01', '446ef5d2_1.rot90.rot90.rot90.permute7068392154.ex10']
+[Rank 3] decoding ['409aa875_0.rot90.permute4281673590.ex102', '409aa875_0.rot90.permute4950812673.ex201', '409aa875_0.rot90.rot90.rot90.permute1654278039.ex210', '409aa875_0.rot90.rot90.rot90.permute4965803712.ex210']
+[Rank 1] scoring 446ef5d2_1.rot90.rot90.rot90.permute0986123745.ex01 #0
+[Rank 1] scoring 446ef5d2_1.rot90.rot90.rot90.permute7068392154.ex10 #0
+[Rank 1] decoding ['446ef5d2_0.transpose.permute4950812673.ex01', '446ef5d2_0.transpose.permute9316478025.ex10', '446ef5d2_0.transpose.rot90.rot90.permute4281673590.ex01', '446ef5d2_0.transpose.rot90.rot90.permute7284135096.ex01']
+[Rank 3] scoring 409aa875_0.rot90.rot90.rot90.permute1654278039.ex210 #0
+[Rank 3] scoring 409aa875_0.rot90.rot90.rot90.permute4965803712.ex210 #1
+[Rank 3] decoding ['409aa875_0.transpose.permute1602397845.ex201', '409aa875_0.transpose.permute9180254367.ex021', '409aa875_0.transpose.rot90.rot90.permute0986123745.ex021', '409aa875_0.transpose.rot90.rot90.permute5436201789.ex021']
+[Rank 1] decoding ['446ef5d2_0.transpose.rot90.permute1654278039.ex01', '446ef5d2_0.transpose.rot90.permute3170468295.ex10', '446ef5d2_0.transpose.rot90.rot90.rot90.permute4965803712.ex10', '446ef5d2_0.transpose.rot90.rot90.rot90.permute7568409321.ex10']
+[Rank 1] decoding ['446ef5d2_1.transpose.permute5980213764.ex10', '446ef5d2_1.transpose.permute6703249158.ex01', '446ef5d2_1.transpose.rot90.rot90.permute4907281356.ex01', '446ef5d2_1.transpose.rot90.rot90.permute7562830149.ex10']
+[Rank 3] scoring 409aa875_0.transpose.rot90.rot90.permute0986123745.ex021 #0
+[Rank 3] scoring 409aa875_0.transpose.rot90.rot90.permute5436201789.ex021 #1
+[Rank 3] decoding ['409aa875_0.transpose.rot90.permute4907281356.ex102', '409aa875_0.transpose.rot90.permute5980213764.ex102', '409aa875_0.transpose.rot90.rot90.rot90.permute6142358709.ex021', '409aa875_0.transpose.rot90.rot90.rot90.permute7690351428.ex210']
+[Rank 2] scoring 3e6067c3_0.permute4150723698.ex120 #0
+[Rank 2] scoring 3e6067c3_0.permute4150723698.ex120 #1
+[Rank 3] scoring 409aa875_0.transpose.rot90.rot90.rot90.permute7690351428.ex210 #0
+[Rank 1] decoding ['446ef5d2_1.transpose.rot90.permute7613284905.ex10', '446ef5d2_1.transpose.rot90.permute7690351428.ex01', '446ef5d2_1.transpose.rot90.rot90.rot90.permute6142358709.ex10', '446ef5d2_1.transpose.rot90.rot90.rot90.permute6150492378.ex01']
+[Rank 3] allocated 11468MB for inference
+[Rank 3] finished 409aa875 in 399.0s
+[Rank 2] scoring 3e6067c3_0.permute6720984531.ex021 #0
+[Rank 2] scoring 3e6067c3_0.rot90.rot90.permute9302675184.ex120 #0
+[Rank 0] scoring 36a08778_1.transpose.rot90.rot90.rot90.permute6142358709.ex051324 #1
+[Rank 2] scoring 3e6067c3_0.rot90.rot90.permute9302675184.ex120 #1
+[Rank 0] allocated 13053MB for inference
+[Rank 0] finished 36a08778 in 1150.4s
+[Rank 2] decoding ['3e6067c3_0.rot90.permute1258796043.ex201', '3e6067c3_0.rot90.permute5386701942.ex021', '3e6067c3_0.rot90.rot90.rot90.permute2908315674.ex012', '3e6067c3_0.rot90.rot90.rot90.permute8579032416.ex012']
+[Rank 1] allocated 10935MB for inference
+[Rank 1] finished 446ef5d2 in 406.1s
+[Rank 1] allocated 13012MB for training
+[Rank 1] training stats for puzzle 4c3d4a41: TrainOutput(global_step=128, training_loss=0.008040497079491615, metrics={'train_runtime': 77.8674, 'train_samples_per_second': 1.644, 'train_steps_per_second': 1.644, 'total_flos': 2263103939543040.0, 'train_loss': 0.008040497079491615, 'epoch': 1.0})
+[Rank 1] decoding ['4c3d4a41_0.permute4150723698.ex10', '4c3d4a41_0.permute6720984531.ex10', '4c3d4a41_0.rot90.rot90.permute7931086254.ex01', '4c3d4a41_0.rot90.rot90.permute9302675184.ex01']
+[Rank 1] scoring 4c3d4a41_0.permute4150723698.ex10 #0
+[Rank 1] scoring 4c3d4a41_0.permute4150723698.ex10 #1
+[Rank 1] scoring 4c3d4a41_0.rot90.rot90.permute7931086254.ex01 #0
+[Rank 1] decoding ['4c3d4a41_0.rot90.permute1258796043.ex01', '4c3d4a41_0.rot90.permute5386701942.ex10', '4c3d4a41_0.rot90.rot90.rot90.permute2908315674.ex01', '4c3d4a41_0.rot90.rot90.rot90.permute8579032416.ex01']
+[Rank 3] allocated 13012MB for training
+[Rank 3] training stats for puzzle 45a5af55: TrainOutput(global_step=128, training_loss=0.0006156020099297166, metrics={'train_runtime': 156.4814, 'train_samples_per_second': 0.818, 'train_steps_per_second': 0.818, 'total_flos': 5410033075814400.0, 'train_loss': 0.0006156020099297166, 'epoch': 1.0})
+[Rank 3] decoding ['45a5af55_0.permute4150723698.ex10', '45a5af55_0.permute9302675184.ex10', '45a5af55_0.rot90.rot90.permute5386701942.ex01', '45a5af55_0.rot90.rot90.permute8579032416.ex01']
+[Rank 1] scoring 4c3d4a41_0.rot90.permute1258796043.ex01 #0
+[Rank 1] scoring 4c3d4a41_0.rot90.permute1258796043.ex01 #1
+[Rank 1] scoring 4c3d4a41_0.rot90.rot90.rot90.permute8579032416.ex01 #1
+[Rank 1] decoding ['4c3d4a41_1.permute1602397845.ex10', '4c3d4a41_1.permute6827490351.ex10', '4c3d4a41_1.rot90.rot90.permute9180254367.ex01', '4c3d4a41_1.rot90.rot90.permute9368452107.ex10']
+[Rank 2] scoring 3e6067c3_0.rot90.rot90.rot90.permute2908315674.ex012 #0
+[Rank 2] scoring 3e6067c3_0.rot90.rot90.rot90.permute8579032416.ex012 #0
+[Rank 1] scoring 4c3d4a41_1.permute1602397845.ex10 #0
+[Rank 1] scoring 4c3d4a41_1.rot90.rot90.permute9180254367.ex01 #0
+[Rank 2] scoring 3e6067c3_0.rot90.rot90.rot90.permute8579032416.ex012 #1
+[Rank 1] decoding ['4c3d4a41_1.rot90.permute5436201789.ex01', '4c3d4a41_1.rot90.permute8024967315.ex01', '4c3d4a41_1.rot90.rot90.rot90.permute0986123745.ex01', '4c3d4a41_1.rot90.rot90.rot90.permute7068392154.ex10']
+[Rank 2] decoding ['3e6067c3_1.permute1602397845.ex201', '3e6067c3_1.permute6827490351.ex102', '3e6067c3_1.rot90.rot90.permute9180254367.ex210', '3e6067c3_1.rot90.rot90.permute9368452107.ex102']
+[Rank 3] scoring 45a5af55_0.permute4150723698.ex10 #0
+[Rank 3] decoding ['45a5af55_0.rot90.permute4281673590.ex10', '45a5af55_0.rot90.permute4950812673.ex01', '45a5af55_0.rot90.rot90.rot90.permute1654278039.ex01', '45a5af55_0.rot90.rot90.rot90.permute4965803712.ex01']
+[Rank 1] scoring 4c3d4a41_1.rot90.permute5436201789.ex01 #0
+[Rank 1] decoding ['4c3d4a41_0.transpose.permute4950812673.ex01', '4c3d4a41_0.transpose.permute9316478025.ex10', '4c3d4a41_0.transpose.rot90.rot90.permute4281673590.ex01', '4c3d4a41_0.transpose.rot90.rot90.permute7284135096.ex01']
+[Rank 0] allocated 13012MB for training
+[Rank 0] training stats for puzzle 4a21e3da: TrainOutput(global_step=128, training_loss=0.01008511707186699, metrics={'train_runtime': 204.0013, 'train_samples_per_second': 0.627, 'train_steps_per_second': 0.627, 'total_flos': 6616702196121600.0, 'train_loss': 0.01008511707186699, 'epoch': 1.0})
+[Rank 0] decoding ['4a21e3da_0.permute4150723698.ex120', '4a21e3da_0.permute6720984531.ex021', '4a21e3da_0.rot90.rot90.permute7931086254.ex012', '4a21e3da_0.rot90.rot90.permute9302675184.ex120']
+[Rank 1] decoding ['4c3d4a41_0.transpose.rot90.permute1654278039.ex01', '4c3d4a41_0.transpose.rot90.permute3170468295.ex10', '4c3d4a41_0.transpose.rot90.rot90.rot90.permute4965803712.ex10', '4c3d4a41_0.transpose.rot90.rot90.rot90.permute7568409321.ex10']
+[Rank 1] decoding ['4c3d4a41_1.transpose.permute5980213764.ex10', '4c3d4a41_1.transpose.permute6703249158.ex01', '4c3d4a41_1.transpose.rot90.rot90.permute4907281356.ex01', '4c3d4a41_1.transpose.rot90.rot90.permute7562830149.ex10']
+[Rank 1] decoding ['4c3d4a41_1.transpose.rot90.permute7613284905.ex10', '4c3d4a41_1.transpose.rot90.permute7690351428.ex01', '4c3d4a41_1.transpose.rot90.rot90.rot90.permute6142358709.ex10', '4c3d4a41_1.transpose.rot90.rot90.rot90.permute6150492378.ex01']
+[Rank 3] decoding ['45a5af55_0.transpose.permute1602397845.ex01', '45a5af55_0.transpose.permute9180254367.ex01', '45a5af55_0.transpose.rot90.rot90.permute0986123745.ex01', '45a5af55_0.transpose.rot90.rot90.permute5436201789.ex10']
+[Rank 1] allocated 10319MB for inference
+[Rank 1] finished 4c3d4a41 in 267.7s
+[Rank 0] scoring 4a21e3da_0.permute4150723698.ex120 #0
+[Rank 0] decoding ['4a21e3da_0.rot90.permute1258796043.ex201', '4a21e3da_0.rot90.permute5386701942.ex021', '4a21e3da_0.rot90.rot90.rot90.permute2908315674.ex012', '4a21e3da_0.rot90.rot90.rot90.permute8579032416.ex012']
+[Rank 3] decoding ['45a5af55_0.transpose.rot90.permute4907281356.ex10', '45a5af55_0.transpose.rot90.permute5980213764.ex01', '45a5af55_0.transpose.rot90.rot90.rot90.permute6142358709.ex01', '45a5af55_0.transpose.rot90.rot90.rot90.permute7690351428.ex01']
+[Rank 2] scoring 3e6067c3_1.permute1602397845.ex201 #0
+[Rank 2] scoring 3e6067c3_1.permute6827490351.ex102 #0
+[Rank 2] scoring 3e6067c3_1.rot90.rot90.permute9180254367.ex210 #0
+[Rank 2] scoring 3e6067c3_1.rot90.rot90.permute9180254367.ex210 #1
+[Rank 3] allocated 11727MB for inference
+[Rank 3] finished 45a5af55 in 438.0s
+[Rank 0] decoding ['4a21e3da_1.permute1602397845.ex201', '4a21e3da_1.permute6827490351.ex102', '4a21e3da_1.rot90.rot90.permute9180254367.ex210', '4a21e3da_1.rot90.rot90.permute9368452107.ex102']
+[Rank 2] scoring 3e6067c3_1.rot90.rot90.permute9368452107.ex102 #1
+[Rank 2] decoding ['3e6067c3_1.rot90.permute5436201789.ex021', '3e6067c3_1.rot90.permute8024967315.ex210', '3e6067c3_1.rot90.rot90.rot90.permute0986123745.ex012', '3e6067c3_1.rot90.rot90.rot90.permute7068392154.ex201']
+[Rank 0] scoring 4a21e3da_1.permute6827490351.ex102 #0
+[Rank 0] scoring 4a21e3da_1.permute6827490351.ex102 #1
+[Rank 0] scoring 4a21e3da_1.rot90.rot90.permute9180254367.ex210 #0
+[Rank 0] decoding ['4a21e3da_1.rot90.permute5436201789.ex021', '4a21e3da_1.rot90.permute8024967315.ex210', '4a21e3da_1.rot90.rot90.rot90.permute0986123745.ex012', '4a21e3da_1.rot90.rot90.rot90.permute7068392154.ex201']
+[Rank 0] scoring 4a21e3da_1.rot90.permute8024967315.ex210 #0
+[Rank 1] allocated 13012MB for training
+[Rank 1] training stats for puzzle 4c416de3: TrainOutput(global_step=128, training_loss=0.0027740849182009697, metrics={'train_runtime': 280.9085, 'train_samples_per_second': 0.456, 'train_steps_per_second': 0.456, 'total_flos': 9493529237913600.0, 'train_loss': 0.0027740849182009697, 'epoch': 1.0})
+[Rank 1] decoding ['4c416de3_0.permute4150723698.ex012', '4c416de3_0.permute9302675184.ex012', '4c416de3_0.rot90.rot90.permute5386701942.ex021', '4c416de3_0.rot90.rot90.permute8579032416.ex120']
+[Rank 0] scoring 4a21e3da_1.rot90.rot90.rot90.permute0986123745.ex012 #0
+[Rank 0] scoring 4a21e3da_1.rot90.rot90.rot90.permute0986123745.ex012 #1
+[Rank 0] scoring 4a21e3da_1.rot90.rot90.rot90.permute7068392154.ex201 #0
+[Rank 0] decoding ['4a21e3da_0.transpose.permute4950812673.ex012', '4a21e3da_0.transpose.permute9316478025.ex012', '4a21e3da_0.transpose.rot90.rot90.permute4281673590.ex201', '4a21e3da_0.transpose.rot90.rot90.permute7284135096.ex102']
+[Rank 3] allocated 13012MB for training
+[Rank 3] training stats for puzzle 4c7dc4dd: TrainOutput(global_step=128, training_loss=0.05196131393313408, metrics={'train_runtime': 176.4996, 'train_samples_per_second': 0.725, 'train_steps_per_second': 0.725, 'total_flos': 6143623971471360.0, 'train_loss': 0.05196131393313408, 'epoch': 1.0})
+[Rank 3] decoding ['4c7dc4dd_0.permute4150723698.ex10', '4c7dc4dd_0.permute6720984531.ex10', '4c7dc4dd_0.rot90.rot90.permute7931086254.ex01', '4c7dc4dd_0.rot90.rot90.permute9302675184.ex01']
+[Rank 3] scoring 4c7dc4dd_0.permute4150723698.ex10 #0
+[Rank 3] scoring 4c7dc4dd_0.permute4150723698.ex10 #1
+[Rank 3] scoring 4c7dc4dd_0.permute6720984531.ex10 #0
+[Rank 3] scoring 4c7dc4dd_0.rot90.rot90.permute7931086254.ex01 #0
+[Rank 3] scoring 4c7dc4dd_0.rot90.rot90.permute7931086254.ex01 #1
+[Rank 3] scoring 4c7dc4dd_0.rot90.rot90.permute9302675184.ex01 #0
+[Rank 1] scoring 4c416de3_0.permute4150723698.ex012 #0
+[Rank 3] decoding ['4c7dc4dd_0.rot90.permute1258796043.ex01', '4c7dc4dd_0.rot90.permute5386701942.ex10', '4c7dc4dd_0.rot90.rot90.rot90.permute2908315674.ex01', '4c7dc4dd_0.rot90.rot90.rot90.permute8579032416.ex01']
+[Rank 1] decoding ['4c416de3_0.rot90.permute4281673590.ex102', '4c416de3_0.rot90.permute4950812673.ex201', '4c416de3_0.rot90.rot90.rot90.permute1654278039.ex210', '4c416de3_0.rot90.rot90.rot90.permute4965803712.ex210']
+[Rank 3] scoring 4c7dc4dd_0.rot90.permute1258796043.ex01 #0
+[Rank 3] scoring 4c7dc4dd_0.rot90.permute5386701942.ex10 #0
+[Rank 3] scoring 4c7dc4dd_0.rot90.rot90.rot90.permute2908315674.ex01 #0
+[Rank 3] decoding ['4c7dc4dd_1.permute1602397845.ex10', '4c7dc4dd_1.permute6827490351.ex10', '4c7dc4dd_1.rot90.rot90.permute9180254367.ex01', '4c7dc4dd_1.rot90.rot90.permute9368452107.ex10']
+[Rank 3] scoring 4c7dc4dd_1.permute1602397845.ex10 #0
+[Rank 3] scoring 4c7dc4dd_1.permute6827490351.ex10 #0
+[Rank 3] scoring 4c7dc4dd_1.rot90.rot90.permute9180254367.ex01 #0
+[Rank 3] scoring 4c7dc4dd_1.rot90.rot90.permute9368452107.ex10 #0
+[Rank 3] decoding ['4c7dc4dd_1.rot90.permute5436201789.ex01', '4c7dc4dd_1.rot90.permute8024967315.ex01', '4c7dc4dd_1.rot90.rot90.rot90.permute0986123745.ex01', '4c7dc4dd_1.rot90.rot90.rot90.permute7068392154.ex10']
+[Rank 0] scoring 4a21e3da_0.transpose.rot90.rot90.permute4281673590.ex201 #0
+[Rank 3] scoring 4c7dc4dd_1.rot90.permute8024967315.ex01 #0
+[Rank 0] scoring 4a21e3da_0.transpose.rot90.rot90.permute7284135096.ex102 #0
+[Rank 3] scoring 4c7dc4dd_1.rot90.rot90.rot90.permute7068392154.ex10 #0
+[Rank 0] decoding ['4a21e3da_0.transpose.rot90.permute1654278039.ex021', '4a21e3da_0.transpose.rot90.permute3170468295.ex201', '4a21e3da_0.transpose.rot90.rot90.rot90.permute4965803712.ex120', '4a21e3da_0.transpose.rot90.rot90.rot90.permute7568409321.ex210']
+[Rank 3] decoding ['4c7dc4dd_0.transpose.permute4950812673.ex01', '4c7dc4dd_0.transpose.permute9316478025.ex10', '4c7dc4dd_0.transpose.rot90.rot90.permute4281673590.ex01', '4c7dc4dd_0.transpose.rot90.rot90.permute7284135096.ex01']
+[Rank 3] scoring 4c7dc4dd_0.transpose.permute4950812673.ex01 #0
+[Rank 3] scoring 4c7dc4dd_0.transpose.permute4950812673.ex01 #1
+[Rank 1] decoding ['4c416de3_0.transpose.permute1602397845.ex201', '4c416de3_0.transpose.permute9180254367.ex021', '4c416de3_0.transpose.rot90.rot90.permute0986123745.ex021', '4c416de3_0.transpose.rot90.rot90.permute5436201789.ex021']
+[Rank 3] scoring 4c7dc4dd_0.transpose.permute9316478025.ex10 #0
+[Rank 3] decoding ['4c7dc4dd_0.transpose.rot90.permute1654278039.ex01', '4c7dc4dd_0.transpose.rot90.permute3170468295.ex10', '4c7dc4dd_0.transpose.rot90.rot90.rot90.permute4965803712.ex10', '4c7dc4dd_0.transpose.rot90.rot90.rot90.permute7568409321.ex10']
+[Rank 3] scoring 4c7dc4dd_0.transpose.rot90.permute1654278039.ex01 #0
+[Rank 3] scoring 4c7dc4dd_0.transpose.rot90.permute3170468295.ex10 #1
+[Rank 2] scoring 3e6067c3_1.rot90.permute8024967315.ex210 #0
+[Rank 3] scoring 4c7dc4dd_0.transpose.rot90.rot90.rot90.permute4965803712.ex10 #0
+[Rank 3] decoding ['4c7dc4dd_1.transpose.permute5980213764.ex10', '4c7dc4dd_1.transpose.permute6703249158.ex01', '4c7dc4dd_1.transpose.rot90.rot90.permute4907281356.ex01', '4c7dc4dd_1.transpose.rot90.rot90.permute7562830149.ex10']
+[Rank 2] scoring 3e6067c3_1.rot90.permute8024967315.ex210 #1
+[Rank 3] scoring 4c7dc4dd_1.transpose.permute5980213764.ex10 #0
+[Rank 2] scoring 3e6067c3_1.rot90.rot90.rot90.permute0986123745.ex012 #0
+[Rank 3] scoring 4c7dc4dd_1.transpose.permute6703249158.ex01 #0
+[Rank 2] scoring 3e6067c3_1.rot90.rot90.rot90.permute7068392154.ex201 #0
+[Rank 3] scoring 4c7dc4dd_1.transpose.rot90.rot90.permute4907281356.ex01 #0
+[Rank 3] decoding ['4c7dc4dd_1.transpose.rot90.permute7613284905.ex10', '4c7dc4dd_1.transpose.rot90.permute7690351428.ex01', '4c7dc4dd_1.transpose.rot90.rot90.rot90.permute6142358709.ex10', '4c7dc4dd_1.transpose.rot90.rot90.rot90.permute6150492378.ex01']
+[Rank 2] scoring 3e6067c3_1.rot90.rot90.rot90.permute7068392154.ex201 #1
+[Rank 2] timeout after 1317.8s for puzzle 3e6067c3
+[Rank 2] allocated 14028MB for inference
+[Rank 2] finished 3e6067c3 in 1317.8s
+[Rank 3] scoring 4c7dc4dd_1.transpose.rot90.permute7613284905.ex10 #0
+[Rank 3] scoring 4c7dc4dd_1.transpose.rot90.permute7690351428.ex01 #0
+[Rank 3] scoring 4c7dc4dd_1.transpose.rot90.rot90.rot90.permute6150492378.ex01 #0
+[Rank 1] scoring 4c416de3_0.transpose.permute1602397845.ex201 #0
+[Rank 3] allocated 12524MB for inference
+[Rank 3] finished 4c7dc4dd in 381.4s
+[Rank 1] decoding ['4c416de3_0.transpose.rot90.permute4907281356.ex102', '4c416de3_0.transpose.rot90.permute5980213764.ex102', '4c416de3_0.transpose.rot90.rot90.rot90.permute6142358709.ex021', '4c416de3_0.transpose.rot90.rot90.rot90.permute7690351428.ex210']
+[Rank 0] scoring 4a21e3da_0.transpose.rot90.permute3170468295.ex201 #0
+[Rank 0] decoding ['4a21e3da_1.transpose.permute5980213764.ex021', '4a21e3da_1.transpose.permute6703249158.ex021', '4a21e3da_1.transpose.rot90.rot90.permute4907281356.ex012', '4a21e3da_1.transpose.rot90.rot90.permute7562830149.ex102']
+[Rank 1] scoring 4c416de3_0.transpose.rot90.permute5980213764.ex102 #0
+[Rank 1] allocated 13155MB for inference
+[Rank 1] finished 4c416de3 in 568.0s
+[Rank 1] done!
+[Rank 0] scoring 4a21e3da_1.transpose.rot90.rot90.permute4907281356.ex012 #0
+[Rank 0] decoding ['4a21e3da_1.transpose.rot90.permute7613284905.ex120', '4a21e3da_1.transpose.rot90.permute7690351428.ex120', '4a21e3da_1.transpose.rot90.rot90.rot90.permute6142358709.ex201', '4a21e3da_1.transpose.rot90.rot90.rot90.permute6150492378.ex012']
+[Rank 2] allocated 13012MB for training
+[Rank 2] training stats for puzzle 4e34c42c: TrainOutput(global_step=128, training_loss=0.01761562004685402, metrics={'train_runtime': 138.1232, 'train_samples_per_second': 0.927, 'train_steps_per_second': 0.927, 'total_flos': 4564565572976640.0, 'train_loss': 0.01761562004685402, 'epoch': 1.0})
+[Rank 2] decoding ['4e34c42c_0.permute4150723698.ex10', '4e34c42c_0.permute6720984531.ex10', '4e34c42c_0.rot90.rot90.permute7931086254.ex01', '4e34c42c_0.rot90.rot90.permute9302675184.ex01']
+[Rank 3] allocated 13012MB for training
+[Rank 3] training stats for puzzle 53fb4810: TrainOutput(global_step=128, training_loss=0.0013509304262697697, metrics={'train_runtime': 134.1096, 'train_samples_per_second': 0.954, 'train_steps_per_second': 0.954, 'total_flos': 4334419409633280.0, 'train_loss': 0.0013509304262697697, 'epoch': 1.0})
+[Rank 3] decoding ['53fb4810_0.permute4150723698.ex10', '53fb4810_0.permute9302675184.ex10', '53fb4810_0.rot90.rot90.permute5386701942.ex01', '53fb4810_0.rot90.rot90.permute8579032416.ex01']
+[Rank 2] decoding ['4e34c42c_0.rot90.permute1258796043.ex01', '4e34c42c_0.rot90.permute5386701942.ex10', '4e34c42c_0.rot90.rot90.rot90.permute2908315674.ex01', '4e34c42c_0.rot90.rot90.rot90.permute8579032416.ex01']
+[Rank 0] scoring 4a21e3da_1.transpose.rot90.rot90.rot90.permute6142358709.ex201 #0
+[Rank 2] decoding ['4e34c42c_1.permute1602397845.ex10', '4e34c42c_1.permute6827490351.ex10', '4e34c42c_1.rot90.rot90.permute9180254367.ex01', '4e34c42c_1.rot90.rot90.permute9368452107.ex10']
+[Rank 0] allocated 12162MB for inference
+[Rank 0] finished 4a21e3da in 941.1s
+[Rank 0] done!
+[Rank 2] decoding ['4e34c42c_1.rot90.permute5436201789.ex01', '4e34c42c_1.rot90.permute8024967315.ex01', '4e34c42c_1.rot90.rot90.rot90.permute0986123745.ex01', '4e34c42c_1.rot90.rot90.rot90.permute7068392154.ex10']
+[Rank 2] decoding ['4e34c42c_0.transpose.permute4950812673.ex01', '4e34c42c_0.transpose.permute9316478025.ex10', '4e34c42c_0.transpose.rot90.rot90.permute4281673590.ex01', '4e34c42c_0.transpose.rot90.rot90.permute7284135096.ex01']
+[Rank 2] decoding ['4e34c42c_0.transpose.rot90.permute1654278039.ex01', '4e34c42c_0.transpose.rot90.permute3170468295.ex10', '4e34c42c_0.transpose.rot90.rot90.rot90.permute4965803712.ex10', '4e34c42c_0.transpose.rot90.rot90.rot90.permute7568409321.ex10']
+[Rank 2] decoding ['4e34c42c_1.transpose.permute5980213764.ex10', '4e34c42c_1.transpose.permute6703249158.ex01', '4e34c42c_1.transpose.rot90.rot90.permute4907281356.ex01', '4e34c42c_1.transpose.rot90.rot90.permute7562830149.ex10']
+[Rank 3] scoring 53fb4810_0.permute4150723698.ex10 #0
+[Rank 3] scoring 53fb4810_0.permute9302675184.ex10 #1
+[Rank 3] decoding ['53fb4810_0.rot90.permute4281673590.ex10', '53fb4810_0.rot90.permute4950812673.ex01', '53fb4810_0.rot90.rot90.rot90.permute1654278039.ex01', '53fb4810_0.rot90.rot90.rot90.permute4965803712.ex01']
+[Rank 2] decoding ['4e34c42c_1.transpose.rot90.permute7613284905.ex10', '4e34c42c_1.transpose.rot90.permute7690351428.ex01', '4e34c42c_1.transpose.rot90.rot90.rot90.permute6142358709.ex10', '4e34c42c_1.transpose.rot90.rot90.rot90.permute6150492378.ex01']
+[Rank 2] allocated 11526MB for inference
+[Rank 2] finished 4e34c42c in 247.0s
+[Rank 2] done!
+[Rank 3] scoring 53fb4810_0.rot90.rot90.rot90.permute1654278039.ex01 #0
+[Rank 3] scoring 53fb4810_0.rot90.rot90.rot90.permute4965803712.ex01 #0
+[Rank 3] decoding ['53fb4810_0.transpose.permute1602397845.ex01', '53fb4810_0.transpose.permute9180254367.ex01', '53fb4810_0.transpose.rot90.rot90.permute0986123745.ex01', '53fb4810_0.transpose.rot90.rot90.permute5436201789.ex10']
+[Rank 3] decoding ['53fb4810_0.transpose.rot90.permute4907281356.ex10', '53fb4810_0.transpose.rot90.permute5980213764.ex01', '53fb4810_0.transpose.rot90.rot90.rot90.permute6142358709.ex01', '53fb4810_0.transpose.rot90.rot90.rot90.permute7690351428.ex01']
+[Rank 3] allocated 11389MB for inference
+[Rank 3] finished 53fb4810 in 507.6s
+[Rank 3] done!
+
+# ------- output after code cell 8 -------
+    
+
+
+
+*** Load solutions from '/kaggle/input/competitions/arc-prize-2026-arc-agi-2/arc-agi_evaluation_solutions.json'...
+*** Generating submission for 58 outputs...
+*** Benchmark selection algorithms...
+ALL_CORRECT: 0.01891 -  8.73541 6x6   [4c7dc4dd_1.transpose.rot90.rot90.permute4907281356.ex01.out0]
+ALL_CORRECT: 0.34225 -  8.73541 6x6   [4c7dc4dd_1.transpose.rot90.rot90.rot90.permute6142358709.ex10.out0]
+ALL_CORRECT: 0.15070 -  8.73541 6x6   [4c7dc4dd_1.transpose.rot90.rot90.permute7562830149.ex10.out0]
+ALL_CORRECT: 0.42619 - 17.21573 18x18 [142ca369_0.transpose.rot90.rot90.rot90.permute4965803712.ex120.out0]
+ALL_CORRECT: 0.54636 - 17.21573 18x18 [142ca369_0.permute6720984531.ex021.out0]
+ALL_CORRECT: 0.16048 - 17.21573 18x18 [142ca369_0.permute4150723698.ex120.out0]
+ALL_CORRECT: 0.12502 - 11.34959 5x10  [20270e3b_0.rot90.permute1258796043.ex3201.out0]
+ALL_CORRECT: 0.42230 -  2.45593 14x11 [2d0172a1_1.rot90.rot90.permute9180254367.ex3012.out0]
+ALL_CORRECT: 0.23189 -  2.45593 14x11 [2d0172a1_1.permute1602397845.ex0132.out0]
+ALL_CORRECT: 0.53509 -  2.45593 14x11 [2d0172a1_1.transpose.rot90.rot90.rot90.permute6142358709.ex1230.out0]
+ALL_CORRECT: 1.15803 -  2.45593 14x11 [2d0172a1_1.transpose.rot90.rot90.rot90.permute6150492378.ex2103.out0]
+ALL_CORRECT: 0.22034 -  2.45593 14x11 [2d0172a1_1.permute6827490351.ex0132.out0]
+ALL_CORRECT: 0.42258 -  2.45593 14x11 [2d0172a1_1.rot90.rot90.permute9368452107.ex3012.out0]
+ALL_CORRECT: 0.01839 -  7.04839 8x20  [4c3d4a41_0.transpose.rot90.rot90.permute4281673590.ex01.out0]
+ALL_CORRECT: 0.00219 -  7.04839 8x20  [4c3d4a41_0.transpose.rot90.rot90.permute7284135096.ex01.out0]
+ALL_CORRECT: 0.12794 -  7.04839 8x20  [4c3d4a41_0.rot90.rot90.rot90.permute2908315674.ex01.out0]
+ALL_CORRECT: 0.00172 -  7.04839 8x20  [4c3d4a41_0.transpose.rot90.permute3170468295.ex10.out0]
+ALL_CORRECT: 0.69567 -  7.04839 8x20  [4c3d4a41_0.rot90.rot90.rot90.permute8579032416.ex01.out0]
+ALL_CORRECT: 0.00122 -  7.04839 8x20  [4c3d4a41_0.transpose.rot90.permute1654278039.ex01.out0]
+ALL_CORRECT: 0.00108 -  7.04839 8x20  [4c3d4a41_0.rot90.rot90.permute7931086254.ex01.out0]
+ALL_CORRECT: 0.00031 -  7.04839 8x20  [4c3d4a41_0.rot90.rot90.permute9302675184.ex01.out0]
+ALL_CORRECT: 0.99240 -  3.28977 8x15  [1ae2feb7_2.transpose.rot90.rot90.rot90.permute7613284905.ex021.out1]
+ALL_CORRECT: 0.20736 -  3.28977 8x15  [1ae2feb7_2.rot90.rot90.permute3450786921.ex210.out0]
+ALL_CORRECT: 0.08210 -  3.28977 8x15  [1ae2feb7_2.rot90.permute9302675184.ex021.out0]
+ALL_CORRECT: 0.02761 -  3.28977 8x15  [1ae2feb7_2.rot90.permute0845731926.ex021.out0]
+ALL_CORRECT: 0.02021 -  3.28977 8x15  [1ae2feb7_2.transpose.rot90.rot90.permute8431095762.ex201.out0]
+ALL_CORRECT: 0.01048 -  3.28977 8x15  [1ae2feb7_2.transpose.rot90.rot90.permute6827490351.ex210.out0]
+ALL_CORRECT: 0.01277 -  7.31037 8x20  [4c3d4a41_1.rot90.rot90.permute9368452107.ex10.out0]
+ALL_CORRECT: 0.20152 -  7.31037 8x20  [4c3d4a41_1.rot90.rot90.permute9180254367.ex01.out0]
+ALL_CORRECT: 0.00025 -  7.31037 8x20  [4c3d4a41_1.rot90.rot90.rot90.permute0986123745.ex01.out0]
+ALL_CORRECT: 0.02086 -  7.31037 8x20  [4c3d4a41_1.transpose.rot90.rot90.permute4907281356.ex01.out0]
+ALL_CORRECT: 0.03317 -  7.31037 8x20  [4c3d4a41_1.rot90.rot90.rot90.permute7068392154.ex10.out0]
+ALL_CORRECT: 0.47425 -  7.31037 8x20  [4c3d4a41_1.transpose.rot90.permute7613284905.ex10.out0]
+ALL_CORRECT: 0.31363 -  7.31037 8x20  [4c3d4a41_1.transpose.rot90.permute7690351428.ex01.out0]
+ALL_CORRECT: 0.00527 -  7.31037 8x20  [4c3d4a41_1.transpose.rot90.rot90.permute7562830149.ex10.out0]
+ALL_CORRECT: 0.70591 -  1.21382 25x18 [53fb4810_0.transpose.rot90.rot90.rot90.permute7690351428.ex01.out0]
+ALL_CORRECT: 1.46723 -  1.21382 25x18 [53fb4810_0.rot90.rot90.rot90.permute4965803712.ex01.out1]
+ALL_CORRECT: 0.47786 -  1.21382 25x18 [53fb4810_0.transpose.rot90.rot90.permute0986123745.ex01.out0]
+ALL_CORRECT: 0.32160 -  1.21382 25x18 [53fb4810_0.transpose.permute9180254367.ex01.out0]
+ALL_CORRECT: 0.70856 -  1.21382 25x18 [53fb4810_0.transpose.rot90.permute5980213764.ex01.out0]
+ALL_CORRECT: 0.00844 -  1.21382 25x18 [53fb4810_0.rot90.permute4950812673.ex01.out0]
+ALL_CORRECT: 0.02557 -  1.21382 25x18 [53fb4810_0.permute4150723698.ex10.out0]
+ALL_CORRECT: 0.49364 -  1.21382 25x18 [53fb4810_0.transpose.rot90.rot90.permute5436201789.ex10.out0]
+ALL_CORRECT: 0.12743 -  1.21382 25x18 [53fb4810_0.rot90.permute4281673590.ex10.out0]
+ALL_CORRECT: 0.01836 -  1.21382 25x18 [53fb4810_0.transpose.permute1602397845.ex01.out0]
+ALL_CORRECT: 0.38567 -  1.21382 25x18 [53fb4810_0.permute9302675184.ex10.out0]
+ALL_CORRECT: 0.00678 -  6.88007 16x8  [2ba387bc_0.transpose.rot90.rot90.rot90.permute6142358709.ex3120.out0]
+ALL_CORRECT: 0.00443 -  6.88007 16x8  [2ba387bc_0.rot90.permute4281673590.ex0213.out0]
+ALL_CORRECT: 0.00057 -  6.88007 16x8  [2ba387bc_0.permute9302675184.ex1302.out0]
+ALL_CORRECT: 0.01168 -  6.88007 16x8  [2ba387bc_0.transpose.rot90.rot90.rot90.permute7690351428.ex0231.out0]
+ALL_CORRECT: 0.01820 -  6.88007 16x8  [2ba387bc_0.permute4150723698.ex0312.out0]
+ALL_CORRECT: 0.00043 -  6.88007 16x8  [2ba387bc_0.rot90.permute4950812673.ex2013.out0]
+ALL_CORRECT: 0.55537 -  5.78710 18x13 [3a25b0d8_0.transpose.rot90.rot90.rot90.permute7568409321.ex10.out0]
+ALL_CORRECT: 1.01363 -  5.78710 18x13 [3a25b0d8_0.rot90.rot90.rot90.permute2908315674.ex01.out0]
+ALL_CORRECT: 1.33364 -  5.78710 18x13 [3a25b0d8_0.rot90.permute5386701942.ex10.out1]
+ALL_CORRECT: 0.00053 -  0.00164 22x22 [1818057f_0.rot90.rot90.rot90.permute4965803712.ex210.out0]
+ALL_CORRECT: 0.00021 -  0.00164 22x22 [1818057f_0.permute4150723698.ex012.out0]
+ALL_CORRECT: 0.00057 -  0.00164 22x22 [1818057f_0.transpose.permute9180254367.ex021.out0]
+ALL_CORRECT: 0.00040 -  0.00164 22x22 [1818057f_0.transpose.rot90.permute4907281356.ex102.out0]
+ALL_CORRECT: 0.00069 -  0.00164 22x22 [1818057f_0.transpose.permute1602397845.ex201.out0]
+ALL_CORRECT: 0.00187 -  0.00164 22x22 [1818057f_0.rot90.rot90.rot90.permute1654278039.ex210.out0]
+ALL_CORRECT: 0.00155 -  0.00164 22x22 [1818057f_0.transpose.rot90.rot90.rot90.permute6142358709.ex021.out0]
+ALL_CORRECT: 0.00038 -  0.00164 22x22 [1818057f_0.transpose.rot90.rot90.rot90.permute7690351428.ex210.out0]
+ALL_CORRECT: 0.31343 -  0.00164 22x22 [1818057f_0.transpose.rot90.rot90.permute5436201789.ex021.out0]
+ALL_CORRECT: 0.47425 -  0.00164 22x22 [1818057f_0.transpose.rot90.rot90.permute0986123745.ex021.out0]
+ALL_CORRECT: 0.00023 -  0.00164 22x22 [1818057f_0.permute9302675184.ex012.out0]
+ALL_CORRECT: 0.00282 -  0.00164 22x22 [1818057f_0.rot90.permute4281673590.ex102.out0]
+ALL_CORRECT: 0.00013 -  0.00164 22x22 [1818057f_0.rot90.permute4950812673.ex201.out0]
+ALL_CORRECT: 0.00043 -  0.00164 22x22 [1818057f_0.rot90.rot90.permute8579032416.ex120.out0]
+ALL_CORRECT: 0.00026 -  0.00164 22x22 [1818057f_0.transpose.rot90.permute5980213764.ex102.out0]
+ALL_CORRECT: 0.00026 -  0.00164 22x22 [1818057f_0.rot90.rot90.permute5386701942.ex021.out0]
+ALL_CORRECT: 0.33539 -  3.50328 9x13  [2d0172a1_0.transpose.rot90.rot90.rot90.permute7568409321.ex0213.out0]
+ALL_CORRECT: 0.33306 -  3.50328 9x13  [2d0172a1_0.rot90.rot90.permute9302675184.ex3012.out0]
+ALL_CORRECT: 0.48868 -  3.50328 9x13  [2d0172a1_0.rot90.rot90.permute7931086254.ex1032.out0]
+ALL_CORRECT: 0.30481 -  3.50328 9x13  [2d0172a1_0.transpose.rot90.permute3170468295.ex0132.out0]
+ALL_CORRECT: 0.26154 -  3.50328 9x13  [2d0172a1_0.transpose.rot90.permute1654278039.ex2031.out0]
+ALL_CORRECT: 0.32899 -  3.50328 9x13  [2d0172a1_0.transpose.rot90.rot90.rot90.permute4965803712.ex2013.out0]
+ALL_CORRECT: 1.57260 - 12.28599 30x30 [36a08778_1.rot90.permute5436201789.ex305412.out1]
+ALL_CORRECT: 1.35136 - 12.28599 30x30 [36a08778_1.rot90.permute8024967315.ex145203.out0]
+ALL_CORRECT: 0.04359 -  0.03331 26x26 [45a5af55_0.permute9302675184.ex10.out0]
+ALL_CORRECT: 0.03027 -  0.03331 26x26 [45a5af55_0.transpose.rot90.rot90.rot90.permute7690351428.ex01.out0]
+ALL_CORRECT: 0.00004 -  0.03331 26x26 [45a5af55_0.transpose.permute1602397845.ex01.out0]
+ALL_CORRECT: 0.00024 -  0.03331 26x26 [45a5af55_0.rot90.rot90.rot90.permute1654278039.ex01.out0]
+ALL_CORRECT: 0.06441 -  0.03331 26x26 [45a5af55_0.rot90.rot90.permute8579032416.ex01.out0]
+ALL_CORRECT: 0.00005 -  0.03331 26x26 [45a5af55_0.rot90.permute4281673590.ex10.out0]
+ALL_CORRECT: 0.00003 -  0.03331 26x26 [45a5af55_0.rot90.permute4950812673.ex01.out0]
+ALL_CORRECT: 0.10523 -  0.03331 26x26 [45a5af55_0.rot90.rot90.permute5386701942.ex01.out0]
+ALL_CORRECT: 0.04934 -  0.03331 26x26 [45a5af55_0.permute4150723698.ex10.out0]
+ALL_CORRECT: 0.07117 -  0.03331 26x26 [45a5af55_0.transpose.rot90.permute5980213764.ex01.out0]
+ALL_CORRECT: 0.07412 -  0.03331 26x26 [45a5af55_0.transpose.rot90.rot90.rot90.permute6142358709.ex01.out0]
+ALL_CORRECT: 0.00008 -  0.03331 26x26 [45a5af55_0.transpose.rot90.rot90.permute5436201789.ex10.out0]
+ALL_CORRECT: 0.00007 -  0.03331 26x26 [45a5af55_0.rot90.rot90.rot90.permute4965803712.ex01.out0]
+ALL_CORRECT: 0.00012 -  0.03331 26x26 [45a5af55_0.transpose.rot90.rot90.permute0986123745.ex01.out0]
+ALL_CORRECT: 0.06189 -  0.03331 26x26 [45a5af55_0.transpose.rot90.permute4907281356.ex10.out0]
+ALL_CORRECT: 0.00005 -  0.03331 26x26 [45a5af55_0.transpose.permute9180254367.ex01.out0]
+ALL_CORRECT: 0.01153 -  3.20798 16x16 [36a08778_0.transpose.permute9316478025.ex301425.out0]
+ALL_CORRECT: 0.00006 -  3.20798 16x16 [36a08778_0.transpose.rot90.rot90.rot90.permute4965803712.ex420135.out0]
+ALL_CORRECT: 1.02889 -  3.20798 16x16 [36a08778_0.transpose.rot90.permute3170468295.ex120534.out0]
+ALL_CORRECT: 0.00002 -  3.20798 16x16 [36a08778_0.transpose.rot90.rot90.rot90.permute7568409321.ex152304.out0]
+ALL_CORRECT: 0.20277 -  3.20798 16x16 [36a08778_0.rot90.permute1258796043.ex532401.out0]
+ALL_CORRECT: 0.00000 -  3.20798 16x16 [36a08778_0.permute6720984531.ex021543.out0]
+ALL_CORRECT: 0.13041 -  3.20798 16x16 [36a08778_0.rot90.rot90.permute9302675184.ex105324.out0]
+ALL_CORRECT: 0.16761 -  3.20798 16x16 [36a08778_0.transpose.rot90.permute1654278039.ex204513.out0]
+ALL_CORRECT: 0.09563 -  3.20798 16x16 [36a08778_0.rot90.rot90.permute7931086254.ex405132.out0]
+ALL_CORRECT: 0.02990 -  3.20798 16x16 [36a08778_0.rot90.permute5386701942.ex542013.out0]
+ALL_CORRECT: 0.00100 -  3.20798 16x16 [36a08778_0.transpose.permute4950812673.ex132450.out0]
+ALL_CORRECT: 0.00000 -  3.20798 16x16 [36a08778_0.permute4150723698.ex031524.out0]
+ALL_CORRECT: 0.00018 -  0.00035 25x7  [38007db0_1.rot90.rot90.rot90.permute7068392154.ex10.out0]
+ALL_CORRECT: 0.00014 -  0.00035 25x7  [38007db0_1.transpose.permute6703249158.ex01.out0]
+ALL_CORRECT: 0.00007 -  0.00035 25x7  [38007db0_1.rot90.permute8024967315.ex01.out0]
+ALL_CORRECT: 0.00208 -  0.00035 25x7  [38007db0_1.transpose.rot90.rot90.permute4907281356.ex01.out0]
+ALL_CORRECT: 0.00027 -  0.00035 25x7  [38007db0_1.permute1602397845.ex10.out0]
+ALL_CORRECT: 0.00004 -  0.00035 25x7  [38007db0_1.transpose.permute5980213764.ex10.out0]
+ALL_CORRECT: 0.00020 -  0.00035 25x7  [38007db0_1.rot90.rot90.permute9180254367.ex01.out0]
+ALL_CORRECT: 0.00021 -  0.00035 25x7  [38007db0_1.rot90.rot90.permute9368452107.ex10.out0]
+ALL_CORRECT: 0.00021 -  0.00035 25x7  [38007db0_1.transpose.rot90.permute7613284905.ex10.out0]
+ALL_CORRECT: 0.00014 -  0.00035 25x7  [38007db0_1.transpose.rot90.rot90.rot90.permute6142358709.ex10.out0]
+ALL_CORRECT: 0.00080 -  0.00035 25x7  [38007db0_1.rot90.rot90.rot90.permute0986123745.ex01.out0]
+ALL_CORRECT: 0.00163 -  0.00035 25x7  [38007db0_1.transpose.rot90.permute7690351428.ex01.out0]
+ALL_CORRECT: 0.00021 -  0.00035 25x7  [38007db0_1.transpose.rot90.rot90.rot90.permute6150492378.ex01.out0]
+ALL_CORRECT: 0.00108 -  0.00035 25x7  [38007db0_1.transpose.rot90.rot90.permute7562830149.ex10.out0]
+ALL_CORRECT: 0.00021 -  0.00035 25x7  [38007db0_1.rot90.permute5436201789.ex01.out0]
+ALL_CORRECT: 0.00051 -  0.00035 25x7  [38007db0_1.permute6827490351.ex10.out0]
+ALL_CORRECT: 0.00429 -  2.66798 29x29 [135a2760_0.transpose.rot90.rot90.rot90.permute7690351428.ex01.out0]
+ALL_CORRECT: 0.00442 -  2.66798 29x29 [135a2760_0.rot90.rot90.permute5386701942.ex01.out0]
+ALL_CORRECT: 0.01148 -  2.66798 29x29 [135a2760_0.transpose.rot90.permute5980213764.ex01.out0]
+ALL_CORRECT: 0.06751 -  2.66798 29x29 [135a2760_0.transpose.rot90.rot90.permute0986123745.ex01.out0]
+ALL_CORRECT: 0.00520 -  2.66798 29x29 [135a2760_0.transpose.rot90.permute4907281356.ex10.out0]
+ALL_CORRECT: 0.26611 -  2.66798 29x29 [135a2760_0.rot90.permute4281673590.ex10.out0]
+ALL_CORRECT: 0.62759 -  2.66798 29x29 [135a2760_0.transpose.rot90.rot90.permute5436201789.ex10.out0]
+ALL_CORRECT: 1.24710 -  2.66798 29x29 [135a2760_0.rot90.permute4950812673.ex01.out0]
+ALL_CORRECT: 0.00304 -  2.66798 29x29 [135a2760_0.transpose.rot90.rot90.rot90.permute6142358709.ex01.out0]
+ALL_CORRECT: 0.00459 -  2.66798 29x29 [135a2760_0.rot90.rot90.permute8579032416.ex01.out0]
+ALL_CORRECT: 0.00005 -  2.92984 14x11 [3a25b0d8_1.rot90.rot90.rot90.permute7068392154.ex10.out0]
+ALL_CORRECT: 0.00006 -  2.92984 14x11 [3a25b0d8_1.transpose.rot90.rot90.permute4907281356.ex01.out0]
+ALL_CORRECT: 0.00016 -  2.92984 14x11 [3a25b0d8_1.transpose.permute6703249158.ex01.out0]
+ALL_CORRECT: 0.04866 -  2.92984 14x11 [3a25b0d8_1.permute6827490351.ex10.out0]
+ALL_CORRECT: 0.00127 -  2.92984 14x11 [3a25b0d8_1.transpose.permute5980213764.ex10.out0]
+ALL_CORRECT: 0.00022 -  2.92984 14x11 [3a25b0d8_1.rot90.rot90.rot90.permute0986123745.ex01.out0]
+ALL_CORRECT: 0.12974 -  2.92984 14x11 [3a25b0d8_1.transpose.rot90.rot90.rot90.permute6150492378.ex01.out0]
+ALL_CORRECT: 0.00021 -  2.92984 14x11 [3a25b0d8_1.transpose.rot90.rot90.permute7562830149.ex10.out0]
+ALL_CORRECT: 0.12794 -  2.92984 14x11 [3a25b0d8_1.transpose.rot90.rot90.rot90.permute6142358709.ex10.out0]
+ALL_CORRECT: 0.00085 -  2.92984 14x11 [3a25b0d8_1.rot90.permute8024967315.ex01.out0]
+ALL_CORRECT: 0.00054 -  2.92984 14x11 [3a25b0d8_1.permute1602397845.ex10.out0]
+ALL_CORRECT: 0.00081 -  2.92984 14x11 [3a25b0d8_1.rot90.permute5436201789.ex01.out0]
+ALL_CORRECT: 0.48189 -  5.71236 20x20 [4a21e3da_1.rot90.rot90.rot90.permute7068392154.ex201.out0]
+ALL_CORRECT: 0.01130 -  0.05059 29x8  [38007db0_0.transpose.rot90.rot90.rot90.permute4965803712.ex10.out0]
+ALL_CORRECT: 0.00061 -  0.05059 29x8  [38007db0_0.transpose.permute4950812673.ex01.out0]
+ALL_CORRECT: 0.01128 -  0.05059 29x8  [38007db0_0.transpose.rot90.permute3170468295.ex10.out0]
+ALL_CORRECT: 0.00735 -  0.05059 29x8  [38007db0_0.transpose.rot90.rot90.permute7284135096.ex01.out0]
+ALL_CORRECT: 0.00048 -  0.05059 29x8  [38007db0_0.transpose.permute9316478025.ex10.out0]
+ALL_CORRECT: 0.20158 -  0.05059 29x8  [38007db0_0.rot90.rot90.permute7931086254.ex01.out0]
+ALL_CORRECT: 0.00459 -  0.05059 29x8  [38007db0_0.transpose.rot90.rot90.permute4281673590.ex01.out0]
+ALL_CORRECT: 0.04964 -  0.05059 29x8  [38007db0_0.transpose.rot90.permute1654278039.ex01.out0]
+ALL_CORRECT: 0.00031 -  0.05059 29x8  [38007db0_0.rot90.permute5386701942.ex10.out0]
+ALL_CORRECT: 0.02993 -  0.05059 29x8  [38007db0_0.transpose.rot90.rot90.rot90.permute7568409321.ex10.out0]
+ALL_CORRECT: 0.00030 -  0.05059 29x8  [38007db0_0.rot90.permute1258796043.ex01.out0]
+ALL_CORRECT: 0.00014 -  0.05059 29x8  [38007db0_0.rot90.rot90.rot90.permute8579032416.ex01.out0]
+ALL_CORRECT: 0.00730 -  0.05059 29x8  [38007db0_0.permute4150723698.ex10.out0]
+ALL_CORRECT: 0.00023 -  0.05059 29x8  [38007db0_0.rot90.rot90.rot90.permute2908315674.ex01.out0]
+ALL_CORRECT: 0.00591 -  0.05059 29x8  [38007db0_0.permute6720984531.ex10.out0]
+ALL_CORRECT: 0.31345 -  0.05059 29x8  [38007db0_0.rot90.rot90.permute9302675184.ex01.out0]
+ subkeys: 162/826
+ avg correct beam score:  0.16867
+ max correct beam score:  1.57260
+{'2ba387bc_0', '4c3d4a41_1', '2d0172a1_1', '38007db0_0', '1818057f_0', '4c3d4a41_0', '53fb4810_0', '3a25b0d8_0', '45a5af55_0', '4a21e3da_1', '1ae2feb7_2', '135a2760_0', '3a25b0d8_1', '38007db0_1', '2d0172a1_0', '36a08778_0'}
+ acc:  10.3/ 38 ('score_stability')
+{'2ba387bc_0', '4c3d4a41_1', '2d0172a1_1', '38007db0_0', '1818057f_0', '4c3d4a41_0', '53fb4810_0', '3a25b0d8_0', '45a5af55_0', '4a21e3da_1', '1ae2feb7_2', '4c7dc4dd_1', '135a2760_0', '3a25b0d8_1', '38007db0_1', '2d0172a1_0', '36a08778_0'}
+ acc:  10.8/ 38 ('score_stability_consensus')
+{'2ba387bc_0', '4c3d4a41_1', '2d0172a1_1', '38007db0_0', '1818057f_0', '4c3d4a41_0', '53fb4810_0', '3a25b0d8_0', '45a5af55_0', '4a21e3da_1', '1ae2feb7_2', '135a2760_0', '3a25b0d8_1', '38007db0_1', '2d0172a1_0', '36a08778_0'}
+ acc:  10.3/ 38 ('score_worst_case')
+{'2ba387bc_0', '4c3d4a41_1', '2d0172a1_1', '38007db0_0', '1818057f_0', '4c3d4a41_0', '53fb4810_0', '3a25b0d8_0', '45a5af55_0', '4a21e3da_1', '36a08778_1', '1ae2feb7_2', '4c7dc4dd_1', '135a2760_0', '3a25b0d8_1', '38007db0_1', '2d0172a1_0', '36a08778_0'}
+ acc:  11.3/ 38 ('score_full_probmul_3')
+{'2ba387bc_0', '4c3d4a41_1', '2d0172a1_1', '38007db0_0', '1818057f_0', '4c3d4a41_0', '53fb4810_0', '3a25b0d8_0', '45a5af55_0', '4a21e3da_1', '36a08778_1', '1ae2feb7_2', '4c7dc4dd_1', '135a2760_0', '3a25b0d8_1', '38007db0_1', '2d0172a1_0', '36a08778_0'}
+ acc:  11.3/ 38 ('score_kgmon')
+*** Reload score: 11.333333333333334
+
+# ------- output after code cell 9 -------
+    
+
+
+
+dumped 58 tasks, 826 candidates, 0 labelled -> /kaggle/working/candidates.json
