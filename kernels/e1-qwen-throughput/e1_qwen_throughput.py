@@ -13,6 +13,7 @@ import hashlib
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 import threading
@@ -201,48 +202,70 @@ def verified_extra_wheels():
     return found
 
 
+SITE_DIR = "/kaggle/working/vllm-site-packages"    # deleted at the end so it is not saved as output
+
+
+def server_environment():
+    env = dict(os.environ)
+    env.update({"PYTHONPATH": SITE_DIR, "USE_TF": "0", "TRANSFORMERS_NO_TF": "1",
+                "TRANSFORMERS_NO_TORCHVISION": "1", "VLLM_NO_USAGE_STATS": "1",
+                "LIBRARY_PATH": "/usr/local/nvidia/lib64:" + os.environ.get("LIBRARY_PATH", "")})
+    return env
+
+
 def install_vllm(wheelhouse_dir, extra_wheels):
-    """Install the pinned wheelhouse into an isolated venv (never touches the notebook's own packages)."""
-    env_dir = "/tmp/qwen_env"
-    subprocess.run([sys.executable, "-m", "venv", env_dir], check=True)
-    pip = os.path.join(env_dir, "bin", "pip")
-    subprocess.run([pip, "install", "-q", "--no-index", "--find-links", wheelhouse_dir,
-                    "--requirement", os.path.join(wheelhouse_dir, "requirements.lock"),
-                    "--only-binary", ":all:"], check=True)
+    """Install the pinned wheelhouse into a separate --target dir (recipe proven on Kaggle 4xL4 by the
+    public 27B notebook). The notebook's own packages are untouched; the server uses PYTHONPATH."""
+    subprocess.run([sys.executable, "-m", "pip", "install", "--no-index", "--find-links", wheelhouse_dir,
+                    "--requirement", os.path.join(wheelhouse_dir, "requirements.lock"), "--target", SITE_DIR,
+                    "--upgrade", "--ignore-installed", "--only-binary", ":all:", "--no-compile",
+                    "--disable-pip-version-check", "--no-warn-conflicts", "-q"], check=True)
     if extra_wheels:
-        subprocess.run([pip, "install", "-q", "--no-index", "--no-deps", *extra_wheels], check=True)
-    versions = subprocess.run([os.path.join(env_dir, "bin", "python"), "-c",
+        for pattern in ("transformers", "transformers-*.dist-info", "huggingface_hub", "huggingface_hub-*.dist-info"):
+            for path in glob.glob(os.path.join(SITE_DIR, pattern)):
+                shutil.rmtree(path, ignore_errors=True)
+        subprocess.run([sys.executable, "-m", "pip", "install", "--no-index", "--no-deps", "--target", SITE_DIR,
+                        "--upgrade", "--force-reinstall", "--no-compile", "--disable-pip-version-check", "-q",
+                        *extra_wheels], check=True)
+    versions = subprocess.run([sys.executable, "-c",
                                "import vllm, torch, transformers; "
                                "print(vllm.__version__, torch.__version__, transformers.__version__)"],
-                              capture_output=True, text=True)
+                              capture_output=True, text=True, env=server_environment())
     results["env_versions"] = versions.stdout.strip() or versions.stderr[-300:]
-    return os.path.join(env_dir, "bin", "python")
 
 
-def server_is_healthy():
+def server_is_ready():
     try:
-        with urllib.request.urlopen(f"http://127.0.0.1:{PORT}/health", timeout=5) as response:
+        with urllib.request.urlopen(f"http://127.0.0.1:{PORT}/v1/models", timeout=5) as response:
             return response.status == 200
     except Exception:
         return False
 
 
-def start_server(env_python, model_dir, extra_args):
-    command = [env_python, "-m", "vllm.entrypoints.openai.api_server",
-               "--model", model_dir, "--served-model-name", "qwen", "--port", str(PORT),
+def start_server(model_dir, extra_args, attempt_number):
+    command = [sys.executable, "-m", "vllm.entrypoints.openai.api_server",
+               "--model", model_dir, "--served-model-name", "qwen", "--host", "127.0.0.1", "--port", str(PORT),
                "--tensor-parallel-size", "4", "--max-model-len", "65536",
                "--gpu-memory-utilization", "0.90", "--max-num-seqs", "16",
-               "--reasoning-parser", "qwen3", *extra_args]
-    log_file = open(f"/kaggle/working/vllm_server_{len(results['events'])}.log", "w")
-    process = subprocess.Popen(command, stdout=log_file, stderr=subprocess.STDOUT)
-    deadline = time.time() + SERVER_START_SECONDS
+               "--reasoning-parser", "qwen3", "--generation-config", "vllm", "--enable-prefix-caching",
+               *extra_args]
+    log_path = f"/kaggle/working/vllm_server_{attempt_number}.log"
+    process = subprocess.Popen(command, env=server_environment(), stdout=open(log_path, "w"),
+                               stderr=subprocess.STDOUT, start_new_session=True)
+    deadline = min(time.time() + SERVER_START_SECONDS, GLOBAL_DEADLINE)
     while time.time() < deadline:
-        if process.poll() is not None:
+        log_text = open(log_path, errors="replace").read()
+        if process.poll() is not None or "EngineCore failed" in log_text:
+            results["errors"].append(f"server attempt {attempt_number} failed: " + log_text[-1500:])
+            process.kill()
+            subprocess.run(["pkill", "-f", "vllm.entrypoints"], check=False)
+            time.sleep(15)
             return None
-        if server_is_healthy():
+        if server_is_ready():
             return process
         time.sleep(10)
     process.kill()
+    subprocess.run(["pkill", "-f", "vllm.entrypoints"], check=False)
     return None
 
 
@@ -370,7 +393,7 @@ def main():
     verifier = threading.Thread(target=verify_in_background)
     verifier.start()
     t0 = time.time()
-    env_python = install_vllm(wheelhouse, verified_extra_wheels())
+    install_vllm(wheelhouse, verified_extra_wheels())
     results["install_seconds"] = time.time() - t0
     log(f"vLLM installed in {results['install_seconds']:.0f}s: {results['env_versions']}")
     verifier.join()
@@ -387,7 +410,7 @@ def main():
             log("not enough time left to try another server option")
             break
         t0 = time.time()
-        process = start_server(env_python, model_dir, extra)
+        process = start_server(model_dir, extra, option_index)
         if process is not None:
             results["server_options"] = extra
             results["server_start_seconds"] = time.time() - t0
@@ -445,3 +468,4 @@ if __name__ == "__main__":
     finally:
         save()
         subprocess.run(["pkill", "-f", "vllm.entrypoints"], check=False)
+        shutil.rmtree(SITE_DIR, ignore_errors=True)
