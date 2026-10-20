@@ -2,9 +2,11 @@
 
 Usage: python tools/score_submission.py <submission.json> <challenges.json> <solutions.json> [--list]
 
-Official metric (Kaggle overview): a test output scores 1 if attempt_1 or attempt_2 equals the
-ground-truth grid exactly (same shape, every cell), else 0; the final score is the number of
-solved test outputs divided by the total number of test outputs.
+A test output is solved if attempt_1 or attempt_2 equals the ground-truth grid exactly (same shape,
+every cell). Official metric: each task scores the fraction of its test outputs solved, and the final
+score is the mean over tasks. Verified 2026-10-18: all 223 distinct public-LB scores are multiples of
+(1/12)/120 (120 tasks, 1-4 outputs each) and fit no "solved outputs / total outputs" denominator,
+although the overview text reads that way. NVARC's own validate_submission also adds 1/len(outputs).
 """
 import json
 import sys
@@ -67,6 +69,16 @@ def score_submission(submission, solutions):
     return solved, attempt_2_only, total
 
 
+def task_score(solved, solutions):
+    """Official metric in percent: mean over tasks of the fraction of that task's outputs solved."""
+    solved = set(solved)
+    fractions = []
+    for task_id, answers in solutions.items():
+        hits = sum(f"{task_id}_{index}" in solved for index in range(len(answers)))
+        fractions.append(hits / len(answers))
+    return 100 * sum(fractions) / len(fractions)
+
+
 def main():
     submission = json.load(open(sys.argv[1]))
     challenges = json.load(open(sys.argv[2]))
@@ -76,6 +88,7 @@ def main():
     for problem in problems[:20]:
         print("  ", problem)
     solved, attempt_2_only, total = score_submission(submission, solutions)
+    print(f"official score (mean over {len(solutions)} tasks): {task_score(solved, solutions):.2f}%")
     print(f"solved test outputs: {len(solved)}/{total} = {100 * len(solved) / total:.2f}%  "
           f"(of which only attempt_2 correct: {len(attempt_2_only)})")
     if "--list" in sys.argv:

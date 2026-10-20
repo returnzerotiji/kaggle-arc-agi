@@ -1,0 +1,51 @@
+{
+ "seed": 20261018,
+ "population_counts": {
+  "qwen_only": 28,
+  "both": 12,
+  "nvarc_only": 19,
+  "neither": 61
+ },
+ "design": {
+  "qwen_only": [
+   "136b0064",
+   "16de56c4",
+   "1ae2feb7",
+   "31f7f899",
+   "35ab12c3",
+   "3dc255db",
+   "4a21e3da",
+   "7491f3cf",
+   "898e7135",
+   "8e5c0c38",
+   "e376de54",
+   "f931b4a8"
+  ],
+  "both": [
+   "2ba387bc",
+   "2d0172a1",
+   "58f5dbd5",
+   "7c66cb00",
+   "bf45cf4b",
+   "d8e07eb2"
+  ],
+  "nvarc_only": [
+   "36a08778",
+   "38007db0",
+   "3a25b0d8",
+   "53fb4810",
+   "71e489b6",
+   "8b9c3697"
+  ],
+  "neither": [
+   "21897d95",
+   "247ef758",
+   "332f06d7",
+   "88bcf3b4",
+   "8b7bacbf",
+   "b6f77b65",
+   "da515329",
+   "e12f9a14"
+  ]
+ }
+}

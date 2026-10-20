@@ -1,0 +1,243 @@
+{
+ "rule": "near_miss: unsolved outputs whose kgmon top-2 has a candidate 1-3 cells from the truth in either public run (defiaudit v38, immu4989), starting grid = that candidate (defiaudit's if both); controls: first 13 single-output tasks solved at top-1 by both runs, starting grid = the truth",
+ "near_miss": {
+  "1ae2feb7_1": {
+   "source": "defiaudit",
+   "rank": 1,
+   "wrong_cells": [
+    [
+     7,
+     14,
+     9
+    ]
+   ]
+  },
+  "28a6681f_0": {
+   "source": "defiaudit",
+   "rank": 1,
+   "wrong_cells": [
+    [
+     8,
+     3,
+     0
+    ],
+    [
+     8,
+     4,
+     0
+    ]
+   ]
+  },
+  "2b83f449_0": {
+   "source": "immu4989",
+   "rank": 1,
+   "wrong_cells": [
+    [
+     2,
+     0,
+     8
+    ],
+    [
+     2,
+     1,
+     8
+    ],
+    [
+     18,
+     6,
+     8
+    ]
+   ]
+  },
+  "31f7f899_0": {
+   "source": "immu4989",
+   "rank": 1,
+   "wrong_cells": [
+    [
+     7,
+     0,
+     9
+    ],
+    [
+     9,
+     0,
+     9
+    ]
+   ]
+  },
+  "35ab12c3_0": {
+   "source": "immu4989",
+   "rank": 2,
+   "wrong_cells": [
+    [
+     17,
+     2,
+     0
+    ],
+    [
+     17,
+     6,
+     0
+    ],
+    [
+     18,
+     2,
+     0
+    ]
+   ]
+  },
+  "3dc255db_0": {
+   "source": "defiaudit",
+   "rank": 1,
+   "wrong_cells": [
+    [
+     2,
+     3,
+     0
+    ],
+    [
+     3,
+     3,
+     0
+    ]
+   ]
+  },
+  "4a21e3da_1": {
+   "source": "immu4989",
+   "rank": 1,
+   "wrong_cells": [
+    [
+     7,
+     8,
+     1
+    ],
+    [
+     8,
+     8,
+     1
+    ]
+   ]
+  },
+  "58490d8a_0": {
+   "source": "defiaudit",
+   "rank": 1,
+   "wrong_cells": [
+    [
+     5,
+     5,
+     0
+    ],
+    [
+     5,
+     7,
+     0
+    ],
+    [
+     7,
+     9,
+     0
+    ]
+   ]
+  },
+  "800d221b_0": {
+   "source": "defiaudit",
+   "rank": 2,
+   "wrong_cells": [
+    [
+     12,
+     13,
+     2
+    ]
+   ]
+  },
+  "8e5c0c38_0": {
+   "source": "defiaudit",
+   "rank": 1,
+   "wrong_cells": [
+    [
+     13,
+     6,
+     1
+    ],
+    [
+     13,
+     13,
+     1
+    ]
+   ]
+  },
+  "8f215267_0": {
+   "source": "defiaudit",
+   "rank": 1,
+   "wrong_cells": [
+    [
+     9,
+     3,
+     8
+    ],
+    [
+     15,
+     7,
+     3
+    ]
+   ]
+  },
+  "8f3a5a89_0": {
+   "source": "defiaudit",
+   "rank": 2,
+   "wrong_cells": [
+    [
+     9,
+     11,
+     8
+    ],
+    [
+     10,
+     11,
+     8
+    ],
+    [
+     11,
+     11,
+     8
+    ]
+   ]
+  },
+  "dd6b8c4b_1": {
+   "source": "defiaudit",
+   "rank": 1,
+   "wrong_cells": [
+    [
+     0,
+     4,
+     7
+    ],
+    [
+     0,
+     6,
+     7
+    ],
+    [
+     10,
+     0,
+     9
+    ]
+   ]
+  }
+ },
+ "controls": [
+  "135a2760_0",
+  "1818057f_0",
+  "45a5af55_0",
+  "53fb4810_0",
+  "58f5dbd5_0",
+  "6e453dd6_0",
+  "7666fa5d_0",
+  "7b0280bc_0",
+  "7b80bb43_0",
+  "7c66cb00_0",
+  "80a900e0_0",
+  "8b9c3697_0",
+  "981571dc_0"
+ ]
+}

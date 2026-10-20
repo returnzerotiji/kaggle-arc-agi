@@ -1,0 +1,1925 @@
+{
+"source": "three NVARC runs on the public evaluation set (see analysis/2026-10-18/README.md)",
+"outcomes": {
+"0934a4d8": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.15
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.0588
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"135a2760": {
+"defiaudit": {
+"top1": 1.0,
+"top2": 1.0,
+"share": 0.5882
+},
+"immu4989": {
+"top1": 1.0,
+"top2": 1.0,
+"share": 0.6471
+},
+"rokaiya": {
+"top1": 1.0,
+"top2": 1.0
+}
+},
+"136b0064": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.3333
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.25
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"13e47133": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.5
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.0
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"142ca369": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.087
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.12
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"16b78196": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.6
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.8333
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"16de56c4": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.1
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.3333
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"1818057f": {
+"defiaudit": {
+"top1": 1.0,
+"top2": 1.0,
+"share": 0.875
+},
+"immu4989": {
+"top1": 1.0,
+"top2": 1.0,
+"share": 0.8235
+},
+"rokaiya": {
+"top1": 1.0,
+"top2": 1.0
+}
+},
+"195c6913": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.1818
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.2222
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"1ae2feb7": {
+"defiaudit": {
+"top1": 0.3333333333333333,
+"top2": 0.3333333333333333,
+"share": 0.1667
+},
+"immu4989": {
+"top1": 0.3333333333333333,
+"top2": 0.3333333333333333,
+"share": 0.1765
+},
+"rokaiya": {
+"top1": 0.3333333333333333,
+"top2": 0.3333333333333333
+}
+},
+"20270e3b": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.1176
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.1429
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"20a9e565": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.1176
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.25
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"21897d95": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.4
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.0
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"221dfab4": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.1333
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.1538
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"247ef758": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.125
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.0909
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"269e22fb": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.1667
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.2222
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"271d71e2": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.0
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.0
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"28a6681f": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.3182
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.1579
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"291dc1e1": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 1.0
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.0
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"2b83f449": {
+"defiaudit": {
+"top1": 1.0,
+"top2": 1.0,
+"share": 0.1429
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.2308
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"2ba387bc": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 1.0,
+"share": 0.3
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 1.0,
+"share": 0.3529
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 1.0
+}
+},
+"2c181942": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.2105
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.3333
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"2d0172a1": {
+"defiaudit": {
+"top1": 0.5,
+"top2": 1.0,
+"share": 0.2727
+},
+"immu4989": {
+"top1": 0.5,
+"top2": 1.0,
+"share": 0.2105
+},
+"rokaiya": {
+"top1": 0.5,
+"top2": 1.0
+}
+},
+"31f7f899": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.6154
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.6
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"332f06d7": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.6522
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.7143
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"35ab12c3": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.2143
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.2222
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"36a08778": {
+"defiaudit": {
+"top1": 1.0,
+"top2": 1.0,
+"share": 0.0556
+},
+"immu4989": {
+"top1": 0.5,
+"top2": 0.5,
+"share": 0.2667
+},
+"rokaiya": {
+"top1": 1.0,
+"top2": 1.0
+}
+},
+"38007db0": {
+"defiaudit": {
+"top1": 1.0,
+"top2": 1.0,
+"share": 0.8889
+},
+"immu4989": {
+"top1": 1.0,
+"top2": 1.0,
+"share": 0.9375
+},
+"rokaiya": {
+"top1": 1.0,
+"top2": 1.0
+}
+},
+"3a25b0d8": {
+"defiaudit": {
+"top1": 0.5,
+"top2": 1.0,
+"share": 0.15
+},
+"immu4989": {
+"top1": 0.5,
+"top2": 0.5,
+"share": 0.2667
+},
+"rokaiya": {
+"top1": 1.0,
+"top2": 1.0
+}
+},
+"3dc255db": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.1053
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.1
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"3e6067c3": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.1818
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.0909
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"409aa875": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.2105
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.1667
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"446ef5d2": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.0
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.0
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"45a5af55": {
+"defiaudit": {
+"top1": 1.0,
+"top2": 1.0,
+"share": 1.0
+},
+"immu4989": {
+"top1": 1.0,
+"top2": 1.0,
+"share": 0.7619
+},
+"rokaiya": {
+"top1": 1.0,
+"top2": 1.0
+}
+},
+"4a21e3da": {
+"defiaudit": {
+"top1": 0.5,
+"top2": 0.5,
+"share": 0.0769
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.3846
+},
+"rokaiya": {
+"top1": 0.5,
+"top2": 0.5
+}
+},
+"4c3d4a41": {
+"defiaudit": {
+"top1": 0.5,
+"top2": 1.0,
+"share": 0.381
+},
+"immu4989": {
+"top1": 0.5,
+"top2": 1.0,
+"share": 0.3333
+},
+"rokaiya": {
+"top1": 0.5,
+"top2": 1.0
+}
+},
+"4c416de3": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.7895
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.8235
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"4c7dc4dd": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.2222
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.2727
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"4e34c42c": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.0
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.0
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"53fb4810": {
+"defiaudit": {
+"top1": 1.0,
+"top2": 1.0,
+"share": 0.5238
+},
+"immu4989": {
+"top1": 1.0,
+"top2": 1.0,
+"share": 0.4286
+},
+"rokaiya": {
+"top1": 1.0,
+"top2": 1.0
+}
+},
+"5545f144": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.1818
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.1
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"581f7754": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.1667
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.2
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"58490d8a": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.1304
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.3
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"58f5dbd5": {
+"defiaudit": {
+"top1": 1.0,
+"top2": 1.0,
+"share": 0.75
+},
+"immu4989": {
+"top1": 1.0,
+"top2": 1.0,
+"share": 0.7619
+},
+"rokaiya": {
+"top1": 1.0,
+"top2": 1.0
+}
+},
+"5961cc34": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 1.0
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 1.0
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"5dbc8537": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.0
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.0
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"62593bfd": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.1429
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.1667
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"64efde09": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.1
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.1429
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"65b59efc": {
+"defiaudit": {
+"top1": 0.5,
+"top2": 0.5,
+"share": 0.1
+},
+"immu4989": {
+"top1": 0.5,
+"top2": 0.5,
+"share": 0.125
+},
+"rokaiya": {
+"top1": 0.5,
+"top2": 0.5
+}
+},
+"67e490f4": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.2857
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.0588
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"6e453dd6": {
+"defiaudit": {
+"top1": 1.0,
+"top2": 1.0,
+"share": 0.25
+},
+"immu4989": {
+"top1": 1.0,
+"top2": 1.0,
+"share": 0.2941
+},
+"rokaiya": {
+"top1": 1.0,
+"top2": 1.0
+}
+},
+"6e4f6532": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.0
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.0
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"6ffbe589": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.0
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.0
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"71e489b6": {
+"defiaudit": {
+"top1": 1.0,
+"top2": 1.0,
+"share": 0.55
+},
+"immu4989": {
+"top1": 1.0,
+"top2": 1.0,
+"share": 0.5294
+},
+"rokaiya": {
+"top1": 1.0,
+"top2": 1.0
+}
+},
+"7491f3cf": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.25
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.2174
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"7666fa5d": {
+"defiaudit": {
+"top1": 1.0,
+"top2": 1.0,
+"share": 0.6316
+},
+"immu4989": {
+"top1": 1.0,
+"top2": 1.0,
+"share": 0.75
+},
+"rokaiya": {
+"top1": 1.0,
+"top2": 1.0
+}
+},
+"78332cb0": {
+"defiaudit": {
+"top1": 0.5,
+"top2": 0.5,
+"share": 0.16
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.5,
+"share": 0.1818
+},
+"rokaiya": {
+"top1": 0.5,
+"top2": 0.5
+}
+},
+"7b0280bc": {
+"defiaudit": {
+"top1": 1.0,
+"top2": 1.0,
+"share": 0.0741
+},
+"immu4989": {
+"top1": 1.0,
+"top2": 1.0,
+"share": 0.2
+},
+"rokaiya": {
+"top1": 1.0,
+"top2": 1.0
+}
+},
+"7b3084d4": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.0526
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.0556
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"7b5033c1": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.1765
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.2778
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"7b80bb43": {
+"defiaudit": {
+"top1": 1.0,
+"top2": 1.0,
+"share": 0.45
+},
+"immu4989": {
+"top1": 1.0,
+"top2": 1.0,
+"share": 0.8333
+},
+"rokaiya": {
+"top1": 1.0,
+"top2": 1.0
+}
+},
+"7c66cb00": {
+"defiaudit": {
+"top1": 1.0,
+"top2": 1.0,
+"share": 0.4348
+},
+"immu4989": {
+"top1": 1.0,
+"top2": 1.0,
+"share": 0.5625
+},
+"rokaiya": {
+"top1": 1.0,
+"top2": 1.0
+}
+},
+"7ed72f31": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.5,
+"share": 0.0625
+},
+"immu4989": {
+"top1": 1.0,
+"top2": 1.0,
+"share": 0.0714
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"800d221b": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.1667
+},
+"immu4989": {
+"top1": 1.0,
+"top2": 1.0,
+"share": 0.0588
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"80a900e0": {
+"defiaudit": {
+"top1": 1.0,
+"top2": 1.0,
+"share": 0.5
+},
+"immu4989": {
+"top1": 1.0,
+"top2": 1.0,
+"share": 0.4
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"8698868d": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.2
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.1429
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"88bcf3b4": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.0
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.1667
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"88e364bc": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.2143
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.0435
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"89565ca0": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.2273
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.2308
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"898e7135": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.0833
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.2727
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"8b7bacbf": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.0714
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.1429
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"8b9c3697": {
+"defiaudit": {
+"top1": 1.0,
+"top2": 1.0,
+"share": 0.2857
+},
+"immu4989": {
+"top1": 1.0,
+"top2": 1.0,
+"share": 0.2857
+},
+"rokaiya": {
+"top1": 1.0,
+"top2": 1.0
+}
+},
+"8e5c0c38": {
+"defiaudit": {
+"top1": 0.5,
+"top2": 0.5,
+"share": 0.0556
+},
+"immu4989": {
+"top1": 0.5,
+"top2": 0.5,
+"share": 0.0
+},
+"rokaiya": {
+"top1": 1.0,
+"top2": 1.0
+}
+},
+"8f215267": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.1579
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.1739
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"8f3a5a89": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.5909
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.7368
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"9385bd28": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.1
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.1111
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"97d7923e": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.1818
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.3478
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"981571dc": {
+"defiaudit": {
+"top1": 1.0,
+"top2": 1.0,
+"share": 1.0
+},
+"immu4989": {
+"top1": 1.0,
+"top2": 1.0,
+"share": 1.0
+},
+"rokaiya": {
+"top1": 1.0,
+"top2": 1.0
+}
+},
+"9aaea919": {
+"defiaudit": {
+"top1": 1.0,
+"top2": 1.0,
+"share": 0.5238
+},
+"immu4989": {
+"top1": 1.0,
+"top2": 1.0,
+"share": 0.75
+},
+"rokaiya": {
+"top1": 1.0,
+"top2": 1.0
+}
+},
+"9bbf930d": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.0769
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.1
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"a251c730": {
+"defiaudit": {
+"top1": 1.0,
+"top2": 1.0,
+"share": 0.2778
+},
+"immu4989": {
+"top1": 1.0,
+"top2": 1.0,
+"share": 0.4762
+},
+"rokaiya": {
+"top1": 1.0,
+"top2": 1.0
+}
+},
+"a25697e4": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.5714
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.4118
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"a32d8b75": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.0
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.0
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"a395ee82": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.0909
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.05
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"a47bf94d": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.4375
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.3684
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"a6f40cea": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 1.0,
+"share": 0.1364
+},
+"immu4989": {
+"top1": 1.0,
+"top2": 1.0,
+"share": 0.1304
+},
+"rokaiya": {
+"top1": 1.0,
+"top2": 1.0
+}
+},
+"aa4ec2a5": {
+"defiaudit": {
+"top1": 1.0,
+"top2": 1.0,
+"share": 0.4706
+},
+"immu4989": {
+"top1": 1.0,
+"top2": 1.0,
+"share": 0.5
+},
+"rokaiya": {
+"top1": 1.0,
+"top2": 1.0
+}
+},
+"abc82100": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.35
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.2174
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"b0039139": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.32
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.45
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"b10624e5": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.5
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.0
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"b5ca7ac4": {
+"defiaudit": {
+"top1": 1.0,
+"top2": 1.0,
+"share": 0.0476
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.0909
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"b6f77b65": {
+"defiaudit": {
+"top1": 0.3333333333333333,
+"top2": 0.6666666666666666,
+"share": 0.1905
+},
+"immu4989": {
+"top1": 0.3333333333333333,
+"top2": 0.3333333333333333,
+"share": 0.3333
+},
+"rokaiya": {
+"top1": 0.3333333333333333,
+"top2": 0.6666666666666666
+}
+},
+"b99e7126": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.375
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.375
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"b9e38dc0": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.3333
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.3333
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"bf45cf4b": {
+"defiaudit": {
+"top1": 1.0,
+"top2": 1.0,
+"share": 0.7778
+},
+"immu4989": {
+"top1": 1.0,
+"top2": 1.0,
+"share": 0.8421
+},
+"rokaiya": {
+"top1": 1.0,
+"top2": 1.0
+}
+},
+"c4d067a0": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.1429
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.125
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"c7f57c3e": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.1579
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.1333
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"cb2d8a2c": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.0588
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.0714
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"cbebaa4b": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.0
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 1.0
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"d35bdbdc": {
+"defiaudit": {
+"top1": 0.3333333333333333,
+"top2": 0.3333333333333333,
+"share": 0.0625
+},
+"immu4989": {
+"top1": 0.3333333333333333,
+"top2": 0.3333333333333333,
+"share": 0.2222
+},
+"rokaiya": {
+"top1": 0.3333333333333333,
+"top2": 0.3333333333333333
+}
+},
+"d59b0160": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.1667
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.0769
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"d8e07eb2": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 1.0,
+"share": 0.4286
+},
+"immu4989": {
+"top1": 0.5,
+"top2": 0.5,
+"share": 0.25
+},
+"rokaiya": {
+"top1": 0.5,
+"top2": 1.0
+}
+},
+"da515329": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.1429
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.3333
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"db0c5428": {
+"defiaudit": {
+"top1": 1.0,
+"top2": 1.0,
+"share": 0.8421
+},
+"immu4989": {
+"top1": 1.0,
+"top2": 1.0,
+"share": 0.5652
+},
+"rokaiya": {
+"top1": 1.0,
+"top2": 1.0
+}
+},
+"db695cfb": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.1
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.125
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"dbff022c": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.1905
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.2778
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"dd6b8c4b": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.2353
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.2222
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"de809cff": {
+"defiaudit": {
+"top1": 1.0,
+"top2": 1.0,
+"share": 0.4444
+},
+"immu4989": {
+"top1": 1.0,
+"top2": 1.0,
+"share": 0.4348
+},
+"rokaiya": {
+"top1": 1.0,
+"top2": 1.0
+}
+},
+"dfadab01": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.35
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.625
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"e12f9a14": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.0
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.6667
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"e3721c99": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.1111
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.1429
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"e376de54": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.1905
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.2
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"e8686506": {
+"defiaudit": {
+"top1": 1.0,
+"top2": 1.0,
+"share": 0.2632
+},
+"immu4989": {
+"top1": 1.0,
+"top2": 1.0,
+"share": 0.4091
+},
+"rokaiya": {
+"top1": 1.0,
+"top2": 1.0
+}
+},
+"e87109e9": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.0526
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.1333
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"edb79dae": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.1429
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.2
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"eee78d87": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 1.0,
+"share": 0.7895
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 1.0,
+"share": 0.5455
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"f560132c": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.0
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.0
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"f931b4a8": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.1111
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.2308
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"faa9f03d": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.1111
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.125
+},
+"rokaiya": {
+"top1": 0.0,
+"top2": 0.0
+}
+},
+"fc7cae8d": {
+"defiaudit": {
+"top1": 0.0,
+"top2": 0.0,
+"share": 0.5
+},
+"immu4989": {
+"top1": 0.0,
+"top2": 1.0,
+"share": 0.1667
+},
+"rokaiya": {
+"top1": 1.0,
+"top2": 1.0
+}
+}
+}
+}

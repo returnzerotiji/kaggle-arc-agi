@@ -1,0 +1,7 @@
+# Local tooling (Python 3.12): scoring, analysis, tests, Kaggle API. The solvers themselves run on Kaggle and
+# install their own dependencies inside the notebooks (see kernels/*/kernel-metadata.json).
+kaggle==2.2.4
+kagglesdk==0.1.37
+numpy==2.2.6
+requests==2.34.2
+pytest==9.1.1

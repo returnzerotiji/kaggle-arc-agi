@@ -1,0 +1,131 @@
+[{"stream_name":"stderr","time":8.919391994,"data":"/usr/local/lib/python3.11/dist-packages/pydevd_plugins/__init__.py:2: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+,{"stream_name":"stderr","time":8.919431662000001,"data":"  __import__(\"pkg_resources\").declare_namespace(__name__)\n"}
+,{"stream_name":"stderr","time":9.578256238,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.578283969,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.578286896,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.578300021,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":10.499828062,"data":"/usr/local/lib/python3.11/dist-packages/pydevd_plugins/__init__.py:2: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+,{"stream_name":"stderr","time":10.49985299,"data":"  __import__(\"pkg_resources\").declare_namespace(__name__)\n"}
+,{"stream_name":"stderr","time":10.761334507,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.761356921,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.761360105,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.761362359,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":16.291771818,"data":"Found existing installation: tensorflow 2.18.0\r\n"}
+,{"stream_name":"stdout","time":18.008554427,"data":"Uninstalling tensorflow-2.18.0:\r\n"}
+,{"stream_name":"stdout","time":34.058500424,"data":"  Successfully uninstalled tensorflow-2.18.0\r\n"}
+,{"stream_name":"stdout","time":34.62265374,"data":"Writing arc_loader.py\n"}
+,{"stream_name":"stdout","time":34.64194072,"data":"Writing arc_solver.py\n"}
+,{"stream_name":"stdout","time":34.66505432,"data":"Writing e3_repair_probe.py\n"}
+,{"stream_name":"stdout","time":35.237981332,"data":"[    0.1s] E3: 26 outputs in 26 tasks on 4 workers; deadline 75 min\r\n"}
+,{"stream_name":"stdout","time":82.840933302,"data":"🦥 Unsloth: Will patch your computer to enable 2x faster free finetuning.\r\n"}
+,{"stream_name":"stdout","time":122.879567119,"data":"🦥 Unsloth Zoo will now patch everything to make training faster!\r\n"}
+,{"stream_name":"stdout","time":133.011329588,"data":"==((====))==  Unsloth 2025.9.7: Fast Qwen3 patching. Transformers: 4.55.4.\r\n"}
+,{"stream_name":"stdout","time":133.011363279,"data":"   \\\\   /|    NVIDIA L4. Num GPUs = 1. Max memory: 22.034 GB. Platform: Linux.\r\n"}
+,{"stream_name":"stdout","time":133.011367111,"data":"O^O/ \\_/ \\    Torch: 2.8.0+cu128. CUDA: 8.9. CUDA Toolkit: 12.8. Triton: 3.4.0\r\n"}
+,{"stream_name":"stdout","time":133.011369914,"data":"\\        /    Bfloat16 = TRUE. FA [Xformers = 0.0.32.post2. FA2 = True]\r\n"}
+,{"stream_name":"stdout","time":133.01137267,"data":" \"-____-\"     Free license: http://github.com/unslothai/unsloth\r\n"}
+,{"stream_name":"stdout","time":133.011375398,"data":"Unsloth: Fast downloading is enabled - ignore downloading bars which are red colored!\r\n"}
+,{"stream_name":"stdout","time":151.674160285,"data":"\rLoading checkpoint shards:   0%|                          | 0/2 [00:00\u003c?, ?it/s]🦥 Unsloth: Will patch your computer to enable 2x faster free finetuning.\r\n"}
+,{"stream_name":"stdout","time":171.950203121,"data":"🦥 Unsloth Zoo will now patch everything to make training faster!\r\n"}
+,{"stream_name":"stdout","time":179.10775829,"data":"\rLoading checkpoint shards:  50%|█████████         | 1/2 [00:43\u003c00:43, 43.48s/it]==((====))==  Unsloth 2025.9.7: Fast Qwen3 patching. Transformers: 4.55.4.\r\n"}
+,{"stream_name":"stdout","time":179.107786654,"data":"   \\\\   /|    NVIDIA L4. Num GPUs = 1. Max memory: 22.034 GB. Platform: Linux.\r\n"}
+,{"stream_name":"stdout","time":179.107790361,"data":"O^O/ \\_/ \\    Torch: 2.8.0+cu128. CUDA: 8.9. CUDA Toolkit: 12.8. Triton: 3.4.0\r\n"}
+,{"stream_name":"stdout","time":179.107793185,"data":"\\        /    Bfloat16 = TRUE. FA [Xformers = 0.0.32.post2. FA2 = True]\r\n"}
+,{"stream_name":"stdout","time":179.107795724,"data":" \"-____-\"     Free license: http://github.com/unslothai/unsloth\r\n"}
+,{"stream_name":"stdout","time":179.107798234,"data":"Unsloth: Fast downloading is enabled - ignore downloading bars which are red colored!\r\n"}
+,{"stream_name":"stdout","time":192.726133585,"data":"\rLoading checkpoint shards:   0%|                          | 0/2 [00:00\u003c?, ?it/s]\rLoading checkpoint shards:  50%|█████████         | 1/2 [00:01\u003c00:01,  1.30s/it]\rLoading checkpoint shards: 100%|██████████████████| 2/2 [00:13\u003c00:00,  7.69s/it]\rLoading checkpoint shards: 100%|██████████████████| 2/2 [00:13\u003c00:00,  6.73s/it]\r\n"}
+,{"stream_name":"stdout","time":192.726172702,"data":"\rLoading checkpoint shards: 100%|██████████████████| 2/2 [00:59\u003c00:00, 27.28s/it]\rLoading checkpoint shards: 100%|██████████████████| 2/2 [00:59\u003c00:00, 29.71s/it]\r\n"}
+,{"stream_name":"stdout","time":194.79757366,"data":"🦥 Unsloth: Will patch your computer to enable 2x faster free finetuning.\r\n"}
+,{"stream_name":"stdout","time":200.914413425,"data":"Unsloth: Training embed_tokens in mixed precision to save VRAM\r\n"}
+,{"stream_name":"stdout","time":200.914442869,"data":"Unsloth: Training lm_head in mixed precision to save VRAM\r\n"}
+,{"stream_name":"stdout","time":200.965481446,"data":"Unsloth: Training embed_tokens in mixed precision to save VRAM\r\n"}
+,{"stream_name":"stdout","time":200.965503271,"data":"Unsloth: Training lm_head in mixed precision to save VRAM\r\n"}
+,{"stream_name":"stdout","time":202.12960065,"data":"[  167.0s] worker 1 ready: {'torch': '2.8.0+cu128', 'transformers': '4.55.4', 'peft': '0.17.1', 'unsloth': '2025.9.7', 'gpu': 'NVIDIA L4'}\r\n"}
+,{"stream_name":"stdout","time":202.226982955,"data":"[  167.0s] worker 0 ready: {'torch': '2.8.0+cu128', 'transformers': '4.55.4', 'peft': '0.17.1', 'unsloth': '2025.9.7', 'gpu': 'NVIDIA L4'}\r\n"}
+,{"stream_name":"stdout","time":213.246781843,"data":"🦥 Unsloth Zoo will now patch everything to make training faster!\r\n"}
+,{"stream_name":"stdout","time":220.263415295,"data":"==((====))==  Unsloth 2025.9.7: Fast Qwen3 patching. Transformers: 4.55.4.\r\n"}
+,{"stream_name":"stdout","time":220.263449301,"data":"   \\\\   /|    NVIDIA L4. Num GPUs = 1. Max memory: 22.034 GB. Platform: Linux.\r\n"}
+,{"stream_name":"stdout","time":220.263453254,"data":"O^O/ \\_/ \\    Torch: 2.8.0+cu128. CUDA: 8.9. CUDA Toolkit: 12.8. Triton: 3.4.0\r\n"}
+,{"stream_name":"stdout","time":220.263456073,"data":"\\        /    Bfloat16 = TRUE. FA [Xformers = 0.0.32.post2. FA2 = True]\r\n"}
+,{"stream_name":"stdout","time":220.263458761,"data":" \"-____-\"     Free license: http://github.com/unslothai/unsloth\r\n"}
+,{"stream_name":"stdout","time":220.263471441,"data":"Unsloth: Fast downloading is enabled - ignore downloading bars which are red colored!\r\n"}
+,{"stream_name":"stdout","time":222.281206544,"data":"\rLoading checkpoint shards:   0%|                          | 0/2 [00:00\u003c?, ?it/s]\rLoading checkpoint shards:  50%|█████████         | 1/2 [00:01\u003c00:01,  1.29s/it]\rLoading checkpoint shards: 100%|██████████████████| 2/2 [00:01\u003c00:00,  1.14it/s]\rLoading checkpoint shards: 100%|██████████████████| 2/2 [00:01\u003c00:00,  1.07it/s]\r\n"}
+,{"stream_name":"stdout","time":230.204021449,"data":"Unsloth: Training embed_tokens in mixed precision to save VRAM\r\n"}
+,{"stream_name":"stdout","time":230.204052383,"data":"Unsloth: Training lm_head in mixed precision to save VRAM\r\n"}
+,{"stream_name":"stdout","time":231.415419478,"data":"[  196.2s] worker 2 ready: {'torch': '2.8.0+cu128', 'transformers': '4.55.4', 'peft': '0.17.1', 'unsloth': '2025.9.7', 'gpu': 'NVIDIA L4'}\r\n"}
+,{"stream_name":"stdout","time":238.742666145,"data":"🦥 Unsloth: Will patch your computer to enable 2x faster free finetuning.\r\n"}
+,{"stream_name":"stdout","time":256.661284467,"data":"🦥 Unsloth Zoo will now patch everything to make training faster!\r\n"}
+,{"stream_name":"stdout","time":263.723704015,"data":"==((====))==  Unsloth 2025.9.7: Fast Qwen3 patching. Transformers: 4.55.4.\r\n"}
+,{"stream_name":"stdout","time":263.723763518,"data":"   \\\\   /|    NVIDIA L4. Num GPUs = 1. Max memory: 22.034 GB. Platform: Linux.\r\n"}
+,{"stream_name":"stdout","time":263.723769368,"data":"O^O/ \\_/ \\    Torch: 2.8.0+cu128. CUDA: 8.9. CUDA Toolkit: 12.8. Triton: 3.4.0\r\n"}
+,{"stream_name":"stdout","time":263.723772349,"data":"\\        /    Bfloat16 = TRUE. FA [Xformers = 0.0.32.post2. FA2 = True]\r\n"}
+,{"stream_name":"stdout","time":263.723774859,"data":" \"-____-\"     Free license: http://github.com/unslothai/unsloth\r\n"}
+,{"stream_name":"stdout","time":263.723777655,"data":"Unsloth: Fast downloading is enabled - ignore downloading bars which are red colored!\r\n"}
+,{"stream_name":"stdout","time":265.793241022,"data":"\rLoading checkpoint shards:   0%|                          | 0/2 [00:00\u003c?, ?it/s]\rLoading checkpoint shards:  50%|█████████         | 1/2 [00:01\u003c00:01,  1.30s/it]\rLoading checkpoint shards: 100%|██████████████████| 2/2 [00:01\u003c00:00,  1.15it/s]\rLoading checkpoint shards: 100%|██████████████████| 2/2 [00:01\u003c00:00,  1.07it/s]\r\n"}
+,{"stream_name":"stdout","time":273.726663941,"data":"Unsloth: Training embed_tokens in mixed precision to save VRAM\r\n"}
+,{"stream_name":"stdout","time":273.726693962,"data":"Unsloth: Training lm_head in mixed precision to save VRAM\r\n"}
+,{"stream_name":"stdout","time":274.882843103,"data":"[  239.7s] worker 3 ready: {'torch': '2.8.0+cu128', 'transformers': '4.55.4', 'peft': '0.17.1', 'unsloth': '2025.9.7', 'gpu': 'NVIDIA L4'}\r\n"}
+,{"stream_name":"stdout","time":562.848006891,"data":"[  527.7s] 8b9c3697_0 control: localised None preferred None recovered True changed False R 34.2s\r\n"}
+,{"stream_name":"stdout","time":562.848049797,"data":"[  527.7s] worker 3: task 8b9c3697 done (288s)\r\n"}
+,{"stream_name":"stdout","time":633.227069174,"data":"[  598.0s] 8f215267_0 near_miss: localised True preferred False recovered False changed True R 73.7s\r\n"}
+,{"stream_name":"stdout","time":633.227112665,"data":"[  598.0s] worker 2: task 8f215267 done (402s)\r\n"}
+,{"stream_name":"stdout","time":724.970800836,"data":"[  689.8s] 7c66cb00_0 control: localised None preferred None recovered True changed False R 53.6s\r\n"}
+,{"stream_name":"stdout","time":724.970848566,"data":"[  689.8s] worker 0: task 7c66cb00 done (523s)\r\n"}
+,{"stream_name":"stdout","time":791.924115813,"data":"[  756.7s] 8e5c0c38_0 near_miss: localised True preferred True recovered False changed False R 26.0s\r\n"}
+,{"stream_name":"stdout","time":791.924153779,"data":"[  756.7s] worker 3: task 8e5c0c38 done (229s)\r\n"}
+,{"stream_name":"stdout","time":871.044256521,"data":"[  835.9s] 7b0280bc_0 control: localised None preferred None recovered True changed False R 35.3s\r\n"}
+,{"stream_name":"stdout","time":871.044300433,"data":"[  835.9s] worker 2: task 7b0280bc done (238s)\r\n"}
+,{"stream_name":"stdout","time":982.228078668,"data":"[  947.0s] 7b80bb43_0 control: localised None preferred None recovered True changed False R 29.0s\r\n"}
+,{"stream_name":"stdout","time":982.228129257,"data":"[  947.0s] worker 0: task 7b80bb43 done (257s)\r\n"}
+,{"stream_name":"stdout","time":1023.605284474,"data":"[  988.4s] 4a21e3da_1 near_miss: localised False preferred True recovered False changed False R 25.0s\r\n"}
+,{"stream_name":"stdout","time":1023.60532198,"data":"[  988.4s] worker 3: task 4a21e3da done (232s)\r\n"}
+,{"stream_name":"stdout","time":1107.002691016,"data":"[ 1071.8s] 80a900e0_0 control: localised None preferred None recovered True changed False R 27.2s\r\n"}
+,{"stream_name":"stdout","time":1107.002742784,"data":"[ 1071.8s] worker 2: task 80a900e0 done (236s)\r\n"}
+,{"stream_name":"stdout","time":1140.174205253,"data":"[ 1105.0s] 981571dc_0 control: localised None preferred None recovered True changed False R 71.8s\r\n"}
+,{"stream_name":"stdout","time":1140.174244151,"data":"[ 1105.0s] worker 1: task 981571dc done (938s)\r\n"}
+,{"stream_name":"stdout","time":1175.68150091,"data":"[ 1140.5s] 800d221b_0 near_miss: localised True preferred False recovered False changed False R 29.1s\r\n"}
+,{"stream_name":"stdout","time":1175.681540302,"data":"[ 1140.5s] worker 0: task 800d221b done (193s)\r\n"}
+,{"stream_name":"stdout","time":1251.600739495,"data":"[ 1216.4s] 35ab12c3_0 near_miss: localised False preferred False recovered False changed False R 25.4s\r\n"}
+,{"stream_name":"stdout","time":1251.600784346,"data":"[ 1216.4s] worker 3: task 35ab12c3 done (228s)\r\n"}
+,{"stream_name":"stdout","time":1299.519057768,"data":"[ 1264.3s] 58490d8a_0 near_miss: localised True preferred False recovered False changed False R 20.6s\r\n"}
+,{"stream_name":"stdout","time":1299.519109036,"data":"[ 1264.3s] worker 2: task 58490d8a done (193s)\r\n"}
+,{"stream_name":"stdout","time":1315.316579351,"data":"[ 1280.1s] 135a2760_0 control: localised None preferred None recovered True changed False R 24.1s\r\n"}
+,{"stream_name":"stdout","time":1315.316618917,"data":"[ 1280.1s] worker 0: task 135a2760 done (140s)\r\n"}
+,{"stream_name":"stdout","time":1331.522754296,"data":"[ 1296.4s] 58f5dbd5_0 control: localised None preferred None recovered True changed False R 21.1s\r\n"}
+,{"stream_name":"stdout","time":1331.522792963,"data":"[ 1296.4s] worker 1: task 58f5dbd5 done (191s)\r\n"}
+,{"stream_name":"stdout","time":1442.162941626,"data":"[ 1407.0s] 45a5af55_0 control: localised None preferred None recovered True changed False R 21.5s\r\n"}
+,{"stream_name":"stdout","time":1442.162981146,"data":"[ 1407.0s] worker 3: task 45a5af55 done (191s)\r\n"}
+,{"stream_name":"stdout","time":1468.846276463,"data":"[ 1433.6s] 53fb4810_0 control: localised None preferred None recovered True changed False R 20.3s\r\n"}
+,{"stream_name":"stdout","time":1468.846322603,"data":"[ 1433.6s] worker 2: task 53fb4810 done (169s)\r\n"}
+,{"stream_name":"stdout","time":1471.118637407,"data":"[ 1435.9s] 1ae2feb7_1 near_miss: localised True preferred False recovered False changed False R 12.2s\r\n"}
+,{"stream_name":"stdout","time":1471.11868112,"data":"[ 1435.9s] worker 1: task 1ae2feb7 done (140s)\r\n"}
+,{"stream_name":"stdout","time":1492.930055777,"data":"[ 1457.7s] 8f3a5a89_0 near_miss: localised False preferred True recovered False changed False R 15.8s\r\n"}
+,{"stream_name":"stdout","time":1492.930092684,"data":"[ 1457.7s] worker 0: task 8f3a5a89 done (178s)\r\n"}
+,{"stream_name":"stdout","time":1602.749711842,"data":"[ 1567.6s] 6e453dd6_0 control: localised None preferred None recovered True changed False R 16.4s\r\n"}
+,{"stream_name":"stdout","time":1602.74978133,"data":"[ 1567.6s] worker 3: task 6e453dd6 done (161s)\r\n"}
+,{"stream_name":"stdout","time":1602.749787094,"data":"[ 1567.6s] 7666fa5d_0 control: localised None preferred None recovered True changed False R 13.8s\r\n"}
+,{"stream_name":"stdout","time":1602.749791442,"data":"[ 1567.6s] worker 1: task 7666fa5d done (132s)\r\n"}
+,{"stream_name":"stdout","time":1608.099851785,"data":"[ 1572.9s] 1818057f_0 control: localised None preferred None recovered True changed False R 18.7s\r\n"}
+,{"stream_name":"stdout","time":1608.099882643,"data":"[ 1572.9s] worker 2: task 1818057f done (139s)\r\n"}
+,{"stream_name":"stdout","time":1616.878523147,"data":"[ 1581.7s] 31f7f899_0 near_miss: localised False preferred False recovered False changed False R 12.6s\r\n"}
+,{"stream_name":"stdout","time":1616.878550949,"data":"[ 1581.7s] worker 0: task 31f7f899 done (124s)\r\n"}
+,{"stream_name":"stdout","time":1707.90319983,"data":"[ 1672.7s] 28a6681f_0 near_miss: localised False preferred False recovered False changed False R 6.6s\r\n"}
+,{"stream_name":"stdout","time":1707.903243859,"data":"[ 1672.7s] worker 0: task 28a6681f done (91s)\r\n"}
+,{"stream_name":"stdout","time":1710.926304297,"data":"[ 1675.7s] dd6b8c4b_1 near_miss: localised False preferred False recovered False changed False R 8.7s\r\n"}
+,{"stream_name":"stdout","time":1710.926340824,"data":"[ 1675.7s] worker 1: task dd6b8c4b done (108s)\r\n"}
+,{"stream_name":"stdout","time":1715.922126095,"data":"[ 1680.8s] 3dc255db_0 near_miss: localised False preferred False recovered False changed False R 9.9s\r\n"}
+,{"stream_name":"stdout","time":1715.922161864,"data":"[ 1680.8s] worker 2: task 3dc255db done (108s)\r\n"}
+,{"stream_name":"stdout","time":1726.708291698,"data":"[ 1691.5s] 2b83f449_0 near_miss: localised True preferred False recovered False changed False R 13.2s\r\n"}
+,{"stream_name":"stdout","time":1726.708325134,"data":"[ 1691.5s] worker 3: task 2b83f449 done (124s)\r\n"}
+,{"stream_name":"stdout","time":1729.525962713,"data":"[ 1694.3s] E3 summary: {\"decision\": \"NO-GO\", \"criteria\": {\"1_localised\": false, \"2_preferred\": false, \"3_recovered\": false, \"4_controls_unchanged\": true, \"5_seconds\": true}, \"values\": {\"localised_share\": 0.46153846153846156, \"preferred_share\": 0.23076923076923078, \"recovered\": 0, \"controls_changed\": 0, \"seconds_per_output\": 25.602164681769242, \"seconds_max\": 73.68982016899986, \"submission_seconds_per_output\": 23.46287917412705}, \"missing\": [], \"near_miss_measured\": 13, \"controls_measured\": 13}\r\n"}
+,{"stream_name":"stderr","time":1732.615936885,"data":"/usr/local/lib/python3.11/dist-packages/traitlets/traitlets.py:2915: FutureWarning: --Exporter.preprocessors=[\"remove_papermill_header.RemovePapermillHeader\"] for containers is deprecated in traitlets 5.0. You can pass `--Exporter.preprocessors item` ... multiple times to add items to a list.\n"}
+,{"stream_name":"stderr","time":1732.615978323,"data":"  warn(\n"}
+,{"stream_name":"stderr","time":1732.677580711,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":1732.980662409,"data":"[NbConvertApp] Writing 88077 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":1735.03354181,"data":"/usr/local/lib/python3.11/dist-packages/traitlets/traitlets.py:2915: FutureWarning: --Exporter.preprocessors=[\"nbconvert.preprocessors.ExtractOutputPreprocessor\"] for containers is deprecated in traitlets 5.0. You can pass `--Exporter.preprocessors item` ... multiple times to add items to a list.\n"}
+,{"stream_name":"stderr","time":1735.033574192,"data":"  warn(\n"}
+,{"stream_name":"stderr","time":1735.077344707,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1736.135877098,"data":"[NbConvertApp] Writing 598908 bytes to __results__.html\n"}
+,{"stream_name":"stderr","time":1738.94145348,"data":"/usr/local/lib/python3.11/dist-packages/nbdev/doclinks.py:20: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+,{"stream_name":"stderr","time":1738.941479338,"data":"  import pkg_resources,importlib\n"}
+]

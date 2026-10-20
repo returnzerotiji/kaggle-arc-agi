@@ -1,0 +1,190 @@
+[{"stream_name":"stderr","time":9.285131851,"data":"/usr/local/lib/python3.11/dist-packages/pydevd_plugins/__init__.py:2: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+,{"stream_name":"stderr","time":9.285169083,"data":"  __import__(\"pkg_resources\").declare_namespace(__name__)\n"}
+,{"stream_name":"stderr","time":9.856455627999999,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.856475082,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.856477897,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.856480226,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":10.743138135,"data":"/usr/local/lib/python3.11/dist-packages/pydevd_plugins/__init__.py:2: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+,{"stream_name":"stderr","time":10.743167295,"data":"  __import__(\"pkg_resources\").declare_namespace(__name__)\n"}
+,{"stream_name":"stderr","time":11.007444761,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.007465477,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.007468194,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.007470316,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":16.51735583,"data":"Found existing installation: tensorflow 2.18.0\r\n"}
+,{"stream_name":"stdout","time":18.379706069,"data":"Uninstalling tensorflow-2.18.0:\r\n"}
+,{"stream_name":"stdout","time":36.42730111,"data":"  Successfully uninstalled tensorflow-2.18.0\r\n"}
+,{"stream_name":"stdout","time":36.972030043,"data":"Writing arc_loader.py\n"}
+,{"stream_name":"stdout","time":36.984867202,"data":"Writing arc_decoder.py\n"}
+,{"stream_name":"stdout","time":37.004006603,"data":"Writing arc_solver.py\n"}
+,{"stream_name":"stdout","time":37.015478609,"data":"Writing starter.py\n"}
+,{"stream_name":"stdout","time":91.573710546,"data":"🦥 Unsloth: Will patch your computer to enable 2x faster free finetuning.\r\n"}
+,{"stream_name":"stdout","time":136.342370479,"data":"🦥 Unsloth Zoo will now patch everything to make training faster!\r\n"}
+,{"stream_name":"stdout","time":147.064744383,"data":"[Rank 0] start!\r\n"}
+,{"stream_name":"stdout","time":147.215975463,"data":"==((====))==  Unsloth 2025.9.7: Fast Qwen3 patching. Transformers: 4.55.4.\r\n"}
+,{"stream_name":"stdout","time":147.216008943,"data":"   \\\\   /|    NVIDIA L4. Num GPUs = 1. Max memory: 22.034 GB. Platform: Linux.\r\n"}
+,{"stream_name":"stdout","time":147.216012838,"data":"O^O/ \\_/ \\    Torch: 2.8.0+cu128. CUDA: 8.9. CUDA Toolkit: 12.8. Triton: 3.4.0\r\n"}
+,{"stream_name":"stdout","time":147.216015638,"data":"\\        /    Bfloat16 = TRUE. FA [Xformers = 0.0.32.post2. FA2 = True]\r\n"}
+,{"stream_name":"stdout","time":147.216018126,"data":" \"-____-\"     Free license: http://github.com/unslothai/unsloth\r\n"}
+,{"stream_name":"stdout","time":147.216020747,"data":"Unsloth: Fast downloading is enabled - ignore downloading bars which are red colored!\r\n"}
+,{"stream_name":"stdout","time":166.205532079,"data":"\rLoading checkpoint shards:   0%|                          | 0/2 [00:00\u003c?, ?it/s]🦥 Unsloth: Will patch your computer to enable 2x faster free finetuning.\r\n"}
+,{"stream_name":"stdout","time":184.962506417,"data":"🦥 Unsloth Zoo will now patch everything to make training faster!\r\n"}
+,{"stream_name":"stdout","time":191.774492397,"data":"\rLoading checkpoint shards:  50%|█████████         | 1/2 [00:41\u003c00:41, 41.59s/it][Rank 1] start!\r\n"}
+,{"stream_name":"stdout","time":191.926216505,"data":"==((====))==  Unsloth 2025.9.7: Fast Qwen3 patching. Transformers: 4.55.4.\r\n"}
+,{"stream_name":"stdout","time":191.926245679,"data":"   \\\\   /|    NVIDIA L4. Num GPUs = 1. Max memory: 22.034 GB. Platform: Linux.\r\n"}
+,{"stream_name":"stdout","time":191.926249842,"data":"O^O/ \\_/ \\    Torch: 2.8.0+cu128. CUDA: 8.9. CUDA Toolkit: 12.8. Triton: 3.4.0\r\n"}
+,{"stream_name":"stdout","time":191.926252779,"data":"\\        /    Bfloat16 = TRUE. FA [Xformers = 0.0.32.post2. FA2 = True]\r\n"}
+,{"stream_name":"stdout","time":191.926272103,"data":" \"-____-\"     Free license: http://github.com/unslothai/unsloth\r\n"}
+,{"stream_name":"stdout","time":191.926274822,"data":"Unsloth: Fast downloading is enabled - ignore downloading bars which are red colored!\r\n"}
+,{"stream_name":"stdout","time":206.087172134,"data":"\rLoading checkpoint shards:   0%|                          | 0/2 [00:00\u003c?, ?it/s]\rLoading checkpoint shards:  50%|█████████         | 1/2 [00:01\u003c00:01,  1.30s/it]\rLoading checkpoint shards: 100%|██████████████████| 2/2 [00:14\u003c00:00,  8.02s/it]\rLoading checkpoint shards: 100%|██████████████████| 2/2 [00:14\u003c00:00,  7.02s/it]\r\n"}
+,{"stream_name":"stdout","time":206.137362469,"data":"\rLoading checkpoint shards: 100%|██████████████████| 2/2 [00:58\u003c00:00, 27.13s/it]\rLoading checkpoint shards: 100%|██████████████████| 2/2 [00:58\u003c00:00, 29.30s/it]\r\n"}
+,{"stream_name":"stdout","time":210.533147918,"data":"🦥 Unsloth: Will patch your computer to enable 2x faster free finetuning.\r\n"}
+,{"stream_name":"stdout","time":214.119436664,"data":"Unsloth: Training embed_tokens in mixed precision to save VRAM\r\n"}
+,{"stream_name":"stdout","time":214.119466627,"data":"Unsloth: Training lm_head in mixed precision to save VRAM\r\n"}
+,{"stream_name":"stdout","time":214.422568565,"data":"Unsloth: Training embed_tokens in mixed precision to save VRAM\r\n"}
+,{"stream_name":"stdout","time":214.422601308,"data":"Unsloth: Training lm_head in mixed precision to save VRAM\r\n"}
+,{"stream_name":"stdout","time":227.98561114,"data":"🦥 Unsloth Zoo will now patch everything to make training faster!\r\n"}
+,{"stream_name":"stdout","time":234.587171464,"data":"[Rank 2] start!\r\n"}
+,{"stream_name":"stdout","time":234.738372127,"data":"==((====))==  Unsloth 2025.9.7: Fast Qwen3 patching. Transformers: 4.55.4.\r\n"}
+,{"stream_name":"stdout","time":234.738392221,"data":"   \\\\   /|    NVIDIA L4. Num GPUs = 1. Max memory: 22.034 GB. Platform: Linux.\r\n"}
+,{"stream_name":"stdout","time":234.738395774,"data":"O^O/ \\_/ \\    Torch: 2.8.0+cu128. CUDA: 8.9. CUDA Toolkit: 12.8. Triton: 3.4.0\r\n"}
+,{"stream_name":"stdout","time":234.738398576,"data":"\\        /    Bfloat16 = TRUE. FA [Xformers = 0.0.32.post2. FA2 = True]\r\n"}
+,{"stream_name":"stdout","time":234.738401289,"data":" \"-____-\"     Free license: http://github.com/unslothai/unsloth\r\n"}
+,{"stream_name":"stdout","time":234.738404132,"data":"Unsloth: Fast downloading is enabled - ignore downloading bars which are red colored!\r\n"}
+,{"stream_name":"stdout","time":236.753240223,"data":"\rLoading checkpoint shards:   0%|                          | 0/2 [00:00\u003c?, ?it/s]\rLoading checkpoint shards:  50%|█████████         | 1/2 [00:01\u003c00:01,  1.29s/it]\rLoading checkpoint shards: 100%|██████████████████| 2/2 [00:01\u003c00:00,  1.15it/s]\rLoading checkpoint shards: 100%|██████████████████| 2/2 [00:01\u003c00:00,  1.07it/s]\r\n"}
+,{"stream_name":"stdout","time":244.525883742,"data":"Unsloth: Training embed_tokens in mixed precision to save VRAM\r\n"}
+,{"stream_name":"stdout","time":244.525927042,"data":"Unsloth: Training lm_head in mixed precision to save VRAM\r\n"}
+,{"stream_name":"stdout","time":249.115110679,"data":"🦥 Unsloth: Will patch your computer to enable 2x faster free finetuning.\r\n"}
+,{"stream_name":"stdout","time":265.612700273,"data":"🦥 Unsloth Zoo will now patch everything to make training faster!\r\n"}
+,{"stream_name":"stdout","time":271.954049362,"data":"[Rank 3] start!\r\n"}
+,{"stream_name":"stdout","time":272.155927281,"data":"==((====))==  Unsloth 2025.9.7: Fast Qwen3 patching. Transformers: 4.55.4.\r\n"}
+,{"stream_name":"stdout","time":272.155980999,"data":"   \\\\   /|    NVIDIA L4. Num GPUs = 1. Max memory: 22.034 GB. Platform: Linux.\r\n"}
+,{"stream_name":"stdout","time":272.155986651,"data":"O^O/ \\_/ \\    Torch: 2.8.0+cu128. CUDA: 8.9. CUDA Toolkit: 12.8. Triton: 3.4.0\r\n"}
+,{"stream_name":"stdout","time":272.155990423,"data":"\\        /    Bfloat16 = TRUE. FA [Xformers = 0.0.32.post2. FA2 = True]\r\n"}
+,{"stream_name":"stdout","time":272.155993985,"data":" \"-____-\"     Free license: http://github.com/unslothai/unsloth\r\n"}
+,{"stream_name":"stdout","time":272.15599766,"data":"Unsloth: Fast downloading is enabled - ignore downloading bars which are red colored!\r\n"}
+,{"stream_name":"stdout","time":274.119600637,"data":"\rLoading checkpoint shards:   0%|                          | 0/2 [00:00\u003c?, ?it/s]\rLoading checkpoint shards:  50%|█████████         | 1/2 [00:01\u003c00:01,  1.27s/it]\rLoading checkpoint shards: 100%|██████████████████| 2/2 [00:01\u003c00:00,  1.16it/s]\rLoading checkpoint shards: 100%|██████████████████| 2/2 [00:01\u003c00:00,  1.09it/s]\r\n"}
+,{"stream_name":"stdout","time":281.78458078,"data":"Unsloth: Training embed_tokens in mixed precision to save VRAM\r\n"}
+,{"stream_name":"stdout","time":281.784613447,"data":"Unsloth: Training lm_head in mixed precision to save VRAM\r\n"}
+,{"stream_name":"stdout","time":421.986183451,"data":"[Rank 0] allocated 13011MB for training\r\n"}
+,{"stream_name":"stdout","time":421.98621554,"data":"[Rank 0] training stats for puzzle 36a08778: TrainOutput(global_step=128, training_loss=0.005101864226162434, metrics={'train_runtime': 199.7645, 'train_samples_per_second': 0.641, 'train_steps_per_second': 0.641, 'total_flos': 6648666941030400.0, 'train_loss': 0.005101864226162434, 'epoch': 1.0})\r\n"}
+,{"stream_name":"stdout","time":422.128258914,"data":"[Rank 0] decoding ['36a08778_0.permute4150723698.ex031524', '36a08778_0.permute6720984531.ex021543', '36a08778_0.rot90.rot90.permute7931086254.ex405132', '36a08778_0.rot90.rot90.permute9302675184.ex105324']\r\n"}
+,{"stream_name":"stdout","time":473.871288365,"data":"[Rank 0] scoring 36a08778_0.permute4150723698.ex031524 #0\r\n"}
+,{"stream_name":"stdout","time":478.200869633,"data":"[Rank 0] scoring 36a08778_0.rot90.rot90.permute7931086254.ex405132 #1\r\n"}
+,{"stream_name":"stdout","time":482.532389673,"data":"[Rank 0] decoding ['36a08778_0.rot90.permute1258796043.ex532401', '36a08778_0.rot90.permute5386701942.ex542013', '36a08778_0.rot90.rot90.rot90.permute2908315674.ex251403', '36a08778_0.rot90.rot90.rot90.permute8579032416.ex304521']\r\n"}
+,{"stream_name":"stdout","time":509.591763079,"data":"[Rank 0] scoring 36a08778_0.rot90.rot90.rot90.permute2908315674.ex251403 #0\r\n"}
+,{"stream_name":"stdout","time":513.924470267,"data":"[Rank 0] scoring 36a08778_0.rot90.rot90.rot90.permute8579032416.ex304521 #0\r\n"}
+,{"stream_name":"stdout","time":518.209089651,"data":"[Rank 0] decoding ['36a08778_1.permute1602397845.ex023451', '36a08778_1.permute6827490351.ex345120', '36a08778_1.rot90.rot90.permute9180254367.ex104352', '36a08778_1.rot90.rot90.permute9368452107.ex125430']\r\n"}
+,{"stream_name":"stdout","time":590.089755927,"data":"[Rank 3] allocated 13011MB for training\r\n"}
+,{"stream_name":"stdout","time":590.089791584,"data":"[Rank 3] training stats for puzzle aa4ec2a5: TrainOutput(global_step=128, training_loss=0.005766763351857662, metrics={'train_runtime': 300.6104, 'train_samples_per_second': 0.426, 'train_steps_per_second': 0.426, 'total_flos': 1.01967536259072e+16, 'train_loss': 0.005766763351857662, 'epoch': 1.0})\r\n"}
+,{"stream_name":"stdout","time":590.185313958,"data":"[Rank 3] decoding ['aa4ec2a5_0.permute4150723698.ex012', 'aa4ec2a5_0.permute9302675184.ex012', 'aa4ec2a5_0.rot90.rot90.permute5386701942.ex021', 'aa4ec2a5_0.rot90.rot90.permute8579032416.ex120']\r\n"}
+,{"stream_name":"stdout","time":610.942142514,"data":"[Rank 1] allocated 13011MB for training\r\n"}
+,{"stream_name":"stdout","time":610.942174019,"data":"[Rank 1] training stats for puzzle 0934a4d8: TrainOutput(global_step=128, training_loss=0.00266326405107975, metrics={'train_runtime': 388.3503, 'train_samples_per_second': 0.33, 'train_steps_per_second': 0.33, 'total_flos': 1.232880211132416e+16, 'train_loss': 0.00266326405107975, 'epoch': 1.0})\r\n"}
+,{"stream_name":"stdout","time":611.093625903,"data":"[Rank 1] decoding ['0934a4d8_0.permute4150723698.ex0312', '0934a4d8_0.permute9302675184.ex1302', '0934a4d8_0.rot90.rot90.permute5386701942.ex0213', '0934a4d8_0.rot90.rot90.permute8579032416.ex3201']\r\n"}
+,{"stream_name":"stdout","time":618.953655704,"data":"[Rank 1] scoring 0934a4d8_0.permute4150723698.ex0312 #0\r\n"}
+,{"stream_name":"stdout","time":627.217833317,"data":"[Rank 1] scoring 0934a4d8_0.permute9302675184.ex1302 #1\r\n"}
+,{"stream_name":"stdout","time":635.520631106,"data":"[Rank 1] scoring 0934a4d8_0.rot90.rot90.permute8579032416.ex3201 #0\r\n"}
+,{"stream_name":"stdout","time":643.83167863,"data":"[Rank 1] decoding ['0934a4d8_0.rot90.permute4281673590.ex0213', '0934a4d8_0.rot90.permute4950812673.ex2013', '0934a4d8_0.rot90.rot90.rot90.permute1654278039.ex3120', '0934a4d8_0.rot90.rot90.rot90.permute4965803712.ex1023']\r\n"}
+,{"stream_name":"stdout","time":653.80654921,"data":"[Rank 1] scoring 0934a4d8_0.rot90.permute4950812673.ex2013 #0\r\n"}
+,{"stream_name":"stdout","time":661.16668288,"data":"[Rank 3] scoring aa4ec2a5_0.permute4150723698.ex012 #0\r\n"}
+,{"stream_name":"stdout","time":662.117987082,"data":"[Rank 1] scoring 0934a4d8_0.rot90.rot90.rot90.permute1654278039.ex3120 #0\r\n"}
+,{"stream_name":"stdout","time":669.168633433,"data":"[Rank 3] scoring aa4ec2a5_0.rot90.rot90.permute5386701942.ex021 #0\r\n"}
+,{"stream_name":"stdout","time":669.874034828,"data":"[Rank 0] scoring 36a08778_1.permute1602397845.ex023451 #0\r\n"}
+,{"stream_name":"stdout","time":670.377691028,"data":"[Rank 1] scoring 0934a4d8_0.rot90.rot90.rot90.permute4965803712.ex1023 #0\r\n"}
+,{"stream_name":"stdout","time":676.370326984,"data":"[Rank 0] scoring 36a08778_1.rot90.rot90.permute9180254367.ex104352 #0\r\n"}
+,{"stream_name":"stdout","time":677.428256059,"data":"[Rank 3] decoding ['aa4ec2a5_0.rot90.permute4281673590.ex102', 'aa4ec2a5_0.rot90.permute4950812673.ex201', 'aa4ec2a5_0.rot90.rot90.rot90.permute1654278039.ex210', 'aa4ec2a5_0.rot90.rot90.rot90.permute4965803712.ex210']\r\n"}
+,{"stream_name":"stdout","time":678.78818727,"data":"[Rank 1] scoring 0934a4d8_0.rot90.rot90.rot90.permute4965803712.ex1023 #1\r\n"}
+,{"stream_name":"stdout","time":682.867871963,"data":"[Rank 0] decoding ['36a08778_1.rot90.permute5436201789.ex305412', '36a08778_1.rot90.permute8024967315.ex145203', '36a08778_1.rot90.rot90.rot90.permute0986123745.ex052341', '36a08778_1.rot90.rot90.rot90.permute7068392154.ex403215']\r\n"}
+,{"stream_name":"stdout","time":687.047361539,"data":"[Rank 1] decoding ['0934a4d8_0.transpose.permute1602397845.ex2013', '0934a4d8_0.transpose.permute9180254367.ex1230', '0934a4d8_0.transpose.rot90.rot90.permute0986123745.ex2103', '0934a4d8_0.transpose.rot90.rot90.permute5436201789.ex2301']\r\n"}
+,{"stream_name":"stdout","time":695.113835412,"data":"[Rank 1] scoring 0934a4d8_0.transpose.permute1602397845.ex2013 #0\r\n"}
+,{"stream_name":"stdout","time":703.422004013,"data":"[Rank 1] scoring 0934a4d8_0.transpose.permute9180254367.ex1230 #0\r\n"}
+,{"stream_name":"stdout","time":711.684489609,"data":"[Rank 1] scoring 0934a4d8_0.transpose.permute9180254367.ex1230 #1\r\n"}
+,{"stream_name":"stdout","time":719.992911986,"data":"[Rank 1] scoring 0934a4d8_0.transpose.rot90.rot90.permute5436201789.ex2301 #1\r\n"}
+,{"stream_name":"stdout","time":728.311005802,"data":"[Rank 1] decoding ['0934a4d8_0.transpose.rot90.permute4907281356.ex3210', '0934a4d8_0.transpose.rot90.permute5980213764.ex1023', '0934a4d8_0.transpose.rot90.rot90.rot90.permute6142358709.ex3120', '0934a4d8_0.transpose.rot90.rot90.rot90.permute7690351428.ex0231']\r\n"}
+,{"stream_name":"stdout","time":741.350235561,"data":"[Rank 1] scoring 0934a4d8_0.transpose.rot90.permute4907281356.ex3210 #0\r\n"}
+,{"stream_name":"stdout","time":748.704754193,"data":"[Rank 3] early stop for puzzle aa4ec2a5: 8-view vote shares [0.5]\r\n"}
+,{"stream_name":"stdout","time":748.70477865,"data":"[Rank 3] allocated 14101MB for inference\r\n"}
+,{"stream_name":"stdout","time":748.704782356,"data":"[Rank 3] finished aa4ec2a5 in 465.8s\r\n"}
+,{"stream_name":"stdout","time":748.70478537,"data":"[Rank 3] done!\r\n"}
+,{"stream_name":"stdout","time":749.662823038,"data":"[Rank 1] scoring 0934a4d8_0.transpose.rot90.permute4907281356.ex3210 #1\r\n"}
+,{"stream_name":"stdout","time":757.972043402,"data":"[Rank 1] scoring 0934a4d8_0.transpose.rot90.permute5980213764.ex1023 #1\r\n"}
+,{"stream_name":"stdout","time":766.288094956,"data":"[Rank 1] scoring 0934a4d8_0.transpose.rot90.rot90.rot90.permute6142358709.ex3120 #0\r\n"}
+,{"stream_name":"stdout","time":774.64347458,"data":"[Rank 1] scoring 0934a4d8_0.transpose.rot90.rot90.rot90.permute7690351428.ex0231 #0\r\n"}
+,{"stream_name":"stdout","time":782.955522173,"data":"[Rank 1] scoring 0934a4d8_0.transpose.rot90.rot90.rot90.permute7690351428.ex0231 #1\r\n"}
+,{"stream_name":"stdout","time":791.267526656,"data":"[Rank 1] allocated 14719MB for inference\r\n"}
+,{"stream_name":"stdout","time":791.267564683,"data":"[Rank 1] finished 0934a4d8 in 575.9s\r\n"}
+,{"stream_name":"stdout","time":791.26756869,"data":"[Rank 1] done!\r\n"}
+,{"stream_name":"stdout","time":811.724415258,"data":"[Rank 0] scoring 36a08778_1.rot90.permute5436201789.ex305412 #0\r\n"}
+,{"stream_name":"stdout","time":818.313453908,"data":"[Rank 0] scoring 36a08778_1.rot90.permute8024967315.ex145203 #0\r\n"}
+,{"stream_name":"stdout","time":824.958697113,"data":"[Rank 0] scoring 36a08778_1.rot90.permute8024967315.ex145203 #2\r\n"}
+,{"stream_name":"stdout","time":831.704921855,"data":"[Rank 0] scoring 36a08778_1.rot90.rot90.rot90.permute0986123745.ex052341 #0\r\n"}
+,{"stream_name":"stdout","time":838.400602196,"data":"[Rank 0] scoring 36a08778_1.rot90.rot90.rot90.permute7068392154.ex403215 #0\r\n"}
+,{"stream_name":"stdout","time":845.003191357,"data":"[Rank 0] scoring 36a08778_1.rot90.rot90.rot90.permute7068392154.ex403215 #1\r\n"}
+,{"stream_name":"stdout","time":851.593665352,"data":"[Rank 0] decoding ['36a08778_0.transpose.permute4950812673.ex132450', '36a08778_0.transpose.permute9316478025.ex301425', '36a08778_0.transpose.rot90.rot90.permute4281673590.ex401253', '36a08778_0.transpose.rot90.rot90.permute7284135096.ex214530']\r\n"}
+,{"stream_name":"stdout","time":878.736231613,"data":"[Rank 0] scoring 36a08778_0.transpose.rot90.rot90.permute4281673590.ex401253 #0\r\n"}
+,{"stream_name":"stdout","time":883.010716299,"data":"[Rank 0] decoding ['36a08778_0.transpose.rot90.permute1654278039.ex204513', '36a08778_0.transpose.rot90.permute3170468295.ex120534', '36a08778_0.transpose.rot90.rot90.rot90.permute4965803712.ex420135', '36a08778_0.transpose.rot90.rot90.rot90.permute7568409321.ex152304']\r\n"}
+,{"stream_name":"stdout","time":933.975236555,"data":"[Rank 0] scoring 36a08778_0.transpose.rot90.permute1654278039.ex204513 #0\r\n"}
+,{"stream_name":"stdout","time":938.399499098,"data":"[Rank 0] scoring 36a08778_0.transpose.rot90.permute1654278039.ex204513 #1\r\n"}
+,{"stream_name":"stdout","time":942.780648683,"data":"[Rank 0] scoring 36a08778_0.transpose.rot90.permute1654278039.ex204513 #2\r\n"}
+,{"stream_name":"stdout","time":947.211731028,"data":"[Rank 0] decoding ['36a08778_1.transpose.permute5980213764.ex420135', '36a08778_1.transpose.permute6703249158.ex254310', '36a08778_1.transpose.rot90.rot90.permute4907281356.ex105324', '36a08778_1.transpose.rot90.rot90.permute7562830149.ex320145']\r\n"}
+,{"stream_name":"stdout","time":1047.089308508,"data":"[Rank 0] scoring 36a08778_1.transpose.permute5980213764.ex420135 #0\r\n"}
+,{"stream_name":"stdout","time":1053.778294408,"data":"[Rank 0] scoring 36a08778_1.transpose.permute6703249158.ex254310 #0\r\n"}
+,{"stream_name":"stdout","time":1060.47352848,"data":"[Rank 0] scoring 36a08778_1.transpose.rot90.rot90.permute4907281356.ex105324 #0\r\n"}
+,{"stream_name":"stdout","time":1067.219851097,"data":"[Rank 0] scoring 36a08778_1.transpose.rot90.rot90.permute7562830149.ex320145 #1\r\n"}
+,{"stream_name":"stdout","time":1070.594021362,"data":"[Rank 2] allocated 13150MB for training\r\n"}
+,{"stream_name":"stdout","time":1070.59405438,"data":"[Rank 2] training stats for puzzle 981571dc: TrainOutput(global_step=128, training_loss=9.445275645703077e-05, metrics={'train_runtime': 816.1613, 'train_samples_per_second': 0.157, 'train_steps_per_second': 0.157, 'total_flos': 2.385848559992832e+16, 'train_loss': 9.445275645703077e-05, 'epoch': 1.0})\r\n"}
+,{"stream_name":"stdout","time":1070.997307136,"data":"[Rank 2] decoding ['981571dc_0.permute4150723698.ex312', '981571dc_0.permute9302675184.ex302', '981571dc_0.rot90.rot90.permute5386701942.ex213', '981571dc_0.rot90.rot90.permute8579032416.ex201']\r\n"}
+,{"stream_name":"stdout","time":1073.917186136,"data":"[Rank 0] decoding ['36a08778_1.transpose.rot90.permute7613284905.ex503421', '36a08778_1.transpose.rot90.permute7690351428.ex502134', '36a08778_1.transpose.rot90.rot90.rot90.permute6142358709.ex051324', '36a08778_1.transpose.rot90.rot90.rot90.permute6150492378.ex450312']\r\n"}
+,{"stream_name":"stdout","time":1163.866510075,"data":"[Rank 2] scoring 981571dc_0.permute4150723698.ex312 #0\r\n"}
+,{"stream_name":"stdout","time":1177.552422531,"data":"[Rank 2] decoding ['981571dc_0.rot90.permute4281673590.ex213', '981571dc_0.rot90.permute4950812673.ex013', '981571dc_0.rot90.rot90.rot90.permute1654278039.ex120', '981571dc_0.rot90.rot90.rot90.permute4965803712.ex023']\r\n"}
+,{"stream_name":"stdout","time":1200.268589334,"data":"[Rank 0] allocated 13053MB for inference\r\n"}
+,{"stream_name":"stdout","time":1200.26863041,"data":"[Rank 0] finished 36a08778 in 984.6s\r\n"}
+,{"stream_name":"stdout","time":1200.268636182,"data":"[Rank 0] done!\r\n"}
+,{"stream_name":"stdout","time":1270.060300357,"data":"[Rank 2] early stop for puzzle 981571dc: 8-view vote shares [1.0]\r\n"}
+,{"stream_name":"stdout","time":1270.060332036,"data":"[Rank 2] allocated 17109MB for inference\r\n"}
+,{"stream_name":"stdout","time":1270.060335431,"data":"[Rank 2] finished 981571dc in 1024.4s\r\n"}
+,{"stream_name":"stdout","time":1270.060338037,"data":"[Rank 2] done!\r\n"}
+,{"stream_name":"stdout","time":1293.013340379,"data":"*** Load solutions from '/kaggle/input/competitions/arc-prize-2026-arc-agi-2/arc-agi_evaluation_solutions.json'...\n"}
+,{"stream_name":"stdout","time":1293.013370577,"data":"*** Generating submission for 5 outputs...\n"}
+,{"stream_name":"stdout","time":1293.013374321,"data":"*** Benchmark selection algorithms...\n"}
+,{"stream_name":"stdout","time":1293.013376938,"data":"ALL_CORRECT: 0.00028 -  0.00011 30x30 [981571dc_0.rot90.rot90.permute8579032416.ex201.out0]\n"}
+,{"stream_name":"stdout","time":1293.013379561,"data":"ALL_CORRECT: 0.00013 -  0.00011 30x30 [981571dc_0.rot90.rot90.permute5386701942.ex213.out0]\n"}
+,{"stream_name":"stdout","time":1293.01338203,"data":"ALL_CORRECT: 0.00001 -  0.00011 30x30 [981571dc_0.permute9302675184.ex302.out0]\n"}
+,{"stream_name":"stdout","time":1293.013384618,"data":"ALL_CORRECT: 0.00002 -  0.00011 30x30 [981571dc_0.rot90.permute4950812673.ex013.out0]\n"}
+,{"stream_name":"stdout","time":1293.013386989,"data":"ALL_CORRECT: 0.00007 -  0.00011 30x30 [981571dc_0.rot90.rot90.rot90.permute1654278039.ex120.out0]\n"}
+,{"stream_name":"stdout","time":1293.01338941,"data":"ALL_CORRECT: 0.00005 -  0.00011 30x30 [981571dc_0.rot90.permute4281673590.ex213.out0]\n"}
+,{"stream_name":"stdout","time":1293.013391785,"data":"ALL_CORRECT: 0.00004 -  0.00011 30x30 [981571dc_0.rot90.rot90.rot90.permute4965803712.ex023.out0]\n"}
+,{"stream_name":"stdout","time":1293.013394291,"data":"ALL_CORRECT: 0.00005 -  0.00011 30x30 [981571dc_0.permute4150723698.ex312.out0]\n"}
+,{"stream_name":"stdout","time":1293.013396626,"data":"ALL_CORRECT: 0.00021 -  3.32112 26x27 [aa4ec2a5_0.rot90.permute4950812673.ex201.out0]\n"}
+,{"stream_name":"stdout","time":1293.013398965,"data":"ALL_CORRECT: 0.00290 -  3.32112 26x27 [aa4ec2a5_0.rot90.permute4281673590.ex102.out0]\n"}
+,{"stream_name":"stdout","time":1293.013401286,"data":"ALL_CORRECT: 0.01907 -  3.32112 26x27 [aa4ec2a5_0.permute9302675184.ex012.out0]\n"}
+,{"stream_name":"stdout","time":1293.013403818,"data":"ALL_CORRECT: 0.08020 -  3.32112 26x27 [aa4ec2a5_0.permute4150723698.ex012.out0]\n"}
+,{"stream_name":"stdout","time":1293.01340618,"data":"ALL_CORRECT: 1.57528 - 12.37939 30x30 [36a08778_1.rot90.permute8024967315.ex145203.out2]\n"}
+,{"stream_name":"stdout","time":1293.013408544,"data":"ALL_CORRECT: 0.00046 -  2.60808 16x16 [36a08778_0.transpose.permute9316478025.ex301425.out0]\n"}
+,{"stream_name":"stdout","time":1293.013411033,"data":"ALL_CORRECT: 0.00002 -  2.60808 16x16 [36a08778_0.transpose.rot90.rot90.rot90.permute4965803712.ex420135.out0]\n"}
+,{"stream_name":"stdout","time":1293.013413427,"data":"ALL_CORRECT: 0.00001 -  2.60808 16x16 [36a08778_0.transpose.rot90.rot90.rot90.permute7568409321.ex152304.out0]\n"}
+,{"stream_name":"stdout","time":1293.013415788,"data":"ALL_CORRECT: 0.04872 -  2.60808 16x16 [36a08778_0.rot90.permute1258796043.ex532401.out0]\n"}
+,{"stream_name":"stdout","time":1293.013418197,"data":"ALL_CORRECT: 0.00000 -  2.60808 16x16 [36a08778_0.permute6720984531.ex021543.out0]\n"}
+,{"stream_name":"stdout","time":1293.013420502,"data":"ALL_CORRECT: 0.97506 -  2.60808 16x16 [36a08778_0.rot90.rot90.permute9302675184.ex105324.out1]\n"}
+,{"stream_name":"stdout","time":1293.013422972,"data":"ALL_CORRECT: 0.32210 -  2.60808 16x16 [36a08778_0.rot90.rot90.permute7931086254.ex405132.out0]\n"}
+,{"stream_name":"stdout","time":1293.0134264,"data":"ALL_CORRECT: 0.00152 -  2.60808 16x16 [36a08778_0.rot90.permute5386701942.ex542013.out0]\n"}
+,{"stream_name":"stdout","time":1293.013451902,"data":"ALL_CORRECT: 0.00004 -  2.60808 16x16 [36a08778_0.transpose.permute4950812673.ex132450.out0]\n"}
+,{"stream_name":"stdout","time":1293.013454289,"data":"ALL_CORRECT: 0.00000 -  2.60808 16x16 [36a08778_0.permute4150723698.ex031524.out0]\n"}
+,{"stream_name":"stdout","time":1293.013456138,"data":" subkeys: 23/75\n"}
+,{"stream_name":"stdout","time":1293.013457912,"data":" avg correct beam score:  0.13158\n"}
+,{"stream_name":"stdout","time":1293.013459722,"data":" max correct beam score:  1.57528\n"}
+,{"stream_name":"stdout","time":1293.013461493,"data":"{'aa4ec2a5_0', '36a08778_0', '36a08778_1', '981571dc_0'}\n"}
+,{"stream_name":"stdout","time":1293.01346331,"data":" acc:   3.0/  4 ('score_full_probmul_3')\n"}
+,{"stream_name":"stdout","time":1293.013465073,"data":"{'aa4ec2a5_0', '36a08778_0', '36a08778_1', '981571dc_0'}\n"}
+,{"stream_name":"stdout","time":1293.013466867,"data":" acc:   3.0/  4 ('score_kgmon')\n"}
+,{"stream_name":"stdout","time":1293.013468692,"data":"*** Reload score: 3.0\n"}
+,{"stream_name":"stderr","time":1296.778115253,"data":"/usr/local/lib/python3.11/dist-packages/traitlets/traitlets.py:2915: FutureWarning: --Exporter.preprocessors=[\"remove_papermill_header.RemovePapermillHeader\"] for containers is deprecated in traitlets 5.0. You can pass `--Exporter.preprocessors item` ... multiple times to add items to a list.\n"}
+,{"stream_name":"stderr","time":1296.778143885,"data":"  warn(\n"}
+,{"stream_name":"stderr","time":1296.839260266,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":1297.148685628,"data":"[NbConvertApp] Writing 71565 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":1299.160531329,"data":"/usr/local/lib/python3.11/dist-packages/traitlets/traitlets.py:2915: FutureWarning: --Exporter.preprocessors=[\"nbconvert.preprocessors.ExtractOutputPreprocessor\"] for containers is deprecated in traitlets 5.0. You can pass `--Exporter.preprocessors item` ... multiple times to add items to a list.\n"}
+,{"stream_name":"stderr","time":1299.160552983,"data":"  warn(\n"}
+,{"stream_name":"stderr","time":1299.203456921,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1300.272662138,"data":"[NbConvertApp] Writing 496723 bytes to __results__.html\n"}
+,{"stream_name":"stderr","time":1302.88021069,"data":"/usr/local/lib/python3.11/dist-packages/nbdev/doclinks.py:20: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+,{"stream_name":"stderr","time":1302.880241736,"data":"  import pkg_resources,importlib\n"}
+]

@@ -2,14 +2,19 @@ import json
 import os
 import sys
 
+import pytest
+
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "tools"))
-from score_submission import score_submission, validate_submission  # noqa: E402
+from score_submission import score_submission, task_score, validate_submission  # noqa: E402
 
 DATA_DIR = os.path.join(os.path.dirname(__file__), "..", "data", "arc-prize-2026")
 
 
 def load(name):
-    with open(os.path.join(DATA_DIR, name)) as handle:
+    path = os.path.join(DATA_DIR, name)
+    if not os.path.exists(path):
+        pytest.skip(f"competition data not downloaded ({path}); see README, Reproducing step 2")
+    with open(path) as handle:
         return json.load(handle)
 
 
@@ -59,6 +64,12 @@ def test_wrong_grids_score_zero():
     submission = build_submission(solutions, wrong_attempts)
     solved, _, _ = score_submission(submission, solutions)
     assert solved == []
+
+
+def test_task_score_weights_tasks_not_outputs():
+    solutions = {"a": [[[1]], [[2]]], "b": [[[3]]]}
+    assert task_score(["a_0", "b_0"], solutions) == 75.0
+    assert task_score(["a_0", "a_1"], solutions) == 50.0
 
 
 def test_validator_catches_missing_attempt_and_bad_values():
