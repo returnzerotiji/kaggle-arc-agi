@@ -71,7 +71,8 @@ TTT samples (480 checked) contain train pairs only. ALL PASS.
 |---|---|---|---|---|---|
 | 2026-10-16 12:19 | 57268782 | abijit111/nvarc-baseline-2026 v2 | **Fallback baseline**: sorokin NVARC + 2026 data path + model-path resolver (Kaggle moved model mounts to `/kaggle/input/models/…`; v1 failed on the old path). Smoke run 2.5/4 tasks, submission.json 0 format problems | **26.39** | — |
 | 2026-10-19 05:22 | 57383675 | abijit111/nvarc-baseline-2026 v2 (Kaggle code = commit 9fdd31e, verified) | Unchanged rerun: independent draw 2 for the two-final-submission strategy (owner, 2026-10-19) | **30.97** (+4.58 over draw 1, identical code) | — |
-| 2026-10-20 03:49 | 57420756 | abijit111/nvarc-2026-early-stop v1 (git cd5d7c4) | Frozen gold standard (NVARC + early stop): daily draw 1 of the submission phase | pending | — |
+| 2026-10-20 03:49 | 57420756 | abijit111/nvarc-2026-early-stop v1 (git cd5d7c4) | Frozen gold standard (NVARC + early stop): daily draw 1 of the submission phase | **28.06** | — |
+| 2026-10-21 02:17 | 57461566 | abijit111/nvarc-2026-early-stop v1 (git cd5d7c4) | daily draw Oct 21 | pending | — |
 
 **Reading of 26.39 (2026-10-18):** rerun noise, not a defect. Our code = Failed-in-AIMO V1 + data path + model resolver.
 Of ~830 hidden-set runs of 9.5–12 h scoring 20–36 (arc3.huikang.dev snapshot 2026-10-16), the mode is 31 and ~4 % score ≤ 27;

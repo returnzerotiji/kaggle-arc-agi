@@ -62,3 +62,10 @@ are in `EXPERIMENTS.md`; research notes are in `notes/`.
 | ~04:00 | **Engineering LOCKED** (owner): daily submission phase — once every 24 h, submit exactly `abijit111/nvarc-2026-early-stop` v1 when the previous submission is no longer pending; select the 2 best public scores before 2026-11-02 23:59 UTC. Protocol in EXPERIMENTS.md (STATUS). | — | 0 |
 
 GPU quota used this week (window 2026-10-17 → 2026-10-24 00:00 UTC, 30 h): **8.64 h** (Kaggle API `time_used` 31,100 s after the early-stop commit run). Daily submissions use no quota (hidden reruns).
+
+## 2026-10-21 — daily submission phase
+
+| Time (UTC) | Event | Commit | GPU quota |
+|---|---|---|---|
+| by 02:17 | Submission 57420756 (early stop v1, draw 2026-10-20) scored **28.06** public. Public draws so far: 26.39, 30.97 (baseline), 28.06 (early stop). The Kaggle API reports no runtime for hidden runs. | — | none |
+| 02:17 | **Submission 57461566**: `abijit111/nvarc-2026-early-stop` v1, "daily draw Oct 21". | — | none (hidden rerun) |
