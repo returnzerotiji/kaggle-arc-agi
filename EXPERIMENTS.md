@@ -74,7 +74,8 @@ TTT samples (480 checked) contain train pairs only. ALL PASS.
 | 2026-10-20 03:49 | 57420756 | abijit111/nvarc-2026-early-stop v1 (git cd5d7c4) | Frozen gold standard (NVARC + early stop): daily draw 1 of the submission phase | **28.06** | — |
 | 2026-10-21 02:17 | 57461566 | abijit111/nvarc-2026-early-stop v1 (git cd5d7c4) | daily draw Oct 21 | **29.31** | — |
 | 2026-10-22 11:09 | 57522166 | abijit111/nvarc-2026-early-stop v1 (git cd5d7c4) | daily draw Oct 22 | **30.97** | — |
-| 2026-10-23 04:41 | 57549370 | abijit111/nvarc-2026-early-stop v1 (git cd5d7c4) | daily draw Oct 23 | pending | — |
+| 2026-10-23 04:41 | 57549370 | abijit111/nvarc-2026-early-stop v1 (git cd5d7c4) | daily draw Oct 23 | **29.31** | — |
+| 2026-10-24 01:27 | 57578177 | abijit111/nvarc-2026-early-stop v1 (git cd5d7c4) | daily draw Oct 24 | pending | — |
 
 **Reading of 26.39 (2026-10-18):** rerun noise, not a defect. Our code = Failed-in-AIMO V1 + data path + model resolver.
 Of ~830 hidden-set runs of 9.5–12 h scoring 20–36 (arc3.huikang.dev snapshot 2026-10-16), the mode is 31 and ~4 % score ≤ 27;

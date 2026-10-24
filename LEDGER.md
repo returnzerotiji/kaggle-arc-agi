@@ -83,3 +83,10 @@ GPU quota used this week (window 2026-10-17 → 2026-10-24 00:00 UTC, 30 h): **8
 |---|---|---|---|
 | by 04:40 | Submission 57522166 (early stop v1, draw Oct 22) scored **30.97** public. Public draws so far: 26.39, 30.97 (baseline); 28.06, 29.31, 30.97 (early stop). | — | none |
 | 04:41 | **Submission 57549370**: `abijit111/nvarc-2026-early-stop` v1, "daily draw Oct 23". | — | none (hidden rerun) |
+
+## 2026-10-24 — daily submission phase
+
+| Time (UTC) | Event | Commit | GPU quota |
+|---|---|---|---|
+| by 01:26 | Submission 57549370 (early stop v1, draw Oct 23) scored **29.31** public. Public draws so far: 26.39, 30.97 (baseline); 28.06, 29.31, 30.97, 29.31 (early stop). | — | none |
+| 01:27 | **Submission 57578177**: `abijit111/nvarc-2026-early-stop` v1, "daily draw Oct 24". | — | none (hidden rerun) |
