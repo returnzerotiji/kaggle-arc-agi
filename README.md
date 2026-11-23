@@ -5,9 +5,29 @@ This repository is the complete working history of our entry in the Kaggle compe
 It keeps the failed and abandoned experiments next to the ones that worked, because the decisions only make sense
 with both.
 
-> Status 2026-10-18: one submission so far — the NVARC 2025 solution, adapted to the 2026 data — scored **26.39 %**
-> on the public leaderboard. Experiments since then are documented below; the next planned experiment (E2b) has not
-> been run.
+
+## Results at a glance (updated 2026-11-23)
+
+- **Final solver:** NVARC 2025, unchanged except one rule I added — an early stop that skips a task's 8 transposed
+  views when, after the first 8 views, every output's vote share is at least 0.5
+  (`kernels/nvarc-2026-early-stop/`, git `cd5d7c4`).
+- **Public leaderboard draws:** unchanged baseline 26.39 % and 30.97 %; early-stop variant 28.06, 29.31, 30.97 and
+  29.31 %. Identical runs vary by several points, so the leaderboard alone says little about the rule.
+- **Evidence for the early stop:** replayed on two evaluation runs it lost 0 solves; estimated saving about 0.57
+  GPU-hours per hidden run on 4×L4.
+- **Closed experiments (each with a rule fixed in advance):** Qwen3.8-27B next to NVARC (E1/E2b, NO-GO: throughput
+  and time fit), near-miss repair (E3, NO-GO: 0/13 recovered), re-ranking R1–R6 (all rejected), two-pass pooling
+  (rejected), CPU program search (abandoned). Details: `EXPERIMENTS.md`, `LEDGER.md`.
+- **Final private result:** ARC Prize 2026 results are announced on 2026-12-04 — added here afterwards.
+
+## What I built vs what NVARC provides
+
+| NVARC 2025 (Ivan Sorokin, Jean-François Puget — Apache-2.0) | This repository (my work) |
+|---|---|
+| fine-tuned Qwen3-4B checkpoint, per-task LoRA test-time training, DFS generation, augmentation re-scoring, `kgmon` selection | 2026 port (data path, model-directory resolver), the early-stop rule, pre-registered experiment design and ledger, official-metric scorer and tests, log/candidate analysis tools, notebook builders and verifiers |
+
+Development was AI-assisted (Claude Code); the experiment rules, go/no-go decisions and their reasons are recorded in
+`LEDGER.md`. Third-party assets and licences: `THIRD_PARTY.md`. My own code is licensed under Apache-2.0 (`LICENSE`).
 
 ## The problem in one paragraph
 Each ARC task shows a few input→output grid pairs (grids up to 30×30, 10 colours) and asks for the output of one or

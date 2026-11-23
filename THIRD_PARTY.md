@@ -50,7 +50,7 @@ history (and replaced by a link) before the repository is ever made public.
 Forum posts and the competition rules are quoted only briefly, with attribution, in `notes/` and `EXPERIMENTS.md`.
 
 ## Before any public release (checklist)
-- Remove the three PRIVATE ONLY copies from the published history and replace them with links.
+- Done for publication (2026-11-23): the three PRIVATE ONLY copies were removed from the published history; sources are linked in the table above.
 - Apache 2.0 §4: ship a copy of the Apache 2.0 licence with the third-party notebooks and outputs we redistribute
   (`kernels/original-nvarc-sorokin/`, `kernels/reference-failed-in-aimo-latest-v2/`, `reference/rokaiya-output/`,
   `reference/nvarc-2026-public/`), and add a "modified by" notice to `kernels/nvarc-baseline-2026/` describing our
