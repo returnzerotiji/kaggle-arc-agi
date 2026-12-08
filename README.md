@@ -18,7 +18,9 @@ with both.
 - **Closed experiments (each with a rule fixed in advance):** Qwen3.8-27B next to NVARC (E1/E2b, NO-GO: throughput
   and time fit), near-miss repair (E3, NO-GO: 0/13 recovered), re-ranking R1–R6 (all rejected), two-pass pooling
   (rejected), CPU program search (abandoned). Details: `EXPERIMENTS.md`, `LEDGER.md`.
-- **Final private result:** ARC Prize 2026 results are announced on 2026-12-04 — added here afterwards.
+- **Final private result (2026-12-04):** rank 1434, private score **22.78 %**, as team *Gradient Descenters* (2 members;
+  every commit in this repository is mine). The private score is well below the public 30.97 %: the 120-task public set
+  overstated what this NVARC-based pipeline does on the full hidden set.
 
 ## What I built vs what NVARC provides
 
